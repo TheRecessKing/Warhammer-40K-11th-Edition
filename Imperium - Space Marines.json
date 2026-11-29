@@ -42606,7 +42606,6 @@
         "categoryLinks": [
           {"name": "Vehicle", "id": "13cc-4205-a22f-faff", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Fly", "id": "c924-ccdc-f00d-f9ef", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {"name": "Aircraft", "id": "b494-ecde-ef9f-eade", "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"},
           {"name": "Transport", "id": "54c0-168f-29c9-dcf9", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Storm Eagle Gunship", "id": "5eeb-c22d-4db2-7e91", "primary": false, "targetId": "e4d1-903a-7f2b-5c81"},
           {"name": "Faction: Adeptus Astartes", "id": "636d-de68-c1a2-fa93", "primary": false, "targetId": "6e7-40c-58d9-e402"},
