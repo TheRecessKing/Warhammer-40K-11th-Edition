@@ -100,6 +100,7 @@
       {"name": "Land Speeder Storm", "id": "8ea6-6d07-ccca-14e1", "hidden": false},
       {"name": "Stormhawk Interceptor", "id": "7426-3f54-5aea-8bce", "hidden": false},
       {"name": "Stormraven Gunship", "id": "16b8-b1aa-4a6c-6e01", "hidden": false},
+      {"name": "Storm Eagle Gunship", "id": "e4d1-903a-7f2b-5c81", "hidden": false},
       {"name": "Hammerfall Bunker", "id": "5074-89df-27dd-e899", "hidden": false},
       {"name": "Chapter Master", "id": "5bd8-882d-302b-48f3", "hidden": false},
       {"name": "Eliminator Squad", "id": "ad98-e844-f9ec-7551", "hidden": false},
@@ -717,6 +718,14 @@
         "hidden": false,
         "import": true,
         "targetId": "469b-3370-30f3-473a",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Storm Eagle Gunship [Legends]",
+        "id": "f19c-4b82-9d0e-3a74",
+        "hidden": false,
+        "import": true,
+        "targetId": "c84e-2a91-7b3d-6f10",
         "type": "selectionEntry"
       },
       {
@@ -42580,6 +42589,506 @@
                     "type": "selectionEntry",
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "5b59-eda3-1caa-e1e0", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Storm Eagle Gunship [Legends]",
+        "id": "c84e-2a91-7b3d-6f10",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Vehicle", "id": "13cc-4205-a22f-faff", "primary": true, "targetId": "dbd4-63-af05-998"},
+          {"name": "Fly", "id": "c924-ccdc-f00d-f9ef", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
+          {"name": "Aircraft", "id": "b494-ecde-ef9f-eade", "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"},
+          {"name": "Transport", "id": "54c0-168f-29c9-dcf9", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
+          {"name": "Storm Eagle Gunship", "id": "5eeb-c22d-4db2-7e91", "primary": false, "targetId": "e4d1-903a-7f2b-5c81"},
+          {"name": "Faction: Adeptus Astartes", "id": "636d-de68-c1a2-fa93", "primary": false, "targetId": "6e7-40c-58d9-e402"},
+          {"name": "Imperium", "id": "773d-fad3-bf69-3dd6", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"}
+        ],
+        "constraints": [
+          {"id": "36fe-d46c-9f83-4a02", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
+          {"id": "3283-3599-6525-c7bb", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
+          {"id": "1641-369e-e963-cfc3", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
+          {"id": "9e9d-d6f8-d650-0f7c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
+        ],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 255}],
+        "entryLinks": [
+          {
+            "name": "Crusade",
+            "id": "722b-e55a-717b-db24",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Enhancements",
+            "id": "f382-8869-ce03-e423",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "9e5d-de4c-c5d1-1d3e",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Hover", "id": "0707-fa79-faeb-23aa", "hidden": false, "targetId": "eec5-5f54-9c03-c305", "type": "rule"},
+          {
+            "name": "Deadly Demise",
+            "id": "2a0e-1e7e-5eae-7e1b",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
+          },
+          {"name": "Combat Doctrines", "id": "e280-caff-4c2b-ec1e", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "Templar Vows", "id": "121f-be64-3641-a5aa", "hidden": false, "targetId": "f26c-4b28-aaea-40cf", "type": "rule"},
+          {
+            "name": "Damaged",
+            "id": "4289-819d-be67-8ef1",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [{"field": "name", "type": "append", "value": "6"}]
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "36fe-d46c-9f83-4a02",
+                "type": "set",
+                "value": 6,
+                "conditions": [{"childId": "1511-18fe-f51e-7b9d", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+              },
+              {
+                "field": "3283-3599-6525-c7bb",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "1641-369e-e963-cfc3",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 5},
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 5},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 15}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 15},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 30}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 30},
+                      {"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "atMost", "value": 50}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [{"childId": "2dbf-4d49-5d74-85c9", "field": "selections", "includeChildSelections": true, "scope": "self", "shared": true, "type": "greaterThan", "value": 50}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "conditions": [
+              {
+                "childId": "470a-6daa-9014-12df",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 20,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 1,
+                    "conditions": [
+                      {"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1},
+                      {"childId": "c84e-2a91-7b3d-6f10", "childName": "Storm Eagle Gunship", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9e9d-d6f8-d650-0f7c",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "id": "b11b-0996-61e1-1d19",
+                "childId": "9ed-cbf4-bfe5-90bf",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Storm Eagle Gunship",
+            "id": "a2b4-6a2c-5e38-c212",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "20+\"", "typeId": "e703-ecb6-5ce7-aec1"},
+              {"name": "T", "$text": "10", "typeId": "d29d-cf75-fc2d-34a4"},
+              {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+              {"name": "W", "$text": "18", "typeId": "750a-a2ec-90d3-21fe"},
+              {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+              {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
+              {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
+            ]
+          },
+          {
+            "name": "Armoured Resilience",
+            "id": "0da9-3230-a14d-8578",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Storm Eagle Gunship",
+            "id": "f471-32b3-6f7a-0633",
+            "hidden": false,
+            "typeId": "74f8-5443-9d6d-1f1e",
+            "typeName": "Transport",
+            "characteristics": [
+              {
+                "name": "Capacity",
+                "$text": "This model has a transport capacity of 22 ADEPTUS ASTARTES INFANTRY models and 1 DREADNOUGHT model. Each JUMP PACK, WULFEN, GRAVIS, TERMINATOR or POSSESSED model takes up the space of 2 models and each CENTURION or OBLITERATOR model takes up the space of 3 models.",
+                "typeId": "30f2-be70-861d-1b84"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Wargear",
+            "id": "b51f-1e60-c203-1fd8",
+            "hidden": false,
+            "sortIndex": 3,
+            "entryLinks": [
+              {
+                "name": "Armoured Hull",
+                "id": "f028-649a-0a8b-e642",
+                "hidden": false,
+                "import": true,
+                "targetId": "3b59-048c-5410-33fe",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d0a3-8fee-fdff-8110", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4b98-29e0-4c88-04aa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "2ac2-c52a-7d77-e3bd", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ],
+                "modifiers": [{"field": "name", "type": "set", "value": "Armoured Hull"}]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Vengeance launcher",
+                "id": "cc56-d1ee-5a83-1293",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "5234-d3ca-ba8e-62aa", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
+                "constraints": [
+                  {"id": "dd2d-32b0-7f48-ca12", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "cdcf-b1e8-130d-e228", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {"name": "Weapon Modifications", "id": "80ff-2060-850a-73fa", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                ],
+                "infoLinks": [{"name": "Blast", "id": "e1aa-bede-02c8-d8e4", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"}],
+                "profiles": [
+                  {
+                    "name": "Vengeance launcher",
+                    "id": "ba01-4fdb-9cb3-d066",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Range", "$text": "48\"", "typeId": "9896-9419-16a1-92fc"},
+                      {"name": "A", "$text": "2D6", "typeId": "3bb-c35f-f54-fb08"},
+                      {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                      {"name": "S", "$text": "6", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                      {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
+                      {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Nose Weapon",
+                "id": "9a5f-e93c-fd89-8c85",
+                "defaultSelectionEntryId": "d574-6518-b0d0-af36",
+                "hidden": false,
+                "constraints": [
+                  {"id": "2d88-d1fc-401c-fc97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "c2bd-0b0b-4fd7-c9c4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Twin heavy bolter",
+                    "id": "d574-6518-b0d0-af36",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d107-1e89-9d3f-c9c7",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "37ff-02bf-1c15-9cec", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  },
+                  {
+                    "name": "Twin multi-melta",
+                    "id": "f64f-dc3f-1d9f-9dc9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6fad-2d0d-8ff9-5f8f",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "279c-1b41-1fbc-780a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  },
+                  {
+                    "name": "Typhoon missile launcher",
+                    "id": "8ce2-1fec-4b96-5ac2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "680d-646b-330b-4a8c",
+                    "type": "selectionEntry",
+                    "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "c9b3-8020-b249-9f5d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wing Weapons",
+                "id": "79ab-bcb2-4480-f874",
+                "defaultSelectionEntryId": "5130-43fd-c673-e900",
+                "hidden": false,
+                "constraints": [
+                  {"id": "2cc1-cf45-6678-bfb6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4e67-0b22-ea6a-c2d9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Two twin hellstrike launchers",
+                    "id": "5130-43fd-c673-e900",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "selectionEntries": [
+                      {
+                        "name": "Twin hellstrike launcher",
+                        "id": "fae1-6e0b-2368-b145",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "categoryLinks": [{"name": "Damage Dx Weapon", "id": "409f-68e1-602f-d9b9", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
+                        "constraints": [
+                          {"id": "4080-f460-ab3b-967d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "a183-01ce-26d2-cb34", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "f16a-640f-998f-913f", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ],
+                        "infoLinks": [
+                          {"name": "Anti", "id": "66f3-966c-3d3d-3df8", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
+                          {"name": "Twin-linked", "id": "e9d2-e043-1509-dbe0", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin hellstrike launcher",
+                            "id": "80c3-fabd-0323-b734",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {"name": "Range", "$text": "72\"", "typeId": "9896-9419-16a1-92fc"},
+                              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                              {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
+                              {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
+                              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                              {"name": "D", "$text": "D6", "typeId": "a354-c1c8-a745-f9e3"},
+                              {"name": "Keywords", "$text": "Anti-Fly 2+, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Two twin lascannons",
+                    "id": "bbea-bf67-1e95-1561",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Twin lascannon",
+                        "id": "d23a-b8ce-33bf-9726",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e008-470a-83cb-c5e6",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "8527-ed66-4349-146b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "416e-4f1b-e898-3d42", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ],
+                        "entryLinks": [
+                          {"name": "Weapon Modifications", "id": "d0a1-55b8-468d-18ea", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
+                        ]
+                      }
                     ]
                   }
                 ]
