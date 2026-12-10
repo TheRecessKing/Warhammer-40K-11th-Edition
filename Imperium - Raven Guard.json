@@ -18,7 +18,35 @@
         "targetId": "1b6d-dc06-5db9-c7d1",
         "type": "catalogue"
       },
-      {"name": "Imperium - Agents of the Imperium", "id": "d580-ac13-6238-5511", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
+      {"name": "Imperium - Agents of the Imperium", "id": "d580-ac13-6238-5511", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-6e59-e1ee-47ad-6ce5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-6e59-e1ee-47ad-6ce5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-6e59-e1ee-47ad-6ce5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-6e59-e1ee-47ad-6ce5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {"name": "Kayvaan Shrike", "id": "8ec7-1c8b-5540-5f14", "hidden": false, "import": true, "targetId": "339f-9776-243d-69a6", "type": "selectionEntry"},

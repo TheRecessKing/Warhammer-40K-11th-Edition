@@ -20,7 +20,35 @@
         "type": "catalogue"
       },
       {"name": "Imperium - Agents of the Imperium", "id": "4054-3d01-4b0f-3b17", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
-      {"name": "Library - Adeptus Astartes", "id": "54b3-af54-435e-83a3", "targetId": "2807-3676-0684-5739", "type": "catalogue"}
+      {"name": "Library - Adeptus Astartes", "id": "54b3-af54-435e-83a3", "targetId": "2807-3676-0684-5739", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-abac-bcd8-2afd-0b09",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-abac-bcd8-2afd-0b09",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-abac-bcd8-2afd-0b09",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-abac-bcd8-2afd-0b09",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {"name": "Chief Librarian Jonah Orion", "id": "94ad-4064-a80f-8b77", "hidden": false},
@@ -677,7 +705,7 @@
         ],
         "constraints": [{"id": "55d4-e63b-b766-29ef", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2135,7 +2163,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 290,
             "conditions": [
               {
                 "id": "1bd7-5d78-310c-d70e",
@@ -2169,7 +2197,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -2931,7 +2959,7 @@
           {"id": "33ef-cc69-801e-44cb", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "b86f-44e3-c772-fcbd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}],
         "entryLinks": [
           {"name": "Warlord", "id": "4583-a52b-252f-ade7", "hidden": false, "import": true, "sortIndex": 2, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"},
           {

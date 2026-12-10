@@ -1,0 +1,407 @@
+{
+  "catalogue": {
+    "name": "Library - Chaos Detachments",
+    "id": "lib-40k-v17-chaos-detachments",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Veterans Of The Long War",
+        "id": "lib-40k-v17-chaos-detachments-det-veterans-of-the-long-war",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Chaos Cult",
+        "id": "lib-40k-v17-chaos-detachments-det-chaos-cult",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Creations Of Bile",
+        "id": "lib-40k-v17-chaos-detachments-det-creations-of-bile",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Deceptions",
+        "id": "lib-40k-v17-chaos-detachments-det-deceptions",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Dread Talons",
+        "id": "lib-40k-v17-chaos-detachments-det-dread-talons",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Fellhammer Siege-Host",
+        "id": "lib-40k-v17-chaos-detachments-det-fellhammer-siege-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Pacts Of Damnation",
+        "id": "lib-40k-v17-chaos-detachments-det-pacts-of-damnation",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Renegade Raiders",
+        "id": "lib-40k-v17-chaos-detachments-det-renegade-raiders",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Soulforged Warpack",
+        "id": "lib-40k-v17-chaos-detachments-det-soulforged-warpack",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Daemonic Incursion",
+        "id": "lib-40k-v17-chaos-detachments-det-daemonic-incursion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Legion Of Excess",
+        "id": "lib-40k-v17-chaos-detachments-det-legion-of-excess",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Legion Of Shadows",
+        "id": "lib-40k-v17-chaos-detachments-det-legion-of-shadows",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Plauge Legion",
+        "id": "lib-40k-v17-chaos-detachments-det-plauge-legion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Scintillating Legions",
+        "id": "lib-40k-v17-chaos-detachments-det-scintillating-legions",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Blood Legions",
+        "id": "lib-40k-v17-chaos-detachments-det-blood-legions",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Infernal Lance",
+        "id": "lib-40k-v17-chaos-detachments-det-infernal-lance",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Houndpack Lance",
+        "id": "lib-40k-v17-chaos-detachments-det-houndpack-lance",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Iconoclast Fiefdom",
+        "id": "lib-40k-v17-chaos-detachments-det-iconoclast-fiefdom",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Traitoris Lance",
+        "id": "lib-40k-v17-chaos-detachments-det-traitoris-lance",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Warp-Forged Horde",
+        "id": "lib-40k-v17-chaos-detachments-det-warp-forged-horde",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Plague Company",
+        "id": "lib-40k-v17-chaos-detachments-det-plague-company",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Champions Of Contagion",
+        "id": "lib-40k-v17-chaos-detachments-det-champions-of-contagion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Death Lords",
+        "id": "lib-40k-v17-chaos-detachments-det-death-lords",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Flyblown Host",
+        "id": "lib-40k-v17-chaos-detachments-det-flyblown-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Mortarion'S Hammer",
+        "id": "lib-40k-v17-chaos-detachments-det-mortarion's-hammer",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Shamblerot Vectorium",
+        "id": "lib-40k-v17-chaos-detachments-det-shamblerot-vectorium",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Realms Of Chaos",
+        "id": "lib-40k-v17-chaos-detachments-det-realms-of-chaos",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Carnival Of Excess",
+        "id": "lib-40k-v17-chaos-detachments-det-carnival-of-excess",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Coterie Of The Conceited",
+        "id": "lib-40k-v17-chaos-detachments-det-coterie-of-the-conceited",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Mercurial Host",
+        "id": "lib-40k-v17-chaos-detachments-det-mercurial-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Rapid Evisceration",
+        "id": "lib-40k-v17-chaos-detachments-det-rapid-evisceration",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Pactbound Excess",
+        "id": "lib-40k-v17-chaos-detachments-det-pactbound-excess",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Grand Coven",
+        "id": "lib-40k-v17-chaos-detachments-det-grand-coven",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Changehost Of Deceit",
+        "id": "lib-40k-v17-chaos-detachments-det-changehost-of-deceit",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hexwarp Thrallband",
+        "id": "lib-40k-v17-chaos-detachments-det-hexwarp-thrallband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Rubricae Phalanx",
+        "id": "lib-40k-v17-chaos-detachments-det-rubricae-phalanx",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Warpforged Cabal",
+        "id": "lib-40k-v17-chaos-detachments-det-warpforged-cabal",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Warpmeld Pact",
+        "id": "lib-40k-v17-chaos-detachments-det-warpmeld-pact",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Ritual Of Regeneration",
+        "id": "lib-40k-v17-chaos-detachments-det-ritual-of-regeneration",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Sekhetar Cohort",
+        "id": "lib-40k-v17-chaos-detachments-det-sekhetar-cohort",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Servants Of Change",
+        "id": "lib-40k-v17-chaos-detachments-det-servants-of-change",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Berzerker Warband",
+        "id": "lib-40k-v17-chaos-detachments-det-berzerker-warband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Cult Of Blood",
+        "id": "lib-40k-v17-chaos-detachments-det-cult-of-blood",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Goretrack Onslaught",
+        "id": "lib-40k-v17-chaos-detachments-det-goretrack-onslaught",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Khorne Daemonkin",
+        "id": "lib-40k-v17-chaos-detachments-det-khorne-daemonkin",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Possessed Slaughterband",
+        "id": "lib-40k-v17-chaos-detachments-det-possessed-slaughterband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Brazen Engines",
+        "id": "lib-40k-v17-chaos-detachments-det-brazen-engines",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Butchers Of Khorne",
+        "id": "lib-40k-v17-chaos-detachments-det-butchers-of-khorne",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Vessels Of Wrath",
+        "id": "lib-40k-v17-chaos-detachments-det-vessels-of-wrath",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      }
+    ]
+  }
+}

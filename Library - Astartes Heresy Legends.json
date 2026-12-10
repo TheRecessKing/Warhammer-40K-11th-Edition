@@ -2548,7 +2548,7 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Damage Dx Weapon", "id": "388f-8e8c-88e3-ec3c", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}],
         "infoLinks": [{"name": "Melta", "id": "c623-1037-36e0-ca5d", "hidden": false, "targetId": "7cdb-fb99-44a9-8849", "type": "rule"}],
         "profiles": [
           {
@@ -3372,7 +3372,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Weapon Modifications",

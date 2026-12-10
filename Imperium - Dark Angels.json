@@ -19,7 +19,35 @@
         "targetId": "1b6d-dc06-5db9-c7d1",
         "type": "catalogue"
       },
-      {"name": "Imperium - Agents of the Imperium", "id": "f161-7bb8-b521-bc26", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
+      {"name": "Imperium - Agents of the Imperium", "id": "f161-7bb8-b521-bc26", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-470a-6daa-9014-12df",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-470a-6daa-9014-12df",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-470a-6daa-9014-12df",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-470a-6daa-9014-12df",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {"name": "Azrael", "id": "b567-3588-1d37-26e9", "hidden": false},

@@ -1,0 +1,135 @@
+{
+  "catalogue": {
+    "name": "Library - Adeptus Astartes Detachments",
+    "id": "lib-40k-v17-astartes-detachments",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Gladius Task Force",
+        "id": "lib-40k-v17-astartes-detachments-det-gladius-task-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Stormlance Task Force",
+        "id": "lib-40k-v17-astartes-detachments-det-stormlance-task-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Ironstorm Spearhead",
+        "id": "lib-40k-v17-astartes-detachments-det-ironstorm-spearhead",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Terminator Storm Force",
+        "id": "lib-40k-v17-astartes-detachments-det-terminator-storm-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Angelic Inheritors",
+        "id": "lib-40k-v17-astartes-detachments-det-angelic-inheritors",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Encarmine Speartip",
+        "id": "lib-40k-v17-astartes-detachments-det-encarmine-speartip",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Wrath Of The Doomed",
+        "id": "lib-40k-v17-astartes-detachments-det-wrath-of-the-doomed",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Glorious Crusade",
+        "id": "lib-40k-v17-astartes-detachments-det-glorious-crusade",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Righteous Crusaders",
+        "id": "lib-40k-v17-astartes-detachments-det-righteous-crusaders",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Companions Of Veehence",
+        "id": "lib-40k-v17-astartes-detachments-det-companions-of-veehence",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Godhammer Strike Force",
+        "id": "lib-40k-v17-astartes-detachments-det-godhammer-strike-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Wrathful Procession",
+        "id": "lib-40k-v17-astartes-detachments-det-wrathful-procession",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Champions Of Fenris",
+        "id": "lib-40k-v17-astartes-detachments-det-champions-of-fenris",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Saga Of The Beastslayer",
+        "id": "lib-40k-v17-astartes-detachments-det-saga-of-the-beastslayer",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Saga Of The Great Wolf",
+        "id": "lib-40k-v17-astartes-detachments-det-saga-of-the-great-wolf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      }
+    ]
+  }
+}

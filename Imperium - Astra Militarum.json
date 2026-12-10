@@ -28,7 +28,21 @@
       },
       {"name": "Imperium - Agents of the Imperium", "id": "4e1e-d351-d01e-df32", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
       {"name": "Library - Titans", "id": "60ee-b4f-eafc-93d1", "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
-      {"name": "Unaligned Forces", "id": "81c5-242b-44b9-7b1b", "targetId": "581a-46b9-5b86-44b7", "type": "catalogue"}
+      {"name": "Unaligned Forces", "id": "81c5-242b-44b9-7b1b", "targetId": "581a-46b9-5b86-44b7", "type": "catalogue"},
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-b0ae-12a5-c84-ea45",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-b0ae-12a5-c84-ea45",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {

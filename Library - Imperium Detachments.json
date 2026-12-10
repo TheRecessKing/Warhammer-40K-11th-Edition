@@ -1,0 +1,327 @@
+{
+  "catalogue": {
+    "name": "Library - Imperium Detachments",
+    "id": "lib-40k-v17-imperium-detachments",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Hallowed Martyrs",
+        "id": "lib-40k-v17-imperium-detachments-det-hallowed-martyrs",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Champions Of Faith",
+        "id": "lib-40k-v17-imperium-detachments-det-champions-of-faith",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Penitent Host",
+        "id": "lib-40k-v17-imperium-detachments-det-penitent-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Bringers Of Flame",
+        "id": "lib-40k-v17-imperium-detachments-det-bringers-of-flame",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Army Of Faith",
+        "id": "lib-40k-v17-imperium-detachments-det-army-of-faith",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Shield Host",
+        "id": "lib-40k-v17-imperium-detachments-det-shield-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Auric Champions",
+        "id": "lib-40k-v17-imperium-detachments-det-auric-champions",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Lions Of The Emperor",
+        "id": "lib-40k-v17-imperium-detachments-det-lions-of-the-emperor",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Talons Of The Emperor",
+        "id": "lib-40k-v17-imperium-detachments-det-talons-of-the-emperor",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Null Maiden Vigil",
+        "id": "lib-40k-v17-imperium-detachments-det-null-maiden-vigil",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Hunter Clade",
+        "id": "lib-40k-v17-imperium-detachments-det-hunter-clade",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Cohort Cybernetica",
+        "id": "lib-40k-v17-imperium-detachments-det-cohort-cybernetica",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Data-Psalm Conclave",
+        "id": "lib-40k-v17-imperium-detachments-det-data-psalm-conclave",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Explorator Maniple",
+        "id": "lib-40k-v17-imperium-detachments-det-explorator-maniple",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Haloscreed Battle Clade",
+        "id": "lib-40k-v17-imperium-detachments-det-haloscreed-battle-clade",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Rad-Zone Corps",
+        "id": "lib-40k-v17-imperium-detachments-det-rad-zone-corps",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Combined Arms",
+        "id": "lib-40k-v17-imperium-detachments-det-combined-arms",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Bridgehead Strike",
+        "id": "lib-40k-v17-imperium-detachments-det-bridgehead-strike",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Grizzled Company",
+        "id": "lib-40k-v17-imperium-detachments-det-grizzled-company",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hammer Of The Emperor",
+        "id": "lib-40k-v17-imperium-detachments-det-hammer-of-the-emperor",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Mechanised Assault",
+        "id": "lib-40k-v17-imperium-detachments-det-mechanised-assault",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Siege Regiment",
+        "id": "lib-40k-v17-imperium-detachments-det-siege-regiment",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Recon Element",
+        "id": "lib-40k-v17-imperium-detachments-det-recon-element",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Brotherhood Strike Force",
+        "id": "lib-40k-v17-imperium-detachments-det-brotherhood-strike-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Banishing Strike Force",
+        "id": "lib-40k-v17-imperium-detachments-det-banishing-strike-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Teleport Strike Force",
+        "id": "lib-40k-v17-imperium-detachments-det-teleport-strike-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Warp-Bane Task Force",
+        "id": "lib-40k-v17-imperium-detachments-det-warp-bane-task-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Imperial Fleet",
+        "id": "lib-40k-v17-imperium-detachments-det-imperial-fleet",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Ordo Hereticus Purgation Force",
+        "id": "lib-40k-v17-imperium-detachments-det-ordo-hereticus-purgation-force",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Ordo Malleus Daemonhunters",
+        "id": "lib-40k-v17-imperium-detachments-det-ordo-malleus-daemonhunters",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Ordo Xenos Alien Hunters",
+        "id": "lib-40k-v17-imperium-detachments-det-ordo-xenos-alien-hunters",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Freeblade Company",
+        "id": "lib-40k-v17-imperium-detachments-det-freeblade-company",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Gate Warden Lance",
+        "id": "lib-40k-v17-imperium-detachments-det-gate-warden-lance",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Questoris Companions",
+        "id": "lib-40k-v17-imperium-detachments-det-questoris-companions",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Spearhead-At-Arms",
+        "id": "lib-40k-v17-imperium-detachments-det-spearhead-at-arms",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Valourstrike Lance",
+        "id": "lib-40k-v17-imperium-detachments-det-valourstrike-lance",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Dominus Foebreakers",
+        "id": "lib-40k-v17-imperium-detachments-det-dominus-foebreakers",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Questor Forgepact",
+        "id": "lib-40k-v17-imperium-detachments-det-questor-forgepact",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Throne-Bonded Outriders",
+        "id": "lib-40k-v17-imperium-detachments-det-throne-bonded-outriders",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      }
+    ]
+  }
+}

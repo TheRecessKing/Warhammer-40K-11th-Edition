@@ -22,7 +22,21 @@
       {"name": "Imperium - Agents of the Imperium", "id": "a9de-79c6-ff31-ace3", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
       {"name": "Library - Titans", "id": "993e-4de7-67f6-59d2", "importRootEntries": true, "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
       {"name": "Imperium - Adeptus Mechanicus", "id": "d4a9-0d7e-4b3f-4d7c", "targetId": "77b9-2f66-3f9b-5cf3", "type": "catalogue"},
-      {"name": "Unaligned Forces", "id": "9718-cb2e-cc4a-29a7", "targetId": "581a-46b9-5b86-44b7", "type": "catalogue"}
+      {"name": "Unaligned Forces", "id": "9718-cb2e-cc4a-29a7", "targetId": "581a-46b9-5b86-44b7", "type": "catalogue"},
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-25dd-7aa0-6bf4-f2d5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-25dd-7aa0-6bf4-f2d5",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {"name": "Detachment", "id": "b9ee-35d4-2177-b643", "hidden": false, "import": true, "targetId": "5a84-ea91-b707-1656", "type": "selectionEntry"},

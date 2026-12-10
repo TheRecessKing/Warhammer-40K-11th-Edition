@@ -19,7 +19,21 @@
         "targetId": "1b6d-dc06-5db9-c7d1",
         "type": "catalogue"
       },
-      {"name": "Library - Adeptus Astartes", "id": "462c-ce00-ad4c-8a55", "importRootEntries": true, "targetId": "2807-3676-0684-5739", "type": "catalogue"}
+      {"name": "Library - Adeptus Astartes", "id": "462c-ce00-ad4c-8a55", "importRootEntries": true, "targetId": "2807-3676-0684-5739", "type": "catalogue"},
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-b00-cd86-4b4c-97ba",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-b00-cd86-4b4c-97ba",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {
@@ -2653,7 +2667,7 @@
           {"name": "Officio Assassinorum", "id": "0029-cbc7-e205-8c11", "hidden": false, "primary": false, "targetId": "a4ee-37ff-8c62-fd6b"}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -13288,7 +13302,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -19283,7 +19297,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},

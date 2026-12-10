@@ -12,7 +12,35 @@
     "catalogueLinks": [
       {"name": "Imperium - Space Marines", "id": "58f2-3ff2-63db-c44f", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"},
       {"name": "Imperium - Imperial Knights - Library", "id": "c928-54a6-64c3-7d5", "importRootEntries": true, "targetId": "1b6d-dc06-5db9-c7d1", "type": "catalogue"},
-      {"name": "Imperium - Agents of the Imperium", "id": "fcde-dbec-a498-fb3d", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
+      {"name": "Imperium - Agents of the Imperium", "id": "fcde-dbec-a498-fb3d", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-f27e-18c0-b73e-748e",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-f27e-18c0-b73e-748e",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-f27e-18c0-b73e-748e",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-f27e-18c0-b73e-748e",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {"name": "Iron Father Feirros", "id": "545-17a0-487d-d535", "hidden": false, "import": true, "targetId": "6c9d-4ec3-69dd-90b2", "type": "selectionEntry"},

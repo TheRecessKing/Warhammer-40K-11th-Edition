@@ -14,7 +14,28 @@
       {"name": "Library - Astartes Heresy Legends", "id": "ab59-7c23-a58c-f8d5", "importRootEntries": true, "targetId": "ac3b-689c-4ad4-70cb", "type": "catalogue"},
       {"name": "Library - Titans", "id": "53cd-cf73-8ced-dd24", "importRootEntries": true, "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
       {"name": "Unaligned Forces", "id": "0631-ff5c-6bb7-c465", "importRootEntries": true, "targetId": "581a-46b9-5b86-44b7", "type": "catalogue"},
-      {"name": "Chaos - Daemons Library", "id": "8d73-4c2c-ee96-af16", "targetId": "b45c-af22-788a-dfd6", "type": "catalogue"}
+      {"name": "Chaos - Daemons Library", "id": "8d73-4c2c-ee96-af16", "targetId": "b45c-af22-788a-dfd6", "type": "catalogue"},
+      {
+        "name": "Library - Chaos Shared Units",
+        "id": "link-lib-40k-v17-chaos-units-df9a-59b2-f464-59ad",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-chaos-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Chaos Detachments",
+        "id": "link-lib-40k-v17-chaos-detachments-df9a-59b2-f464-59ad",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-chaos-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-df9a-59b2-f464-59ad",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {"name": "Angron", "id": "8a1c-5832-fe04-fd64", "hidden": false},
@@ -5126,7 +5147,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 330},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 350},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -6011,7 +6032,7 @@
           {"id": "b004-9e9d-6fd9-b15b", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -6914,7 +6935,7 @@
           {"id": "66f3-99f4-403b-8314", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 105},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -7796,7 +7817,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 170},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -12382,7 +12403,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125}],
             "selectionEntries": [
               {
                 "name": "Chainblades",
@@ -12573,7 +12594,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -12865,7 +12886,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+            "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135}],
             "selectionEntries": [
               {
                 "name": "Chainblades",

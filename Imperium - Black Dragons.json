@@ -20,7 +20,35 @@
         "type": "catalogue"
       },
       {"name": "Imperium - Agents of the Imperium", "id": "0f86-543e-f06e-c3c9", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
-      {"name": "Library - Adeptus Astartes", "id": "b4e7-56c4-45e3-4baa", "targetId": "2807-3676-0684-5739", "type": "catalogue"}
+      {"name": "Library - Adeptus Astartes", "id": "b4e7-56c4-45e3-4baa", "targetId": "2807-3676-0684-5739", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-3191-90d6-94f4-76a2",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-3191-90d6-94f4-76a2",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-3191-90d6-94f4-76a2",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-3191-90d6-94f4-76a2",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {"name": "Captain Zartath", "id": "0054-3693-6f2b-fa2b", "hidden": false},
@@ -1879,7 +1907,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -2036,7 +2064,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 150,
+            "value": 170,
             "conditions": [
               {
                 "id": "72b5-4aae-2c3a-b583",
@@ -2587,7 +2615,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2754,7 +2782,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "id": "f1da-993c-6f3a-5c61",
@@ -3421,7 +3449,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 290,
             "conditions": [
               {
                 "id": "e793-b2d6-1e9a-a96c",
@@ -3455,7 +3483,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -4357,7 +4385,7 @@
           {"id": "d4bc-8cc3-2401-de38", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
           {"id": "5956-8f54-9d67-1eaa", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}],
         "entryLinks": [
           {"name": "Warlord", "id": "05ad-692f-bcef-ca77", "hidden": false, "import": true, "sortIndex": 2, "targetId": "caa-f869-3cbd-b48e", "type": "selectionEntry"},
           {

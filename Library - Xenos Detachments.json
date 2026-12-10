@@ -1,0 +1,607 @@
+{
+  "catalogue": {
+    "name": "Library - Xenos Detachments",
+    "id": "lib-40k-v17-xenos-detachments",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Battle Host",
+        "id": "lib-40k-v17-xenos-detachments-det-battle-host",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Armour Of Wisdom",
+        "id": "lib-40k-v17-xenos-detachments-det-armour-of-wisdom",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Devoted Of Ynnead",
+        "id": "lib-40k-v17-xenos-detachments-det-devoted-of-ynnead",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Guardian Battlehost",
+        "id": "lib-40k-v17-xenos-detachments-det-guardian-battlehost",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Spirit Conclave",
+        "id": "lib-40k-v17-xenos-detachments-det-spirit-conclave",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Unbounded Stride",
+        "id": "lib-40k-v17-xenos-detachments-det-unbounded-stride",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Warhost",
+        "id": "lib-40k-v17-xenos-detachments-det-warhost",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Shadows Of The Arena",
+        "id": "lib-40k-v17-xenos-detachments-det-shadows-of-the-arena",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Realspace Raiders",
+        "id": "lib-40k-v17-xenos-detachments-det-realspace-raiders",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Covenite Coterie",
+        "id": "lib-40k-v17-xenos-detachments-det-covenite-coterie",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Kabal Of The Black Heart",
+        "id": "lib-40k-v17-xenos-detachments-det-kabal-of-the-black-heart",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Reaper'S Wagers",
+        "id": "lib-40k-v17-xenos-detachments-det-reaper's-wagers",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Skysplinter Assault",
+        "id": "lib-40k-v17-xenos-detachments-det-skysplinter-assault",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Wych Cult Of The Red Grief",
+        "id": "lib-40k-v17-xenos-detachments-det-wych-cult-of-the-red-grief",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Host Of Ascension",
+        "id": "lib-40k-v17-xenos-detachments-det-host-of-ascension",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Biosanctic Broodsurge",
+        "id": "lib-40k-v17-xenos-detachments-det-biosanctic-broodsurge",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Brood Brothers Auxilia",
+        "id": "lib-40k-v17-xenos-detachments-det-brood-brothers-auxilia",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Final Day",
+        "id": "lib-40k-v17-xenos-detachments-det-final-day",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Outlander Claw",
+        "id": "lib-40k-v17-xenos-detachments-det-outlander-claw",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Xenocreed Congregation",
+        "id": "lib-40k-v17-xenos-detachments-det-xenocreed-congregation",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hearthband",
+        "id": "lib-40k-v17-xenos-detachments-det-hearthband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Brandfast Oathband",
+        "id": "lib-40k-v17-xenos-detachments-det-brandfast-oathband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Dêlve Assault Shift",
+        "id": "lib-40k-v17-xenos-detachments-det-dêlve-assault-shift",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hearthfyre Arsenal",
+        "id": "lib-40k-v17-xenos-detachments-det-hearthfyre-arsenal",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Mercenary Oathband",
+        "id": "lib-40k-v17-xenos-detachments-det-mercenary-oathband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Needgaârd Oathband",
+        "id": "lib-40k-v17-xenos-detachments-det-needgaârd-oathband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Persecution Prospect",
+        "id": "lib-40k-v17-xenos-detachments-det-persecution-prospect",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Armoured Trailblazers",
+        "id": "lib-40k-v17-xenos-detachments-det-armoured-trailblazers",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Farseekers",
+        "id": "lib-40k-v17-xenos-detachments-det-farseekers",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Hearthguard Covenant",
+        "id": "lib-40k-v17-xenos-detachments-det-hearthguard-covenant",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Awakened Dynasty",
+        "id": "lib-40k-v17-xenos-detachments-det-awakened-dynasty",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Starshatter Arsenal",
+        "id": "lib-40k-v17-xenos-detachments-det-starshatter-arsenal",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Annihilation Legion",
+        "id": "lib-40k-v17-xenos-detachments-det-annihilation-legion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Canoptek Court",
+        "id": "lib-40k-v17-xenos-detachments-det-canoptek-court",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Cryptek Conclave",
+        "id": "lib-40k-v17-xenos-detachments-det-cryptek-conclave",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Cursed Legion",
+        "id": "lib-40k-v17-xenos-detachments-det-cursed-legion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hypercrypt Legion",
+        "id": "lib-40k-v17-xenos-detachments-det-hypercrypt-legion",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Obeisance Phalanx",
+        "id": "lib-40k-v17-xenos-detachments-det-obeisance-phalanx",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Pantheon Of Woe",
+        "id": "lib-40k-v17-xenos-detachments-det-pantheon-of-woe",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Hand Of The Dynasty",
+        "id": "lib-40k-v17-xenos-detachments-det-hand-of-the-dynasty",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Skyshroud Spearhead",
+        "id": "lib-40k-v17-xenos-detachments-det-skyshroud-spearhead",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "The Phaeron'S Armoury",
+        "id": "lib-40k-v17-xenos-detachments-det-the-phaeron's-armoury",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "War Horde",
+        "id": "lib-40k-v17-xenos-detachments-det-war-horde",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Blitz Brigade",
+        "id": "lib-40k-v17-xenos-detachments-det-blitz-brigade",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Brute Bosses",
+        "id": "lib-40k-v17-xenos-detachments-det-brute-bosses",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Bully Boyz",
+        "id": "lib-40k-v17-xenos-detachments-det-bully-boyz",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Da Big Hunt",
+        "id": "lib-40k-v17-xenos-detachments-det-da-big-hunt",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Dread Mob",
+        "id": "lib-40k-v17-xenos-detachments-det-dread-mob",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Flyboyz",
+        "id": "lib-40k-v17-xenos-detachments-det-flyboyz",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Green Tide",
+        "id": "lib-40k-v17-xenos-detachments-det-green-tide",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Kult Of Speed",
+        "id": "lib-40k-v17-xenos-detachments-det-kult-of-speed",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Madcap Meks",
+        "id": "lib-40k-v17-xenos-detachments-det-madcap-meks",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Runt Swarm",
+        "id": "lib-40k-v17-xenos-detachments-det-runt-swarm",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Shoota Boyz",
+        "id": "lib-40k-v17-xenos-detachments-det-shoota-boyz",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Taktikal Brigade",
+        "id": "lib-40k-v17-xenos-detachments-det-taktikal-brigade",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Wreckas",
+        "id": "lib-40k-v17-xenos-detachments-det-wreckas",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Wurrband",
+        "id": "lib-40k-v17-xenos-detachments-det-wurrband",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Mont'Ka",
+        "id": "lib-40k-v17-xenos-detachments-det-mont'ka",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Retaliation Cadre",
+        "id": "lib-40k-v17-xenos-detachments-det-retaliation-cadre",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Kauyon",
+        "id": "lib-40k-v17-xenos-detachments-det-kauyon",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Kroot Hunting Pack",
+        "id": "lib-40k-v17-xenos-detachments-det-kroot-hunting-pack",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Advanced Acquisition Cadre",
+        "id": "lib-40k-v17-xenos-detachments-det-advanced-acquisition-cadre",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Auxiliary Cadre",
+        "id": "lib-40k-v17-xenos-detachments-det-auxiliary-cadre",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Experimental Prototype Cadre",
+        "id": "lib-40k-v17-xenos-detachments-det-experimental-prototype-cadre",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Invasion Fleet",
+        "id": "lib-40k-v17-xenos-detachments-det-invasion-fleet",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Subterranean Assault",
+        "id": "lib-40k-v17-xenos-detachments-det-subterranean-assault",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3}]
+      },
+      {
+        "name": "Assimilation Swarm",
+        "id": "lib-40k-v17-xenos-detachments-det-assimilation-swarm",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Crusher Stampede",
+        "id": "lib-40k-v17-xenos-detachments-det-crusher-stampede",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Synaptic Nexus",
+        "id": "lib-40k-v17-xenos-detachments-det-synaptic-nexus",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Vanguard Onslaught",
+        "id": "lib-40k-v17-xenos-detachments-det-vanguard-onslaught",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
+      },
+      {
+        "name": "Ambush Predators",
+        "id": "lib-40k-v17-xenos-detachments-det-ambush-predators",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Talons Of The Norn Queen",
+        "id": "lib-40k-v17-xenos-detachments-det-talons-of-the-norn-queen",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Unending Swarm",
+        "id": "lib-40k-v17-xenos-detachments-det-unending-swarm",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
+        "name": "Warrior Bioform Onslaught",
+        "id": "lib-40k-v17-xenos-detachments-det-warrior-bioform-onslaught",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      }
+    ]
+  }
+}

@@ -13,7 +13,21 @@
       {"name": "Chaos - Chaos Knights Library", "id": "bbb1-4f45-fafb-fc09", "importRootEntries": true, "targetId": "8106-aad2-918a-9ac", "type": "catalogue"},
       {"name": "Chaos - Daemons Library", "id": "4386-7333-134-9a18", "importRootEntries": true, "targetId": "b45c-af22-788a-dfd6", "type": "catalogue"},
       {"name": "Library - Titans", "id": "9edd-ef10-2070-22d6", "importRootEntries": true, "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
-      {"name": "Chaos - Chaos Space Marines", "id": "a2ac-e47e-3564-2776", "targetId": "c8da-e875-58f7-f6d6", "type": "catalogue"}
+      {"name": "Chaos - Chaos Space Marines", "id": "a2ac-e47e-3564-2776", "targetId": "c8da-e875-58f7-f6d6", "type": "catalogue"},
+      {
+        "name": "Library - Chaos Detachments",
+        "id": "link-lib-40k-v17-chaos-detachments-46d8-abc8-ef3a-9f85",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-chaos-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-46d8-abc8-ef3a-9f85",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {

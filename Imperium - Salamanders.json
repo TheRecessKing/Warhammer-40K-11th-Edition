@@ -12,7 +12,35 @@
     "catalogueLinks": [
       {"name": "Imperium - Space Marines", "id": "8bc3-7260-40f5-5674", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"},
       {"name": "Imperium - Imperial Knights - Library", "id": "3100-654a-4c35-f95c", "targetId": "1b6d-dc06-5db9-c7d1", "type": "catalogue"},
-      {"name": "Imperium - Agents of the Imperium", "id": "661e-916a-c8ec-22a3", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
+      {"name": "Imperium - Agents of the Imperium", "id": "661e-916a-c8ec-22a3", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-2261-79a5-19d9-1668",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-2261-79a5-19d9-1668",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-2261-79a5-19d9-1668",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-2261-79a5-19d9-1668",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [{"name": "Adrax Agatone", "id": "fca1-9ff0-bf21-b99f", "hidden": false}],
     "entryLinks": [

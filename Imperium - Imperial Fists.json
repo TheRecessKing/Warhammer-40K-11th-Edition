@@ -11,7 +11,35 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
       {"name": "Imperium - Agents of the Imperium", "id": "1781-a2e9-cb3e-1f49", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
-      {"name": "Imperium - Space Marines", "id": "6ab-d4bf-f407-e939", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"}
+      {"name": "Imperium - Space Marines", "id": "6ab-d4bf-f407-e939", "importRootEntries": true, "targetId": "e0af-67df-9d63-8fb7", "type": "catalogue"},
+      {
+        "name": "Library - Adeptus Astartes Units",
+        "id": "link-lib-40k-v17-astartes-units-5d6e-fd3-330a-11dd",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-units",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-5d6e-fd3-330a-11dd",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-5d6e-fd3-330a-11dd",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-5d6e-fd3-330a-11dd",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {"name": "Darnath Lysander", "id": "1b9c-5fc3-d8c7-46fa", "hidden": false, "import": true, "targetId": "eecd-6976-6410-1e42", "type": "selectionEntry"},

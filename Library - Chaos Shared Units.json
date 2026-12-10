@@ -1,0 +1,335 @@
+{
+  "catalogue": {
+    "name": "Library - Chaos Shared Units",
+    "id": "lib-40k-v17-chaos-units",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Abaddon The Despoiler",
+        "id": "lib-40k-v17-chaos-units-unit-abaddon-the-despoiler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 295}]
+      },
+      {
+        "name": "Accursed Cultists",
+        "id": "lib-40k-v17-chaos-units-unit-accursed-cultists",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Chaos Bikers",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-bikers",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Chaos Land Raider",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-land-raider",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 240}]
+      },
+      {
+        "name": "Chaos Lord",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-lord",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Chaos Lord In Terminator Armour",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-lord-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Chaos Lord With Jump Pack",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-lord-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Chaos Predator Annihilator",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-predator-annihilator",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Chaos Predator Destructor",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-predator-destructor",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Chaos Rhino",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-rhino",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Chaos Spawn",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-spawn",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Chaos Terminators",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-terminators",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Chaos Vindicator",
+        "id": "lib-40k-v17-chaos-units-unit-chaos-vindicator",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 185}]
+      },
+      {
+        "name": "Chosen",
+        "id": "lib-40k-v17-chaos-units-unit-chosen",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125}]
+      },
+      {
+        "name": "Cultist Mob",
+        "id": "lib-40k-v17-chaos-units-unit-cultist-mob",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50}]
+      },
+      {
+        "name": "Cypher",
+        "id": "lib-40k-v17-chaos-units-unit-cypher",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Dark Apostle",
+        "id": "lib-40k-v17-chaos-units-unit-dark-apostle",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65}]
+      },
+      {
+        "name": "Dark Commune",
+        "id": "lib-40k-v17-chaos-units-unit-dark-commune",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Defiler",
+        "id": "lib-40k-v17-chaos-units-unit-defiler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 290}]
+      },
+      {
+        "name": "Fabius Bile",
+        "id": "lib-40k-v17-chaos-units-unit-fabius-bile",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Forgefiend",
+        "id": "lib-40k-v17-chaos-units-unit-forgefiend",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Havocs",
+        "id": "lib-40k-v17-chaos-units-unit-havocs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Helbrute",
+        "id": "lib-40k-v17-chaos-units-unit-helbrute",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Heldrake",
+        "id": "lib-40k-v17-chaos-units-unit-heldrake",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 205}]
+      },
+      {
+        "name": "Heretic Astartes Daemon Prince",
+        "id": "lib-40k-v17-chaos-units-unit-heretic-astartes-daemon-prince",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Heretic Astartes Daemon Prince With Wings",
+        "id": "lib-40k-v17-chaos-units-unit-heretic-astartes-daemon-prince-with-wings",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Huron Blackheart",
+        "id": "lib-40k-v17-chaos-units-unit-huron-blackheart",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Legionaries",
+        "id": "lib-40k-v17-chaos-units-unit-legionaries",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Master Of Executions",
+        "id": "lib-40k-v17-chaos-units-unit-master-of-executions",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Master Of Possession",
+        "id": "lib-40k-v17-chaos-units-unit-master-of-possession",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Maulerfiend",
+        "id": "lib-40k-v17-chaos-units-unit-maulerfiend",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Nemesis Claw",
+        "id": "lib-40k-v17-chaos-units-unit-nemesis-claw",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Obliterators",
+        "id": "lib-40k-v17-chaos-units-unit-obliterators",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160}]
+      },
+      {
+        "name": "Possessed",
+        "id": "lib-40k-v17-chaos-units-unit-possessed",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Raptors",
+        "id": "lib-40k-v17-chaos-units-unit-raptors",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Sorcerer",
+        "id": "lib-40k-v17-chaos-units-unit-sorcerer",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "Sorcerer In Terminator Armour",
+        "id": "lib-40k-v17-chaos-units-unit-sorcerer-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Vashtorr The Arkifane",
+        "id": "lib-40k-v17-chaos-units-unit-vashtorr-the-arkifane",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175}]
+      },
+      {
+        "name": "Venomcrawler",
+        "id": "lib-40k-v17-chaos-units-unit-venomcrawler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Warpsmith",
+        "id": "lib-40k-v17-chaos-units-unit-warpsmith",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      }
+    ]
+  }
+}

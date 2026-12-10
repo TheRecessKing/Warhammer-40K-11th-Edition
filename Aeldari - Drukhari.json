@@ -11,7 +11,23 @@
     "revision": 2,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
-    "catalogueLinks": [{"name": "Aeldari - Aeldari Library", "id": "d965-4d5b-d10b-350b", "targetId": "dfcf-1214-b57-2205", "type": "catalogue"}],
+    "catalogueLinks": [
+      {"name": "Aeldari - Aeldari Library", "id": "d965-4d5b-d10b-350b", "targetId": "dfcf-1214-b57-2205", "type": "catalogue"},
+      {
+        "name": "Library - Xenos Detachments",
+        "id": "link-lib-40k-v17-xenos-detachments-38de-521f-1ce0-44a0",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-xenos-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Wargear and Support",
+        "id": "link-lib-40k-v17-wargear-support-38de-521f-1ce0-44a0",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-wargear-support",
+        "type": "catalogue"
+      }
+    ],
     "entryLinks": [
       {"name": "Archon", "id": "f96f-85f3-fda6-40d9", "hidden": false, "import": true, "targetId": "5c1c-fa4a-3234-c711", "type": "selectionEntry"},
       {"name": "Beastmaster [Legends]", "id": "e44f-a5c6-e78-cce4", "hidden": false, "import": true, "targetId": "f99a-af49-64c0-9bed", "type": "selectionEntry"},

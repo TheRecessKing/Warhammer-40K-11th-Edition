@@ -1,0 +1,1103 @@
+{
+  "catalogue": {
+    "name": "Library - Wargear and Support",
+    "id": "lib-40k-v17-wargear-support",
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-352e-adc2-7639-d610",
+    "gameSystemRevision": 18,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "sharedSelectionEntries": [
+      {
+        "name": "Aggressor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-aggressor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Ancient",
+        "id": "lib-40k-v17-wargear-support-unit-ancient",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 40}]
+      },
+      {
+        "name": "Ancient In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-ancient-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Apothecary",
+        "id": "lib-40k-v17-wargear-support-unit-apothecary",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 45}]
+      },
+      {
+        "name": "Apothecary Biologis",
+        "id": "lib-40k-v17-wargear-support-unit-apothecary-biologis",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "Assault Intercessor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-assault-intercessor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Assault Intercessors With Jump Packs",
+        "id": "lib-40k-v17-wargear-support-unit-assault-intercessors-with-jump-packs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Astraeus",
+        "id": "lib-40k-v17-wargear-support-unit-astraeus",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 550}]
+      },
+      {
+        "name": "Ballistus Dreadnought",
+        "id": "lib-40k-v17-wargear-support-unit-ballistus-dreadnought",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 150}]
+      },
+      {
+        "name": "Bladeguard Ancient",
+        "id": "lib-40k-v17-wargear-support-unit-bladeguard-ancient",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Bladeguard Veteran Squad",
+        "id": "lib-40k-v17-wargear-support-unit-bladeguard-veteran-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Brutalis Dreadnought",
+        "id": "lib-40k-v17-wargear-support-unit-brutalis-dreadnought",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160}]
+      },
+      {
+        "name": "Captain",
+        "id": "lib-40k-v17-wargear-support-unit-captain",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Captain In Gravis Armour",
+        "id": "lib-40k-v17-wargear-support-unit-captain-in-gravis-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Captain In Phobos Armour",
+        "id": "lib-40k-v17-wargear-support-unit-captain-in-phobos-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Captain In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-captain-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Captain On Bike",
+        "id": "lib-40k-v17-wargear-support-unit-captain-on-bike",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Captain With Jump Pack",
+        "id": "lib-40k-v17-wargear-support-unit-captain-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Chaplain",
+        "id": "lib-40k-v17-wargear-support-unit-chaplain",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "Chaplain In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-chaplain-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Chaplain On Bike",
+        "id": "lib-40k-v17-wargear-support-unit-chaplain-on-bike",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Chaplain With Jump Pack",
+        "id": "lib-40k-v17-wargear-support-unit-chaplain-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Company Heroes",
+        "id": "lib-40k-v17-wargear-support-unit-company-heroes",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135}]
+      },
+      {
+        "name": "Damned Legionnaires",
+        "id": "lib-40k-v17-wargear-support-unit-damned-legionnaires",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Desolation Squad",
+        "id": "lib-40k-v17-wargear-support-unit-desolation-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 140}]
+      },
+      {
+        "name": "Drop Pod",
+        "id": "lib-40k-v17-wargear-support-unit-drop-pod",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "Eliminator Squad",
+        "id": "lib-40k-v17-wargear-support-unit-eliminator-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Eradicator Squad With Heavy Bolters",
+        "id": "lib-40k-v17-wargear-support-unit-eradicator-squad-with-heavy-bolters",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}]
+      },
+      {
+        "name": "Eradicator Squad With Melta Rifles",
+        "id": "lib-40k-v17-wargear-support-unit-eradicator-squad-with-melta-rifles",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Firestrike Servo-Turrets",
+        "id": "lib-40k-v17-wargear-support-unit-firestrike-servo-turrets",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Gladiator Lancer",
+        "id": "lib-40k-v17-wargear-support-unit-gladiator-lancer",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160}]
+      },
+      {
+        "name": "Gladiator Reaper",
+        "id": "lib-40k-v17-wargear-support-unit-gladiator-reaper",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Gladiator Valiant",
+        "id": "lib-40k-v17-wargear-support-unit-gladiator-valiant",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Heavy Intercessor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-heavy-intercessor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115}]
+      },
+      {
+        "name": "Hellblaster Squad",
+        "id": "lib-40k-v17-wargear-support-unit-hellblaster-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115}]
+      },
+      {
+        "name": "Impulsor",
+        "id": "lib-40k-v17-wargear-support-unit-impulsor",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Inceptor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-inceptor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Incursor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-incursor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Infernus Squad",
+        "id": "lib-40k-v17-wargear-support-unit-infernus-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Infiltrator Squad",
+        "id": "lib-40k-v17-wargear-support-unit-infiltrator-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Intercessor Squad",
+        "id": "lib-40k-v17-wargear-support-unit-intercessor-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Invader Atvs",
+        "id": "lib-40k-v17-wargear-support-unit-invader-atvs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65}]
+      },
+      {
+        "name": "Invictor Tactical Warsuit",
+        "id": "lib-40k-v17-wargear-support-unit-invictor-tactical-warsuit",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 145}]
+      },
+      {
+        "name": "Judiciar",
+        "id": "lib-40k-v17-wargear-support-unit-judiciar",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50}]
+      },
+      {
+        "name": "Land Raider",
+        "id": "lib-40k-v17-wargear-support-unit-land-raider",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 245}]
+      },
+      {
+        "name": "Land Raider Crusader",
+        "id": "lib-40k-v17-wargear-support-unit-land-raider-crusader",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 220}]
+      },
+      {
+        "name": "Land Raider Redeemer",
+        "id": "lib-40k-v17-wargear-support-unit-land-raider-redeemer",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 260}]
+      },
+      {
+        "name": "Land Speeder",
+        "id": "lib-40k-v17-wargear-support-unit-land-speeder",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115}]
+      },
+      {
+        "name": "Librarian",
+        "id": "lib-40k-v17-wargear-support-unit-librarian",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Librarian In Phobos Armour",
+        "id": "lib-40k-v17-wargear-support-unit-librarian-in-phobos-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Librarian In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-librarian-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Lieutenant",
+        "id": "lib-40k-v17-wargear-support-unit-lieutenant",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50}]
+      },
+      {
+        "name": "Lieutenant In Phobos Armour",
+        "id": "lib-40k-v17-wargear-support-unit-lieutenant-in-phobos-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 40}]
+      },
+      {
+        "name": "Lieutenant With Combi-Weapon",
+        "id": "lib-40k-v17-wargear-support-unit-lieutenant-with-combi-weapon",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Outrider Squad",
+        "id": "lib-40k-v17-wargear-support-unit-outrider-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Redemptor Dreadnought",
+        "id": "lib-40k-v17-wargear-support-unit-redemptor-dreadnought",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Reiver Squad",
+        "id": "lib-40k-v17-wargear-support-unit-reiver-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Repulsor",
+        "id": "lib-40k-v17-wargear-support-unit-repulsor",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 200}]
+      },
+      {
+        "name": "Repulsor Executioner",
+        "id": "lib-40k-v17-wargear-support-unit-repulsor-executioner",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 270}]
+      },
+      {
+        "name": "Rhino",
+        "id": "lib-40k-v17-wargear-support-unit-rhino",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Scout Squad",
+        "id": "lib-40k-v17-wargear-support-unit-scout-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65}]
+      },
+      {
+        "name": "Sternguard Veteran Squad",
+        "id": "lib-40k-v17-wargear-support-unit-sternguard-veteran-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 105}]
+      },
+      {
+        "name": "Storm Speeder Hailstrike",
+        "id": "lib-40k-v17-wargear-support-unit-storm-speeder-hailstrike",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Storm Speeder Hammerstrike",
+        "id": "lib-40k-v17-wargear-support-unit-storm-speeder-hammerstrike",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 140}]
+      },
+      {
+        "name": "Storm Speeder Thunderstrike",
+        "id": "lib-40k-v17-wargear-support-unit-storm-speeder-thunderstrike",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 155}]
+      },
+      {
+        "name": "Techmarine",
+        "id": "lib-40k-v17-wargear-support-unit-techmarine",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 55}]
+      },
+      {
+        "name": "Terminator Assault Squad",
+        "id": "lib-40k-v17-wargear-support-unit-terminator-assault-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 170}]
+      },
+      {
+        "name": "Terminator Squad",
+        "id": "lib-40k-v17-wargear-support-unit-terminator-squad",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 190}]
+      },
+      {
+        "name": "Thunderhawk Gunship",
+        "id": "lib-40k-v17-wargear-support-unit-thunderhawk-gunship",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 850}]
+      },
+      {
+        "name": "Vanguard Veteran Squad With Jump Packs",
+        "id": "lib-40k-v17-wargear-support-unit-vanguard-veteran-squad-with-jump-packs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}]
+      },
+      {
+        "name": "Vengor Launcher",
+        "id": "lib-40k-v17-wargear-support-wg-vengor-launcher",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Las Fusil",
+        "id": "lib-40k-v17-wargear-support-wg-las-fusil",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Orbital Comms Array",
+        "id": "lib-40k-v17-wargear-support-wg-orbital-comms-array",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+      },
+      {
+        "name": "Bellicatus Missile Array",
+        "id": "lib-40k-v17-wargear-support-wg-bellicatus-missile-array",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Ironhail Skytalon Array",
+        "id": "lib-40k-v17-wargear-support-wg-ironhail-skytalon-array",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Multi-Melta",
+        "id": "lib-40k-v17-wargear-support-wg-multi-melta",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Macro Plasma Incinerator",
+        "id": "lib-40k-v17-wargear-support-wg-macro-plasma-incinerator",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+      },
+      {
+        "name": "Heavy Laser Destroyer",
+        "id": "lib-40k-v17-wargear-support-wg-heavy-laser-destroyer",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+      },
+      {
+        "name": "Storm Shield",
+        "id": "lib-40k-v17-wargear-support-wg-storm-shield",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+      },
+      {
+        "name": "Chainfist",
+        "id": "lib-40k-v17-wargear-support-wg-chainfist",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 5}]
+      },
+      {
+        "name": "Cyclone Missile Launcher",
+        "id": "lib-40k-v17-wargear-support-wg-cyclone-missile-launcher",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
+      },
+      {
+        "name": "Astorath",
+        "id": "lib-40k-v17-wargear-support-unit-astorath",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Baal Predator",
+        "id": "lib-40k-v17-wargear-support-unit-baal-predator",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 145}]
+      },
+      {
+        "name": "Blood Angels Captain",
+        "id": "lib-40k-v17-wargear-support-unit-blood-angels-captain",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Blood Angels Chaplain With Jump Pack",
+        "id": "lib-40k-v17-wargear-support-unit-blood-angels-chaplain-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Chief Librarian Mephiston",
+        "id": "lib-40k-v17-wargear-support-unit-chief-librarian-mephiston",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160}]
+      },
+      {
+        "name": "Commander Dante",
+        "id": "lib-40k-v17-wargear-support-unit-commander-dante",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Death Company Captain",
+        "id": "lib-40k-v17-wargear-support-unit-death-company-captain",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Death Company Captain With Jump Pack",
+        "id": "lib-40k-v17-wargear-support-unit-death-company-captain-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Death Company Dreadnought",
+        "id": "lib-40k-v17-wargear-support-unit-death-company-dreadnought",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Death Company Marines",
+        "id": "lib-40k-v17-wargear-support-unit-death-company-marines",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Death Company Marines With Jump Packs",
+        "id": "lib-40k-v17-wargear-support-unit-death-company-marines-with-jump-packs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Lemartes",
+        "id": "lib-40k-v17-wargear-support-unit-lemartes",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Sanguinary Guard",
+        "id": "lib-40k-v17-wargear-support-unit-sanguinary-guard",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 135}]
+      },
+      {
+        "name": "Sanguinary Priest",
+        "id": "lib-40k-v17-wargear-support-unit-sanguinary-priest",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "The Sanguinor",
+        "id": "lib-40k-v17-wargear-support-unit-the-sanguinor",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Abaddon The Despoiler",
+        "id": "lib-40k-v17-wargear-support-unit-abaddon-the-despoiler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 295}]
+      },
+      {
+        "name": "Accursed Cultists",
+        "id": "lib-40k-v17-wargear-support-unit-accursed-cultists",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Chaos Bikers",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-bikers",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Chaos Land Raider",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-land-raider",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 240}]
+      },
+      {
+        "name": "Chaos Lord",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-lord",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Chaos Lord In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-lord-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 95}]
+      },
+      {
+        "name": "Chaos Lord With Jump Pack",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-lord-with-jump-pack",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Chaos Predator Annihilator",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-predator-annihilator",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Chaos Predator Destructor",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-predator-destructor",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Chaos Rhino",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-rhino",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}]
+      },
+      {
+        "name": "Chaos Spawn",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-spawn",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Chaos Terminators",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-terminators",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Chaos Vindicator",
+        "id": "lib-40k-v17-wargear-support-unit-chaos-vindicator",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 185}]
+      },
+      {
+        "name": "Chosen",
+        "id": "lib-40k-v17-wargear-support-unit-chosen",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 125}]
+      },
+      {
+        "name": "Cultist Mob",
+        "id": "lib-40k-v17-wargear-support-unit-cultist-mob",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 50}]
+      },
+      {
+        "name": "Cypher",
+        "id": "lib-40k-v17-wargear-support-unit-cypher",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Dark Apostle",
+        "id": "lib-40k-v17-wargear-support-unit-dark-apostle",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 65}]
+      },
+      {
+        "name": "Dark Commune",
+        "id": "lib-40k-v17-wargear-support-unit-dark-commune",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Defiler",
+        "id": "lib-40k-v17-wargear-support-unit-defiler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 290}]
+      },
+      {
+        "name": "Fabius Bile",
+        "id": "lib-40k-v17-wargear-support-unit-fabius-bile",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}]
+      },
+      {
+        "name": "Forgefiend",
+        "id": "lib-40k-v17-wargear-support-unit-forgefiend",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Havocs",
+        "id": "lib-40k-v17-wargear-support-unit-havocs",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Helbrute",
+        "id": "lib-40k-v17-wargear-support-unit-helbrute",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Heldrake",
+        "id": "lib-40k-v17-wargear-support-unit-heldrake",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 205}]
+      },
+      {
+        "name": "Heretic Astartes Daemon Prince",
+        "id": "lib-40k-v17-wargear-support-unit-heretic-astartes-daemon-prince",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 165}]
+      },
+      {
+        "name": "Heretic Astartes Daemon Prince With Wings",
+        "id": "lib-40k-v17-wargear-support-unit-heretic-astartes-daemon-prince-with-wings",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 180}]
+      },
+      {
+        "name": "Huron Blackheart",
+        "id": "lib-40k-v17-wargear-support-unit-huron-blackheart",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Legionaries",
+        "id": "lib-40k-v17-wargear-support-unit-legionaries",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Master Of Executions",
+        "id": "lib-40k-v17-wargear-support-unit-master-of-executions",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Master Of Possession",
+        "id": "lib-40k-v17-wargear-support-unit-master-of-possession",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      },
+      {
+        "name": "Maulerfiend",
+        "id": "lib-40k-v17-wargear-support-unit-maulerfiend",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 130}]
+      },
+      {
+        "name": "Nemesis Claw",
+        "id": "lib-40k-v17-wargear-support-unit-nemesis-claw",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}]
+      },
+      {
+        "name": "Obliterators",
+        "id": "lib-40k-v17-wargear-support-unit-obliterators",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 160}]
+      },
+      {
+        "name": "Possessed",
+        "id": "lib-40k-v17-wargear-support-unit-possessed",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Raptors",
+        "id": "lib-40k-v17-wargear-support-unit-raptors",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}]
+      },
+      {
+        "name": "Sorcerer",
+        "id": "lib-40k-v17-wargear-support-unit-sorcerer",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60}]
+      },
+      {
+        "name": "Sorcerer In Terminator Armour",
+        "id": "lib-40k-v17-wargear-support-unit-sorcerer-in-terminator-armour",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}]
+      },
+      {
+        "name": "Vashtorr The Arkifane",
+        "id": "lib-40k-v17-wargear-support-unit-vashtorr-the-arkifane",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 175}]
+      },
+      {
+        "name": "Venomcrawler",
+        "id": "lib-40k-v17-wargear-support-unit-venomcrawler",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120}]
+      },
+      {
+        "name": "Warpsmith",
+        "id": "lib-40k-v17-wargear-support-unit-warpsmith",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 70}]
+      }
+    ]
+  }
+}
