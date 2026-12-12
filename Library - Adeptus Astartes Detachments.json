@@ -9,29 +9,6 @@
     "revision": 1,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
-    "catalogueLinks": [
-      {
-        "name": "Imperium - Adeptus Astartes - Space Marines",
-        "id": "link-detlib-e0af-67df-9d63-8fb7",
-        "importRootEntries": true,
-        "targetId": "e0af-67df-9d63-8fb7",
-        "type": "catalogue"
-      },
-      {
-        "name": "Library - Adeptus Astartes",
-        "id": "link-detlib-2807-3676-0684-5739",
-        "importRootEntries": false,
-        "targetId": "2807-3676-0684-5739",
-        "type": "catalogue"
-      },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-detlib-lib-40k-v17-wargear-support",
-        "importRootEntries": false,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      }
-    ],
     "selectionEntries": [
       {
         "name": "Detachment",
@@ -134,12 +111,6 @@
         "name": "Volos' Fury",
         "id": "9f7b-0165-8b00-a20d",
         "description": "Friendly DEATH COMPANY units have the following:\n- At the start of each phase, the assault doctrine is active for this unit.\n- The devastator/tactical doctrine cannot be active for this unit.\n\n*This means that, regardless of any other rules, Dragon Claws units can never have an active doctrine other than the assault doctrine.*\n\nRestrictions: Your army can include Black Dragons units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
-        "hidden": false
-      },
-      {
-        "name": "Azariah's Fury",
-        "id": "rule-azariahs-fury-blood-ravens",
-        "description": "Friendly OATHSWORN units have the following:\n- At the start of each phase, the assault doctrine is active for this unit.\n- The devastator/tactical doctrine cannot be active for this unit.\n\n*This means that, regardless of any other rules, Oathsworn units can never have an active doctrine other than the assault doctrine.*\n\nRestrictions: Your army can include Blood Ravens units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
         "hidden": false
       }
     ],
@@ -265,6 +236,14 @@
         "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 2}]
       },
       {
+        "name": "Detachment",
+        "id": "e9ed-6763-ea0d-39fe",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}]
+      },
+      {
         "name": "Draconic Host: Wrath of the Doomed",
         "id": "0411-253e-9c8c-7b92",
         "hidden": false,
@@ -345,8 +324,7 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0},
               {"name": "pl", "typeId": "c5fb-5b9b-89f6-86c", "value": 0}
-            ],
-            "infoLinks": [{"name": "Codex Discipline", "id": "ilink-d2dc-693e-b491-b16d-cf8e-b330-be85-11d0", "hidden": false, "targetId": "cf8e-b330-be85-11d0", "type": "rule"}]
+            ]
           },
           {
             "name": "Black Spear Task Force",
@@ -411,9 +389,6 @@
               {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "infoLinks": [
-              {"name": "Ironstorm Auto-Targeters", "id": "ilink-aa86-1617-4029-fcd7-feb7-0eb3-c8b1-d047", "hidden": false, "targetId": "feb7-0eb3-c8b1-d047", "type": "rule"}
             ]
           },
           {
@@ -436,7 +411,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Lightning-Fast Strike", "id": "ilink-50ed-e07c-8f6b-b035-2da2-a6e8-3c4a-ed1e", "hidden": false, "targetId": "2da2-a6e8-3c4a-ed1e", "type": "rule"}],
             "modifiers": [
               {"affects": "entries.forces.recursive.966c-5300-a13d-f524.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "roster", "type": "increment", "value": 2},
               {"affects": "entries.forces.recursive.14a0-40c9-2748-ae6e.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "roster", "type": "increment", "value": 2}
@@ -505,7 +479,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "The Great Wolf Watches", "id": "ilink-afb4-59c7-fa93-55f6-011b-34dd-92e7-a4db", "hidden": false, "targetId": "011b-34dd-92e7-a4db", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -540,7 +513,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Legacy of the Angel", "id": "ilink-dcc7-f9de-d4f2-69d0-fe54-db84-ea4e-a5be", "hidden": false, "targetId": "fe54-db84-ea4e-a5be", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -645,7 +617,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Legendary Slayers", "id": "ilink-98ed-f58a-3e6e-63a6-9b1b-c1c9-2f94-c66f", "hidden": false, "targetId": "9b1b-c1c9-2f94-c66f", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -827,7 +798,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Master of Wolves", "id": "ilink-bc26-5cb8-f5fb-2760-d02f-b1eb-9dcc-fd33", "hidden": false, "targetId": "d02f-b1eb-9dcc-fd33", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -941,7 +911,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Wrath of Angels", "id": "ilink-b611-6312-f2d4-5e13-eae0-07ec-3f4e-ef3a", "hidden": false, "targetId": "eae0-07ec-3f4e-ef3a", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -1009,7 +978,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [{"name": "Sanguinius' Fury", "id": "ilink-a37c-40dc-1ecb-12f7-c202-7521-84d8-0231", "hidden": false, "targetId": "c202-7521-84d8-0231", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -1206,8 +1174,7 @@
               {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "infoLinks": [{"name": "Death Blow", "id": "ilink-1dc3-0d2d-7cb8-b84b-e2a6-b966-9485-a576", "hidden": false, "targetId": "e2a6-b966-9485-a576", "type": "rule"}]
+            ]
           },
           {
             "name": "Tacticus Attack Force",
@@ -1885,15 +1852,6 @@
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
             ],
-            "infoLinks": [
-              {
-                "name": "Azariah's Fury",
-                "id": "ilink-efb5-c667-401c-d9c7-rule-azariahs-fury-blood-ravens",
-                "hidden": false,
-                "targetId": "rule-azariahs-fury-blood-ravens",
-                "type": "rule"
-              }
-            ],
             "modifiers": [
               {
                 "field": "hidden",
@@ -1910,59 +1868,6 @@
                   {
                     "childId": "abac-bcd8-2afd-0b09",
                     "childName": "Imperium - Adeptus Astartes - Blood Ravens",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Draconic Host: Wrath of the Doomed",
-            "id": "0411-253e-9c8c-7b92-dup1",
-            "comment": "Black Dragons Custom Clone",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "categoryLinks": [
-              {"name": "Purge the Foe", "id": "b762-9756-7f3b-be63", "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"},
-              {"name": "Doomed", "id": "7415-034a-94ea-e940", "primary": false, "targetId": "a20f-0bf5-fa0d-4f71"}
-            ],
-            "constraints": [{"id": "5b81-56dd-3230-35b1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "infoLinks": [{"name": "Volos' Fury", "id": "ilink-0411-253e-9c8c-7b92-9f7b-0165-8b00-a20d", "hidden": false, "targetId": "9f7b-0165-8b00-a20d", "type": "rule"}],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "3191-90d6-94f4-76a2",
-                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
