@@ -190,13 +190,13 @@
       {"name": "Execrator", "id": "a4bd-e355-816d-d093", "hidden": false},
       {
         "name": "Grace",
-        "id": "587c-f293-e783-0008",
+        "id": "0079-247e-6c1c-6995",
         "hidden": false,
         "constraints": [{"id": "2b01-1e82-ec41-e509", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Doomed",
-        "id": "a20f-0bf5-fa0d-4f71",
+        "id": "16e0-c150-6755-cb0c",
         "hidden": false,
         "constraints": [{"id": "262b-0dee-36ad-c683", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
@@ -304,7 +304,7 @@
       },
       {
         "name": "Doctrines",
-        "id": "b1c3-38d2-a3f8-31c8",
+        "id": "ff28-4fd9-7aa0-dbcc",
         "hidden": true,
         "constraints": [
           {
@@ -321,34 +321,34 @@
       },
       {
         "name": "Terminator Detachment",
-        "id": "0166-0037-31fb-1dd0",
+        "id": "b561-39c4-f0a5-45c6",
         "comment": "Detachment",
         "hidden": true,
         "constraints": [{"id": "355d-67e9-19d7-f130", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Tacticus Detachment",
-        "id": "2646-29aa-7b57-8c8a",
+        "id": "5af4-fb25-b6a8-9e36",
         "comment": "Detachment",
         "hidden": true,
         "constraints": [{"id": "149a-315c-08ee-ec16", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Phobos Detachment",
-        "id": "2689-5816-4925-5c11",
+        "id": "0f99-2e8a-0176-7421",
         "hidden": true,
         "constraints": [{"id": "9951-926e-ad38-97c7", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Gravis Detachment",
-        "id": "24ed-f66a-367b-35a2",
+        "id": "faca-aee7-2e94-564b",
         "hidden": true,
         "constraints": [{"id": "1d99-b9dd-5be4-9509", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
       {"name": "Land Speeder Vengeance", "id": "e74d-4be2-7d3e-d993", "hidden": false},
       {
         "name": "Ironstorm Detachment",
-        "id": "7705-70aa-c8af-7d21",
+        "id": "c14e-9506-9d8d-b255",
         "hidden": true,
         "constraints": [{"id": "3e7c-153d-d0d1-1e99", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
@@ -75151,7 +75151,7 @@
       },
       {
         "name": "Venator Omni-Auspex",
-        "id": "640d-15e6-eaa7-4021",
+        "id": "3720-14fe-2cda-1a98",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -75179,7 +75179,7 @@
         "profiles": [
           {
             "name": "Venator Omni-Auspex",
-            "id": "ca8d-dcb6-f333-6ff8",
+            "id": "4b7f-1ad4-f903-8ab2",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -83440,7 +83440,7 @@
       },
       {
         "name": "Beacon Angelis",
-        "id": "cd83-ab05-5a76-b92b",
+        "id": "e547-33c6-e14c-699d",
         "hidden": false,
         "import": true,
         "publicationId": "4115-3627-e608-39f6",
@@ -83475,7 +83475,7 @@
         "profiles": [
           {
             "name": "Beacon Angelis",
-            "id": "1d0c-b8c9-5b60-22b3",
+            "id": "be13-a63a-36de-242f",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
