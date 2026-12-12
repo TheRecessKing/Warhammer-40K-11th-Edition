@@ -553,10 +553,25 @@
       {"name": "Grey Knights Terminator Squad", "id": "b934-842e-c724-dc77", "hidden": false},
       {"name": "Watch Captain Artemis", "id": "4dde-9319-6f3c-0c04", "hidden": false},
       {"name": "Deathwatch", "id": "357e-615e-5313-2ac2", "hidden": false},
-      {"name": "Inquisitorial Chimera", "id": "3769-650b-539f-dc11", "hidden": false},
-      {"name": "Imperial Rhino", "id": "c779-37d6-af9a-db1a", "hidden": false},
+      {
+        "name": "Inquisitorial Chimera",
+        "id": "3769-650b-539f-dc11",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-3769-650b-539f-dc11-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
+      {
+        "name": "Imperial Rhino",
+        "id": "c779-37d6-af9a-db1a",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-c779-37d6-af9a-db1a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Sisters of Battle Squad", "id": "f710-a22a-34f3-26c0", "hidden": false},
-      {"name": "Sisters of Battle Immolator", "id": "a860-cde8-a263-dfa0", "hidden": false},
+      {
+        "name": "Sisters of Battle Immolator",
+        "id": "a860-cde8-a263-dfa0",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-a860-cde8-a263-dfa0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Daemonhost", "id": "ec84-2fe2-fbf8-5993", "hidden": false},
       {"name": "Jokaero Weaponsmith", "id": "2ba8-cb91-7a80-93fc", "hidden": false},
       {"name": "Voidfarer Character", "id": "dc9f-a416-58db-fe5a", "hidden": true},
@@ -565,7 +580,12 @@
       {"name": "Kill Team Cassius", "id": "ca02-4767-b068-1ccf", "hidden": false},
       {"name": "Proteus Kill Team", "id": "1b81-a12a-8e8e-5dd4", "hidden": false},
       {"name": "Veteran Bike Squad", "id": "f6a3-3911-2359-24e2", "hidden": false},
-      {"name": "Watch Master", "id": "428f-8c3b-d212-3eab", "hidden": false},
+      {
+        "name": "Watch Master",
+        "id": "428f-8c3b-d212-3eab",
+        "hidden": false,
+        "infoLinks": [{"name": "CAPTAIN", "id": "kw-428f-8c3b-d212-3eab-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}]
+      },
       {"name": "Indom JP Int", "id": "0edb-4bb2-e62f-710b", "hidden": true},
       {"name": "Indom PF int", "id": "6345-bfcd-66e1-76f3", "hidden": true},
       {"name": "Puritan", "id": "34d8-ef3d-2c30-1671", "comment": "Crusade content", "hidden": false},
@@ -1007,6 +1027,7 @@
         "import": true,
         "targetId": "ede2-ae50-5f5b-cced",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-6145-8b13-c9cf-a009-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifierGroups": [
           {
             "type": "and",
@@ -1022,6 +1043,7 @@
         "import": true,
         "targetId": "cbbd-8e0a-fd90-fa0d",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-2282-00e8-c005-21a3-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifierGroups": [
           {
             "type": "and",
@@ -1052,6 +1074,7 @@
         "import": true,
         "targetId": "a5c9-2cb7-d874-8169",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-3d4a-e34b-8d44-16de-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifierGroups": [
           {
             "type": "and",
@@ -1161,7 +1184,17 @@
           {"name": "Warlord", "id": "23e6-67c7-39cb-49a2", "hidden": false, "import": true, "targetId": "bb9a-14e7-b947-793b", "type": "selectionEntry"},
           {"name": "Enhancements", "id": "eef2-67ba-a7bb-c644", "hidden": false, "import": true, "targetId": "c3c8-4ca0-ec6e-6686", "type": "selectionEntryGroup"}
         ],
-        "infoLinks": [{"name": "Assigned Agents", "id": "6eef-119a-4fd2-f90e", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Assigned Agents", "id": "6eef-119a-4fd2-f90e", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-155b-1e42-3f86-598c-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          },
+          {"name": "CAPTAIN", "id": "kw-155b-1e42-3f86-598c-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}
+        ],
         "modifierGroups": [
           {
             "type": "and",
@@ -1204,7 +1237,16 @@
         "targetId": "f158-1e0b-585b-bf40",
         "type": "selectionEntry",
         "entryLinks": [{"name": "Warlord", "id": "4a17-9276-7b3b-f471", "hidden": false, "import": true, "targetId": "bb9a-14e7-b947-793b", "type": "selectionEntry"}],
-        "infoLinks": [{"name": "Assigned Agents", "id": "0583-815f-b0ba-0f9d", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Assigned Agents", "id": "0583-815f-b0ba-0f9d", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-9477-fc22-9705-df3c-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ],
         "modifierGroups": [
           {
             "type": "and",
@@ -2072,6 +2114,18 @@
         "name": "Kill Team",
         "id": "adc1-e09a-fcd4-8d77",
         "description": "Each time an attack targets this unit, if it contains models with different Toughness characteristics, until the attacking unit has finished making its attacks, use the Toughness characteristic of the majority of the models in that unit when determining what roll is required for that attack to successfully wound. If two or more Toughness characteristics are tied for majority, use the highest value. \nFor the purposes of determining which models in this unit can embark within a TRANSPORT, Kill Team Terminator models, Kill Team Outrider models, Kill Team Biker models and models equipped with a jump pack each take up the space of 2 models, but can otherwise embark within any TRANSPORT their unit can embark within, even though similar models in other units have the TERMINATOR, MOUNTED or JUMP PACK keywords. \nFor the purposes of interacting with terrain features, all models in units with this ability are considered Infantry models, even though similar models in other units may have the Mounted or Jump Pack keywords. \n**Designer’s Note**: *While the abstractions in the above rule cause some models to behave differently to similar models in other units, they are designed to minimise complicated movement, Transport and Benefit of Cover rules.*",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
         "hidden": false
       }
     ],
@@ -7424,7 +7478,14 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "8f32-427e-2c83-89d8", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Leader", "id": "6e20-77fb-353-40d1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Authority of the Inquisition", "id": "59ba-7984-7233-ab7f", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"}
+          {"name": "Authority of the Inquisition", "id": "59ba-7984-7233-ab7f", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-f3a6-de9-584e-c394-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -7740,7 +7801,14 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "f1c5-64a2-4d54-9276", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "5805-a8ea-bf85-c95b", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
-          {"name": "Leader", "id": "9d3c-500e-8eaa-1527", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "9d3c-500e-8eaa-1527", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-264a-fc24-3a98-31dc-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -8098,7 +8166,14 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "e19f-bf10-49a6-ce48", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "cbc5-b264-4089-b3eb", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
-          {"name": "Leader", "id": "21ec-a2bd-f775-36ee", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "21ec-a2bd-f775-36ee", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-6e0e-b9a2-f53d-ad0e-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -8663,7 +8738,14 @@
           {"name": "Assigned Agents", "id": "ad79-2dda-f83b-42b9", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "542f-99af-d250-5688", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
           {"name": "Leader", "id": "a2a0-5489-2410-da2f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Power of the Rosette", "id": "e20-46fe-896a-6a6f", "hidden": false, "targetId": "45a6-4631-f66e-3ca2", "type": "profile"}
+          {"name": "Power of the Rosette", "id": "e20-46fe-896a-6a6f", "hidden": false, "targetId": "45a6-4631-f66e-3ca2", "type": "profile"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-3e57-b15c-5580-1de1-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -15100,7 +15182,14 @@
           {"name": "Smoke", "id": "4b9c-3e3e-044f-0022", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"},
           {"name": "Transport", "id": "e1d6-9f1b-e671-6a63", "hidden": false, "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Imperium", "id": "0d7b-e6a6-85ce-6f4e", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {"name": "Inquisitorial Chimera", "id": "26b8-6f54-be7f-2acc", "hidden": false, "primary": false, "targetId": "3769-650b-539f-dc11"},
+          {
+            "name": "Inquisitorial Chimera",
+            "id": "26b8-6f54-be7f-2acc",
+            "hidden": false,
+            "primary": false,
+            "targetId": "3769-650b-539f-dc11",
+            "infoLinks": [{"name": "FRAME", "id": "kw-26b8-6f54-be7f-2acc-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Faction: Agents of the Imperium", "id": "a29f-a125-6ad7-e560", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},
           {"name": "Frame", "id": "80a5-18de-2eee-d651", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
@@ -15362,7 +15451,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-8c83-5b3b-c266-3684-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Rapid Deployment",
@@ -15390,7 +15480,8 @@
                 "$text": "This model has a transport capacity of 13 INQUISITOR INFANTRY and INQUISITORIAL AGENT models. It cannot transport TERMINATOR models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-ecad-5173-6a40-fa04-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -15745,7 +15836,14 @@
           {"name": "Smoke", "id": "c77f-6eba-038d-5e00", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"},
           {"name": "Transport", "id": "db76-10ee-3565-9a3f", "hidden": false, "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Imperium", "id": "3800-fd5b-59b7-6316", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {"name": "Imperial Rhino", "id": "67b2-aa7b-afae-9385", "hidden": false, "primary": false, "targetId": "c779-37d6-af9a-db1a"},
+          {
+            "name": "Imperial Rhino",
+            "id": "67b2-aa7b-afae-9385",
+            "hidden": false,
+            "primary": false,
+            "targetId": "c779-37d6-af9a-db1a",
+            "infoLinks": [{"name": "FRAME", "id": "kw-67b2-aa7b-afae-9385-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Frame", "id": "00ab-2df4-e1e8-db39", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -15995,7 +16093,8 @@
                 "$text": "This model has a transport capacity of 12 AGENTS OF THE IMPERIUM INFANTRY models. It cannot transport TERMINATOR or OFFICIO ASSASSINORUM models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-9b87-7144-a334-0498-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Imperial Rhino",
@@ -16012,7 +16111,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-3b22-872c-e7c5-3578-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Self-repair",
@@ -17217,7 +17317,14 @@
           {"name": "Imperium", "id": "5047-004e-b586-7c08", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Agents of the Imperium", "id": "abca-a597-e534-d204", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},
           {"name": "Ordo Hereticus", "id": "e44c-1c7d-e47a-2cea", "hidden": false, "primary": false, "targetId": "cc90-ec2e-cca3-e44d"},
-          {"name": "Sisters of Battle Immolator", "id": "6168-adbf-ba3f-460b", "hidden": false, "primary": false, "targetId": "a860-cde8-a263-dfa0"},
+          {
+            "name": "Sisters of Battle Immolator",
+            "id": "6168-adbf-ba3f-460b",
+            "hidden": false,
+            "primary": false,
+            "targetId": "a860-cde8-a263-dfa0",
+            "infoLinks": [{"name": "FRAME", "id": "kw-6168-adbf-ba3f-460b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Frame", "id": "ac76-1ae9-9ae9-5de7", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -17502,7 +17609,8 @@
                 "$text": "This model has a transport capacity of 6 ORDO HERETICUS INFANTRY models.\n\nAt the start of the Declare Battle Formations step, you can select one SISTERS OF BATTLE SQUAD from your army. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this TRANSPORT; the other can start the battle embarked within another TRANSPORT, or it can be deployed as a separate unit.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-7f12-782b-ccb8-c711-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Purge and Cleanse",
@@ -27824,7 +27932,14 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "fd46-c438-bc82-f757", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Feel No Pain 6+", "id": "5067-bff4-679a-465f", "hidden": false, "targetId": "676c-ecb5-d24d-3540", "type": "rule"}
+          {"name": "Feel No Pain 6+", "id": "5067-bff4-679a-465f", "hidden": false, "targetId": "676c-ecb5-d24d-3540", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-f158-1e0b-585b-bf40-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -28065,7 +28180,14 @@
           {"name": "Infantry", "id": "72bf-146e-a6b6-b9e7", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Imperium", "id": "cd9e-b3b9-6629-4039", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Agents of the Imperium", "id": "a795-768b-e85a-d34a", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},
-          {"name": "Watch Master", "id": "9508-b24b-64db-52c9", "hidden": false, "primary": false, "targetId": "428f-8c3b-d212-3eab"},
+          {
+            "name": "Watch Master",
+            "id": "9508-b24b-64db-52c9",
+            "hidden": false,
+            "primary": false,
+            "targetId": "428f-8c3b-d212-3eab",
+            "infoLinks": [{"name": "CAPTAIN", "id": "kw-9508-b24b-64db-52c9-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}]
+          },
           {"name": "Ordo Xenos", "id": "7c47-284d-4d60-af0d", "hidden": false, "primary": false, "targetId": "ab1c-1334-d1cc-08df"},
           {"name": "Leader", "id": "e554-80d0-b06a-9022", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"},
           {"name": "Explosives", "id": "cb2b-d197-afca-a425", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"}
@@ -28099,7 +28221,14 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "d899-ff9d-6071-010e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "CAPTAIN", "id": "fp-kw-cfa5-df26-a886-9975-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}
+          {"name": "CAPTAIN", "id": "fp-kw-cfa5-df26-a886-9975-captain", "hidden": false, "targetId": "kw-captain", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-cfa5-df26-a886-9975-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -28268,7 +28397,8 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "CAPTAIN", "id": "kw-3f5a-2b44-61a7-5fa0-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}]
           },
           {
             "name": "Strategic Acumen",
@@ -28300,7 +28430,8 @@
                 "$text": "This model’s attacks that target a Character unit can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "CAPTAIN", "id": "kw-08a0-d7b9-c806-9a9c-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}]
           },
           {
             "name": "Leader",
@@ -33484,7 +33615,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "6\""}]
           },
-          {"name": "Assigned Agents", "id": "d739-cfef-e8ba-f176", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"}
+          {"name": "Assigned Agents", "id": "d739-cfef-e8ba-f176", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-2a3f-b53b-6ea4-6da9-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {

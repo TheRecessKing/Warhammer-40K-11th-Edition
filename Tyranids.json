@@ -31,7 +31,12 @@
     ],
     "categoryEntries": [
       {"name": "The Swarmlord", "id": "dc7d-ba0f-e6e-8599", "hidden": false},
-      {"name": "Broodlord", "id": "f75-65-2121-87b5", "hidden": false},
+      {
+        "name": "Broodlord",
+        "id": "f75-65-2121-87b5",
+        "hidden": false,
+        "infoLinks": [{"name": "SYNAPSE", "id": "kw-f75-65-2121-87b5-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
+      },
       {"name": "Old One Eye", "id": "d3d8-a902-1064-9f78", "hidden": false},
       {"name": "Tervigon", "id": "d2fb-227e-99b7-6b4e", "hidden": false},
       {"name": "Termagants", "id": "b054-c3e8-d71d-1a7e", "hidden": false},
@@ -50,7 +55,12 @@
       {"name": "Hive Crone", "id": "875d-4ae3-cc07-44c0", "hidden": false},
       {"name": "Harpy", "id": "cc05-aeb3-b2d6-3732", "hidden": false},
       {"name": "Sporocyst", "id": "37-442e-b3d4-98aa", "hidden": false},
-      {"name": "Psychophage", "id": "ad6-e3cd-6f94-3f77", "hidden": false},
+      {
+        "name": "Psychophage",
+        "id": "ad6-e3cd-6f94-3f77",
+        "hidden": false,
+        "infoLinks": [{"name": "SMOKE", "id": "kw-ad6-e3cd-6f94-3f77-smoke", "hidden": false, "targetId": "kw-smoke", "type": "category"}]
+      },
       {"name": "Barbgaunts", "id": "a80e-ff32-72b3-9ba3", "hidden": false},
       {"name": "Barbed Hierodule", "id": "4c30-3dbf-b2b7-3a7", "hidden": false},
       {"name": "Scythed Hierodule", "id": "88c0-f898-8500-5639", "hidden": false},
@@ -106,7 +116,8 @@
         "hidden": false,
         "import": true,
         "targetId": "b86a-b38a-380c-483d",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "SYNAPSE", "id": "kw-b0ad-ecab-6292-ab67-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
       },
       {
         "name": "Old One Eye",
@@ -192,9 +203,33 @@
       {"name": "Neurogaunts", "id": "adb8-1b04-9c1b-84e4", "hidden": false, "import": true, "targetId": "8ccc-3f27-7e4e-da81", "type": "selectionEntry"},
       {"name": "Zoanthropes", "id": "fe7f-7bff-cc64-ef7", "hidden": false, "import": true, "targetId": "b622-a22-a04f-6303", "type": "selectionEntry"},
       {"name": "Ripper Swarms", "id": "cbe1-73ce-de38-219e", "hidden": false, "import": true, "targetId": "1de2-b57b-aa0a-1f0d", "type": "selectionEntry"},
-      {"name": "Parasite of Mortrex", "id": "b027-cb31-1000-7231", "hidden": false, "import": true, "targetId": "d213-efd8-a2b4-42d2", "type": "selectionEntry"},
-      {"name": "Mawloc", "id": "1893-956f-b717-6cc8", "hidden": false, "import": true, "targetId": "2bbb-d811-15f7-1a81", "type": "selectionEntry"},
-      {"name": "Trygon", "id": "50be-fcba-8fb6-5e13", "hidden": false, "import": true, "targetId": "56db-d7c-b349-677f", "type": "selectionEntry"},
+      {
+        "name": "Parasite of Mortrex",
+        "id": "b027-cb31-1000-7231",
+        "hidden": false,
+        "import": true,
+        "targetId": "d213-efd8-a2b4-42d2",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "SYNAPSE", "id": "kw-b027-cb31-1000-7231-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
+      },
+      {
+        "name": "Mawloc",
+        "id": "1893-956f-b717-6cc8",
+        "hidden": false,
+        "import": true,
+        "targetId": "2bbb-d811-15f7-1a81",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "VANGUARD INVADER", "id": "kw-1893-956f-b717-6cc8-vanguard-invader", "hidden": false, "targetId": "kw-vanguard-invader", "type": "category"}]
+      },
+      {
+        "name": "Trygon",
+        "id": "50be-fcba-8fb6-5e13",
+        "hidden": false,
+        "import": true,
+        "targetId": "56db-d7c-b349-677f",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "VANGUARD INVADER", "id": "kw-50be-fcba-8fb6-5e13-vanguard-invader", "hidden": false, "targetId": "kw-vanguard-invader", "type": "category"}]
+      },
       {"name": "Spore Mines", "id": "ad62-c34f-470f-a75b", "hidden": false, "import": true, "targetId": "c590-436d-4fd-ef26", "type": "selectionEntry"},
       {"name": "Exocrine", "id": "53a9-7a08-b3dd-1547", "hidden": false, "import": true, "targetId": "bbfd-5b01-5bd3-a28b", "type": "selectionEntry"},
       {"name": "Mucolid Spores", "id": "fdd6-9c02-ae6b-32c1", "hidden": false, "import": true, "targetId": "707a-9de8-f75b-41c5", "type": "selectionEntry"},
@@ -207,7 +242,15 @@
       {"name": "Harpy", "id": "2a52-f6b1-586a-a4b6", "hidden": false, "import": true, "targetId": "c679-b06a-750b-e7f7", "type": "selectionEntry"},
       {"name": "Hive Crone", "id": "7907-f011-d28f-ec0f", "hidden": false, "import": true, "targetId": "93aa-dd13-de9d-402b", "type": "selectionEntry"},
       {"name": "Sporocyst", "id": "b0f2-86e1-24d3-bd1e", "hidden": false, "import": true, "targetId": "2cdd-3bf1-55e0-7641", "type": "selectionEntry"},
-      {"name": "Psychophage", "id": "bb17-5e67-f80d-1479", "hidden": false, "import": true, "targetId": "b6ac-f091-a018-dab2", "type": "selectionEntry"},
+      {
+        "name": "Psychophage",
+        "id": "bb17-5e67-f80d-1479",
+        "hidden": false,
+        "import": true,
+        "targetId": "b6ac-f091-a018-dab2",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "SMOKE", "id": "kw-bb17-5e67-f80d-1479-smoke", "hidden": false, "targetId": "kw-smoke", "type": "category"}]
+      },
       {"name": "Barbgaunts", "id": "2022-800a-5f81-59c3", "hidden": false, "import": true, "targetId": "6de-ccee-11b4-be3e", "type": "selectionEntry"},
       {"name": "Detachment", "id": "1f79-3dd4-507b-c50", "hidden": false, "import": true, "targetId": "bac9-a18e-5a8a-48d1", "type": "selectionEntry"},
       {
@@ -229,7 +272,15 @@
       {"name": "Harridan", "id": "c849-ed0f-bc51-c66a", "hidden": false, "import": true, "targetId": "9b5c-3b5a-1f80-9a74", "type": "selectionEntry"},
       {"name": "Hierophant", "id": "c6bf-2379-d8c9-2ddf", "hidden": false, "import": true, "targetId": "fbc0-3a2b-1d7d-23d9", "type": "selectionEntry"},
       {"name": "Genestealers", "id": "b2fd-5fa7-ea48-c851", "hidden": false, "import": true, "targetId": "853e-48b8-4cc5-3704", "type": "selectionEntry"},
-      {"name": "Raveners", "id": "908f-17f2-34bf-89b4", "hidden": false, "import": true, "targetId": "3f5-f7d6-1ce8-e6b9", "type": "selectionEntry"},
+      {
+        "name": "Raveners",
+        "id": "908f-17f2-34bf-89b4",
+        "hidden": false,
+        "import": true,
+        "targetId": "3f5-f7d6-1ce8-e6b9",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "VANGUARD INVADER", "id": "kw-908f-17f2-34bf-89b4-vanguard-invader", "hidden": false, "targetId": "kw-vanguard-invader", "type": "category"}]
+      },
       {"name": "Dimachaeron [Legends]", "id": "49a7-35fe-b205-afe6", "hidden": false, "import": true, "targetId": "78ca-3743-c254-4404", "type": "selectionEntry"},
       {
         "name": "Sky-slasher Swarms [Legends]",
@@ -249,9 +300,25 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Configuration", "id": "7e2a-2f10-7b30-35f8", "hidden": false, "primary": true, "targetId": "4ac9-fd30-1e3d-b249"}]
       },
-      {"name": "Neurolictor", "id": "2de5-fe7f-6b98-5156", "hidden": false, "import": true, "targetId": "642f-9302-4fdc-ab68", "type": "selectionEntry"},
+      {
+        "name": "Neurolictor",
+        "id": "2de5-fe7f-6b98-5156",
+        "hidden": false,
+        "import": true,
+        "targetId": "642f-9302-4fdc-ab68",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "SYNAPSE", "id": "kw-2de5-fe7f-6b98-5156-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
+      },
       {"name": "Norn Emissary", "id": "7f4b-9c76-78fe-6dc0", "hidden": false, "import": true, "targetId": "5720-2873-8c2c-edc3", "type": "selectionEntry"},
-      {"name": "Norn Assimilator", "id": "28a-e2b8-c42e-3dea", "hidden": false, "import": true, "targetId": "6a9b-8e2f-edac-fa2d", "type": "selectionEntry"},
+      {
+        "name": "Norn Assimilator",
+        "id": "28a-e2b8-c42e-3dea",
+        "hidden": false,
+        "import": true,
+        "targetId": "6a9b-8e2f-edac-fa2d",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "HARVESTER", "id": "kw-28a-e2b8-c42e-3dea-harvester", "hidden": false, "targetId": "kw-harvester", "type": "category"}]
+      },
       {
         "name": "Order of Battle",
         "id": "696a-985e-e79f-e357",
@@ -431,6 +498,20 @@
         ]
       }
     ],
+    "sharedRules": [
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Tervigon",
@@ -506,7 +587,14 @@
           },
           {"name": "Shadow in the Warp", "id": "7300-fb6b-da38-8f07", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "1b95-16c8-e173-49d", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "b482-7059-4d45-669e", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "b482-7059-4d45-669e", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-cd6d-87b3-125a-f372-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -983,7 +1071,14 @@
           {"name": "Shadow in the Warp", "id": "da26-aec0-ce49-9117", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "d127-3b0d-807d-155", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
           {"name": "Lord of Deceit (Aura)", "id": "66fb-740a-84ad-e491", "hidden": true, "targetId": "8332-466b-a51f-63ab", "type": "profile"},
-          {"name": "Leader", "id": "5ad4-f334-918e-d9b1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "5ad4-f334-918e-d9b1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-13f7-1a3-eff-7393-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -1243,7 +1338,14 @@
           {"name": "Infantry", "id": "f5d8-46d3-9bd5-c53f", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Character", "id": "d8ad-a497-d57a-d145", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
           {"name": "Psyker", "id": "656a-ee4d-9077-2c44", "hidden": false, "primary": false, "targetId": "13bf-2bee-3ae0-b414"},
-          {"name": "Broodlord", "id": "1b00-387-e3e-5b97", "hidden": false, "primary": false, "targetId": "f75-65-2121-87b5"},
+          {
+            "name": "Broodlord",
+            "id": "1b00-387-e3e-5b97",
+            "hidden": false,
+            "primary": false,
+            "targetId": "f75-65-2121-87b5",
+            "infoLinks": [{"name": "SYNAPSE", "id": "kw-1b00-387-e3e-5b97-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
+          },
           {"name": "Faction: Tyranids", "id": "dd73-9705-9e92-58f4", "hidden": false, "primary": false, "targetId": "d1d8-6ae0-1be7-e9e"},
           {"name": "Great Devourer", "id": "dfcf-8237-2843-d1f7", "hidden": false, "primary": false, "targetId": "7850-cc5a-c191-b80d"},
           {"name": "Vanguard Invader", "id": "303e-eb75-57c2-25a3", "primary": false, "targetId": "5ff0-d52d-e2b8-9de"},
@@ -1497,7 +1599,8 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "75x42mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "SYNAPSE", "id": "kw-73bd-e73f-e2d8-d1a3-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}]
           },
           {
             "name": "Vicious Insight",
@@ -12187,7 +12290,13 @@
         "categoryLinks": [
           {"name": "Monster", "id": "4595-c2d1-3255-fdf7", "primary": true, "targetId": "9693-cf84-fe69-37a9"},
           {"name": "Great Devourer", "id": "90e3-7319-1343-efa8", "primary": false, "targetId": "7850-cc5a-c191-b80d"},
-          {"name": "Psychophage", "id": "e863-2e71-e645-4d92", "primary": false, "targetId": "ad6-e3cd-6f94-3f77"},
+          {
+            "name": "Psychophage",
+            "id": "e863-2e71-e645-4d92",
+            "primary": false,
+            "targetId": "ad6-e3cd-6f94-3f77",
+            "infoLinks": [{"name": "SMOKE", "id": "kw-e863-2e71-e645-4d92-smoke", "hidden": false, "targetId": "kw-smoke", "type": "category"}]
+          },
           {"name": "Faction: Tyranids", "id": "b0a3-d487-3a05-9721", "primary": false, "targetId": "d1d8-6ae0-1be7-e9e"},
           {"name": "Harvester", "id": "fbb7-982e-8c46-6d50", "primary": false, "targetId": "8258-a58e-7cf0-a2c3"},
           {"name": "Smoke", "id": "4fb7-cd91-164e-0b7a", "hidden": false, "primary": false, "targetId": "6df-937-16bc-8c1a"}
@@ -12402,7 +12511,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "SMOKE", "id": "kw-4174-2f06-c093-56fd-smoke", "hidden": false, "targetId": "kw-smoke", "type": "category"}]
           },
           {
             "name": "Bio-stimulus",
@@ -15662,7 +15772,13 @@
           {"name": "Monster", "id": "c7a-d00e-ac04-597a", "primary": true, "targetId": "9693-cf84-fe69-37a9"},
           {"name": "Great Devourer", "id": "d313-1b9f-5943-1d22", "primary": false, "targetId": "7850-cc5a-c191-b80d"},
           {"name": "Synapse", "id": "11db-9d6b-3d53-bcc3", "primary": false, "targetId": "4129-a453-686a-d38a"},
-          {"name": "Norn Assimilator", "id": "f638-78d9-72ef-6cf2", "primary": false, "targetId": "2982-bf74-9aa7-a7a7"},
+          {
+            "name": "Norn Assimilator",
+            "id": "f638-78d9-72ef-6cf2",
+            "primary": false,
+            "targetId": "2982-bf74-9aa7-a7a7",
+            "infoLinks": [{"name": "HARVESTER", "id": "kw-f638-78d9-72ef-6cf2-harvester", "hidden": false, "targetId": "kw-harvester", "type": "category"}]
+          },
           {"name": "Faction: Tyranids", "id": "ad9a-9669-bfba-9a7a", "primary": false, "targetId": "d1d8-6ae0-1be7-e9e"},
           {"name": "Harvester", "id": "d217-1107-d531-2f66", "hidden": false, "primary": false, "targetId": "8258-a58e-7cf0-a2c3"}
         ],
@@ -15934,7 +16050,8 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "100mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "HARVESTER", "id": "kw-36d4-99f2-1830-b57-harvester", "hidden": false, "targetId": "kw-harvester", "type": "category"}]
           },
           {
             "name": "Harpoon Barbs",
@@ -16962,7 +17079,14 @@
           {"name": "Shadow in the Warp", "id": "fda-4228-90fc-4631", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "91fc-ae63-809d-8c5a", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
           {"name": "Will of the Hive Mind", "id": "66ae-5330-e14a-6f07", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
-          {"name": "Leader", "id": "ca22-f570-1167-42b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "ca22-f570-1167-42b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-3e96-8098-3401-77af-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {

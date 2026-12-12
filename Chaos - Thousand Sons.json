@@ -147,7 +147,8 @@
         "hidden": false,
         "import": true,
         "targetId": "dfde-eaff-e63e-3aae",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-0e64-a79a-af7c-5b5f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Annihilator",
@@ -156,7 +157,8 @@
         "hidden": false,
         "import": true,
         "targetId": "a619-beee-4bde-d049",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-70e3-266d-822c-677c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Destructor",
@@ -165,7 +167,8 @@
         "hidden": false,
         "import": true,
         "targetId": "4819-dbbe-8547-4e23",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-482e-2586-c4e4-37f7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Rhino",
@@ -174,7 +177,8 @@
         "hidden": false,
         "import": true,
         "targetId": "8d9b-b949-2557-dcc4",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-1957-3e4e-c38b-9c31-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Spawn",
@@ -192,7 +196,8 @@
         "hidden": false,
         "import": true,
         "targetId": "3413-b8fd-e22c-da4f",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-f24f-e542-0dc3-0f35-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Defiler",
@@ -4079,6 +4084,12 @@
         "id": "b280-6105-5358-ba2e",
         "description": "If your army Faction is ^^**Thousand Sons^^**, at the start of your Shooting phase, one or more models from your army with this ability can attempt Rituals. To do so, select one model from your army with this ability that has not yet attempted a Ritual this turn and select one Ritual no model from your army has attempted to manifest this turn, then take a Psychic test by following the sequence below:\n\n1. Roll 2D6\n2. Optionally, roll one additional D6 (Channel the Warp). Then, if one or more doubles or triples were rolled during this test, that model's unit suffers D3 mortal wounds.\n3. If that model is not destroyed, the combined total of all the dice rolled during this test is the Psychic test result. If this equals or exceeds the Warp Charge value of the Ritual being attempted, that model manifests that Ritual and you resolve its effects.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -4560,7 +4571,14 @@
         "infoLinks": [
           {"name": "Leader", "id": "10a3-0a5d-6d3a-a57e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "da19-4ab4-da0e-ca3f", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "234d-4eb0-91dc-0351", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "234d-4eb0-91dc-0351", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-3bfa-bf00-b5ed-cc81-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -4980,7 +4998,8 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-220f-e24f-611f-c04b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Assault Ramp",
@@ -5008,7 +5027,8 @@
                 "$text": "This model has a transport capacity of 12 ^^**Thousand Sons Infantry^^** models. Each ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-8b0e-b331-f7d4-2ff7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -5618,7 +5638,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-c61b-3bc9-f793-3804-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Ensorcelled Annihilation",
@@ -6250,7 +6271,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-88d7-7d0e-f9ad-43a9-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Ensorcelled Destruction",
@@ -6777,7 +6799,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-26fb-2ff1-9da1-f641-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Sorcerous Support",
@@ -6805,7 +6828,8 @@
                 "$text": "This model has a transport capacity of 12 ^^**Thousand Sons Infantry^^** models (excluding ^^**Terminator^^** models).",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-e0a9-d73a-d690-c65c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -7511,7 +7535,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-1c30-967f-67dc-324d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -7783,7 +7808,14 @@
         "infoLinks": [
           {"name": "Leader", "id": "af3a-f886-70a8-2d1a", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "b15e-7433-b1b8-3b0e", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "4e9d-2d84-3ff4-9793", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "4e9d-2d84-3ff4-9793", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-c3a6-8fab-45f0-2d45-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -8403,7 +8435,14 @@
         "infoLinks": [
           {"name": "Leader", "id": "3d03-c8aa-166f-b54e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "14ba-ebb6-ac1d-8f75", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "00a2-63de-f380-370a", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "00a2-63de-f380-370a", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-1724-8c9c-c385-16c6-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -11443,7 +11482,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Mortal Sorcery (Aura)", "id": "b786-6994-219e-bc99", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "a996-9d16-8412-dde1", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "a996-9d16-8412-dde1", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-91dc-9aad-0505-52a8-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -15643,7 +15689,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Mortal Sorcery (Aura)", "id": "40e1-9d5a-82f7-e4be", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "c26e-f18a-b5e2-1f28", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "c26e-f18a-b5e2-1f28", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-eccd-e442-607b-3fd0-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -16152,7 +16205,14 @@
           },
           {"name": "Mortal Sorcery (Aura)", "id": "c1fa-16e9-219d-9c5e", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
           {"name": "Cabal of Sorcerers", "id": "46c9-c498-fcb4-a12b", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
-          {"name": "Deep Strike", "id": "9baf-7fd1-ecb4-adbc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "9baf-7fd1-ecb4-adbc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-66f4-929e-1769-f277-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {

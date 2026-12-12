@@ -67,11 +67,27 @@
       {"name": "Death Jester", "id": "9832-ba87-ef18-e34", "hidden": false, "import": true, "targetId": "5768-1f87-3a16-d901", "type": "selectionEntry"},
       {"name": "Dire Avengers", "id": "a5e0-9c61-f07d-467b", "hidden": false, "import": true, "targetId": "e6c2-f3b2-6d3e-c3d3", "type": "selectionEntry"},
       {"name": "Eldrad Ulthran", "id": "e426-84a4-a7da-e154", "hidden": false, "import": true, "targetId": "f48e-276e-a997-c90e", "type": "selectionEntry"},
-      {"name": "Falcon", "id": "883a-c454-765-a743", "hidden": false, "import": true, "targetId": "1d83-167-486c-bac4", "type": "selectionEntry"},
+      {
+        "name": "Falcon",
+        "id": "883a-c454-765-a743",
+        "hidden": false,
+        "import": true,
+        "targetId": "1d83-167-486c-bac4",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-883a-c454-765-a743-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Farseer", "id": "bc16-e600-5fe4-92e8", "hidden": false, "import": true, "targetId": "b2f5-8219-f875-917e", "type": "selectionEntry"},
       {"name": "Farseer Skyrunner", "id": "ecf0-2626-e0a3-aaa", "hidden": false, "import": true, "targetId": "833b-55bc-73be-8862", "type": "selectionEntry"},
       {"name": "Fire Dragons", "id": "5e87-dba1-7036-de2a", "hidden": false, "import": true, "targetId": "5374-9e93-8af2-819e", "type": "selectionEntry"},
-      {"name": "Fire Prism", "id": "90de-b0ab-de85-e40b", "hidden": false, "import": true, "targetId": "9940-a69b-682e-ccf4", "type": "selectionEntry"},
+      {
+        "name": "Fire Prism",
+        "id": "90de-b0ab-de85-e40b",
+        "hidden": false,
+        "import": true,
+        "targetId": "9940-a69b-682e-ccf4",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-90de-b0ab-de85-e40b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Fuegan", "id": "6453-197e-7b32-a58b", "hidden": false, "import": true, "targetId": "9262-3993-1368-be5a", "type": "selectionEntry"},
       {"name": "Guardian Defenders", "id": "db9e-df49-2d53-3dca", "hidden": false, "import": true, "targetId": "e78a-4442-4ed2-66bf", "type": "selectionEntry"},
       {"name": "Hemlock Wraithfighter", "id": "b6c0-cad8-a5a-e095", "hidden": false, "import": true, "targetId": "551b-900c-3681-8f11", "type": "selectionEntry"},
@@ -87,7 +103,15 @@
       {"name": "Jain Zar", "id": "1255-9ad2-1468-40f4", "hidden": false, "import": true, "targetId": "77f9-e8de-225f-9e68", "type": "selectionEntry"},
       {"name": "Karandras [Legends]", "id": "c1af-2aec-777b-da40", "hidden": false, "import": true, "targetId": "c9ed-d190-419c-78d3", "type": "selectionEntry"},
       {"name": "Maugan Ra", "id": "fa4f-2feb-923-666a", "hidden": false, "import": true, "targetId": "6f18-95b7-2662-8925", "type": "selectionEntry"},
-      {"name": "Night Spinner", "id": "e98c-b305-1b4b-f54", "hidden": false, "import": true, "targetId": "908a-fc2b-5a53-599f", "type": "selectionEntry"},
+      {
+        "name": "Night Spinner",
+        "id": "e98c-b305-1b4b-f54",
+        "hidden": false,
+        "import": true,
+        "targetId": "908a-fc2b-5a53-599f",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-e98c-b305-1b4b-f54-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Rangers", "id": "6080-9e99-1811-9186", "hidden": false, "import": true, "targetId": "b98b-701f-9c0c-5437", "type": "selectionEntry"},
       {"name": "Shadowseer", "id": "a7ea-bb1-3c4b-6a92", "hidden": false, "import": true, "targetId": "8c34-52ba-cbd0-9ca4", "type": "selectionEntry"},
       {"name": "Shining Spears", "id": "4a5a-4791-6b79-1492", "hidden": false, "import": true, "targetId": "433-faed-ea62-c531", "type": "selectionEntry"},
@@ -95,15 +119,39 @@
       {"name": "Skyweavers", "id": "281d-42e5-46cc-73fa", "hidden": false, "import": true, "targetId": "9270-4b93-ca59-f3ed", "type": "selectionEntry"},
       {"name": "Solitaire", "id": "d316-91f3-9934-ed3e", "hidden": false, "import": true, "targetId": "f88f-60c5-3daf-3d2f", "type": "selectionEntry"},
       {"name": "Spiritseer", "id": "2a7d-902-33d3-f639", "hidden": false, "import": true, "targetId": "e53b-7d09-eb7c-c6c7", "type": "selectionEntry"},
-      {"name": "Starweaver", "id": "ef4d-241e-a2cc-f1ad", "hidden": false, "import": true, "targetId": "854b-f8e-28fa-8c24", "type": "selectionEntry"},
+      {
+        "name": "Starweaver",
+        "id": "ef4d-241e-a2cc-f1ad",
+        "hidden": false,
+        "import": true,
+        "targetId": "854b-f8e-28fa-8c24",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-ef4d-241e-a2cc-f1ad-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Storm Guardians", "id": "a203-f251-2149-a253", "hidden": false, "import": true, "targetId": "5452-c4a7-59fb-f05c", "type": "selectionEntry"},
-      {"name": "D-Cannon Platform", "id": "d91c-7d02-673a-97ed", "hidden": false, "import": true, "targetId": "82ac-7d93-df55-5504", "type": "selectionEntry"},
+      {
+        "name": "D-Cannon Platform",
+        "id": "d91c-7d02-673a-97ed",
+        "hidden": false,
+        "import": true,
+        "targetId": "82ac-7d93-df55-5504",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-d91c-7d02-673a-97ed-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Swooping Hawks", "id": "e6cb-b968-94b0-1964", "hidden": false, "import": true, "targetId": "240f-70a4-7ba7-a538", "type": "selectionEntry"},
       {"name": "The Visarch", "id": "c42c-948-4693-e4d4", "hidden": false, "import": true, "targetId": "dd79-c2fe-59d6-d2", "type": "selectionEntry"},
       {"name": "The Yncarne", "id": "9334-3f3a-e21f-de4c", "hidden": false, "import": true, "targetId": "68fb-4b6f-2bf8-7105", "type": "selectionEntry"},
       {"name": "Troupe", "id": "a5-22c1-1cfa-4992", "hidden": false, "import": true, "targetId": "dac1-6a7f-a06a-82cf", "type": "selectionEntry"},
       {"name": "Troupe Master", "id": "7761-8028-1bf8-3dd7", "hidden": false, "import": true, "targetId": "dada-b81b-37bd-1f3b", "type": "selectionEntry"},
-      {"name": "Voidweaver", "id": "564c-f5b6-f456-c7c2", "hidden": false, "import": true, "targetId": "e011-d99d-f0de-5289", "type": "selectionEntry"},
+      {
+        "name": "Voidweaver",
+        "id": "564c-f5b6-f456-c7c2",
+        "hidden": false,
+        "import": true,
+        "targetId": "e011-d99d-f0de-5289",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-564c-f5b6-f456-c7c2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Vypers", "id": "860c-99de-5711-8c0", "hidden": false, "import": true, "targetId": "814d-56c9-78fe-2123", "type": "selectionEntry"},
       {"name": "War Walkers", "id": "12a5-37d7-300e-2173", "hidden": false, "import": true, "targetId": "bcec-dc54-9242-4e13", "type": "selectionEntry"},
       {
@@ -123,7 +171,15 @@
       {"name": "Warlock Conclave", "id": "95cc-3f6-f56b-3638", "hidden": false, "import": true, "targetId": "d61-c058-6bd1-112f", "type": "selectionEntry"},
       {"name": "Warlock Skyrunners", "id": "7fe1-5b20-b119-a9f", "hidden": false, "import": true, "targetId": "f52d-1814-7d66-1f7b", "type": "selectionEntry"},
       {"name": "Warp Spiders", "id": "e43e-9113-736d-cdf6", "hidden": false, "import": true, "targetId": "57ec-47a8-a59a-6a46", "type": "selectionEntry"},
-      {"name": "Wave Serpent", "id": "c302-5769-871e-853b", "hidden": false, "import": true, "targetId": "ad88-f706-318c-e70e", "type": "selectionEntry"},
+      {
+        "name": "Wave Serpent",
+        "id": "c302-5769-871e-853b",
+        "hidden": false,
+        "import": true,
+        "targetId": "ad88-f706-318c-e70e",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-c302-5769-871e-853b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Webway Gate [Legends]", "id": "bdf5-36f4-8fc-1358", "hidden": false, "import": true, "targetId": "2f21-23a3-48e0-5788", "type": "selectionEntry"},
       {"name": "Wraithblades", "id": "8cb-f672-a815-49ef", "hidden": false, "import": true, "targetId": "bb4f-4359-cc16-e6d5", "type": "selectionEntry"},
       {"name": "Wraithknight", "id": "9049-3d27-e0d4-924b", "hidden": false, "import": true, "targetId": "bfd-df5a-b358-4cf9", "type": "selectionEntry"},
@@ -191,13 +247,45 @@
       {"name": "Ynnari Archon", "id": "5f93-aebf-dd87-1aac", "hidden": false, "import": true, "targetId": "5f10-27fc-f1e4-af90", "type": "selectionEntry"},
       {"name": "Ynnari Incubi", "id": "503c-fe73-760b-2405", "hidden": false, "import": true, "targetId": "5bf7-f905-8fab-43b4", "type": "selectionEntry"},
       {"name": "Ynnari Kabalite Warriors", "id": "c0cc-2928-64fe-4730", "hidden": false, "import": true, "targetId": "807b-0b72-5908-a3d4", "type": "selectionEntry"},
-      {"name": "Ynnari Raider", "id": "87de-05b8-39a6-bdd2", "hidden": false, "import": true, "targetId": "8e15-3c74-d36f-7669", "type": "selectionEntry"},
+      {
+        "name": "Ynnari Raider",
+        "id": "87de-05b8-39a6-bdd2",
+        "hidden": false,
+        "import": true,
+        "targetId": "8e15-3c74-d36f-7669",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-87de-05b8-39a6-bdd2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Ynnari Reavers", "id": "8dc8-dc9b-f696-2f61", "hidden": false, "import": true, "targetId": "915d-ad53-9518-7a85", "type": "selectionEntry"},
       {"name": "Ynnari Succubus", "id": "2867-ec92-b424-76b9", "hidden": false, "import": true, "targetId": "c2e0-ca3e-e8c1-e019", "type": "selectionEntry"},
-      {"name": "Ynnari Venom", "id": "aaa7-639e-d102-71fe", "hidden": false, "import": true, "targetId": "5443-6671-baeb-77a3", "type": "selectionEntry"},
+      {
+        "name": "Ynnari Venom",
+        "id": "aaa7-639e-d102-71fe",
+        "hidden": false,
+        "import": true,
+        "targetId": "5443-6671-baeb-77a3",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-aaa7-639e-d102-71fe-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Ynnari Wyches", "id": "5ac0-062e-cca4-558b", "hidden": false, "import": true, "targetId": "36fd-7c3f-b728-c5d4", "type": "selectionEntry"},
-      {"name": "Shadow Weaver Platform", "id": "20a4-a9b7-26ae-9291", "hidden": false, "import": true, "targetId": "2c93-f32d-64ea-b829", "type": "selectionEntry"},
-      {"name": "Vibro Cannon Platform", "id": "7101-e092-02da-6476", "hidden": false, "import": true, "targetId": "5df4-e13a-f6f4-b672", "type": "selectionEntry"},
+      {
+        "name": "Shadow Weaver Platform",
+        "id": "20a4-a9b7-26ae-9291",
+        "hidden": false,
+        "import": true,
+        "targetId": "2c93-f32d-64ea-b829",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-20a4-a9b7-26ae-9291-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
+      {
+        "name": "Vibro Cannon Platform",
+        "id": "7101-e092-02da-6476",
+        "hidden": false,
+        "import": true,
+        "targetId": "5df4-e13a-f6f4-b672",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-7101-e092-02da-6476-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Lhykhis", "id": "5682-1c45-cb8d-eae2", "hidden": false, "import": true, "targetId": "8bbc-7ae0-5d5c-a105", "type": "selectionEntry"},
       {
         "name": "Battle Focus - Agile Manoeuvres",
@@ -242,6 +330,20 @@
       {"name": "Leystalker", "id": "d8c9-1f70-4deb-5557", "hidden": false, "import": true, "targetId": "f66d-451d-f4ae-c2e9", "type": "selectionEntry"},
       {"name": "Clanblade", "id": "b487-74b8-50ee-9e85", "hidden": false, "import": true, "targetId": "cd29-5c1d-1a53-0537", "type": "selectionEntry"},
       {"name": "Stonesinger", "id": "2f5a-1d78-1c4e-6138", "hidden": false, "import": true, "targetId": "09eb-a43e-0524-28f5", "type": "selectionEntry"}
+    ],
+    "sharedRules": [
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
+      }
     ]
   }
 }

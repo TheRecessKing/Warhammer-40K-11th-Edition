@@ -1236,6 +1236,14 @@
           {"name": "Keywords", "$text": "Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
         ]
       }
+    ],
+    "sharedRules": [
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      }
     ]
   }
 }

@@ -275,6 +275,20 @@
           {"name": "Chivalric Quests", "id": "c20c-43d8-5888-d919", "hidden": false, "import": true, "targetId": "12f3-7f5b-747e-41ca", "type": "selectionEntryGroup"}
         ]
       }
+    ],
+    "sharedRules": [
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
+      }
     ]
   }
 }

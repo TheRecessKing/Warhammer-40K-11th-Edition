@@ -60,6 +60,7 @@
         "import": true,
         "targetId": "cb99-456-f100-40ed",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-2c5d-9f8f-b19d-53be-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -108,6 +109,7 @@
         "import": true,
         "targetId": "a6a1-1612-f982-31",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-abb6-cf38-a3f1-7e95-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -124,6 +126,7 @@
         "import": true,
         "targetId": "d10-48db-3241-ec72",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-4c9f-3441-edd3-c4e5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -140,6 +143,7 @@
         "import": true,
         "targetId": "30f5-d90a-9811-d763",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-4e46-82c5-d3b3-c27d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -156,6 +160,7 @@
         "import": true,
         "targetId": "bf53-4ab3-ff75-9aa0",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-aa89-8d18-ab88-85ef-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -176,6 +181,7 @@
         "import": true,
         "targetId": "cf23-58db-8ba4-9ec8",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-9357-7f3f-56be-3129-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -194,6 +200,7 @@
         "import": true,
         "targetId": "e19f-b9b8-75d5-8520",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-4425-da07-5180-9b30-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -210,6 +217,7 @@
         "import": true,
         "targetId": "8342-57dd-69d3-e698",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-a4df-efb2-5bfa-cff6-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -259,6 +267,7 @@
         "import": true,
         "targetId": "8277-6399-5d74-760d",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-4b14-165e-b687-1078-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -275,6 +284,7 @@
         "import": true,
         "targetId": "c28b-c3af-38b2-8865",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-2684-7f5b-aa65-923e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -291,6 +301,7 @@
         "import": true,
         "targetId": "4967-19b6-1e2a-a300",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-287e-ac22-3dc3-fac0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -308,6 +319,7 @@
         "import": true,
         "targetId": "c581-3ab5-49a0-9ec0",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-4071-d276-4b66-b186-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -324,6 +336,7 @@
         "import": true,
         "targetId": "286e-8e39-b807-5981",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-369c-b9c1-931-60ee-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -340,6 +353,7 @@
         "import": true,
         "targetId": "cbcc-e0ad-4b9-2c76",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-805a-7234-cf45-24fb-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -356,6 +370,7 @@
         "import": true,
         "targetId": "d8c8-ea02-21bf-de0b",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-3fa3-3764-1622-6b9d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -372,6 +387,7 @@
         "import": true,
         "targetId": "ddf2-228b-edd9-7e83",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-d9ac-54cb-cdb9-6d4c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -388,6 +404,7 @@
         "import": true,
         "targetId": "e529-5853-d7e2-17ad",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-f9d6-8548-3291-8c60-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -420,6 +437,7 @@
         "import": true,
         "targetId": "41be-48c9-5476-f47a",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-df92-e0be-df8f-73fc-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -438,7 +456,15 @@
         "type": "selectionEntry"
       },
       {"name": "Nork Deddog", "id": "3ea1-4365-6d97-1b59", "hidden": false, "import": true, "targetId": "bcda-f4bb-e726-9bfe", "type": "selectionEntry"},
-      {"name": "Ogryn Bodyguard", "id": "2265-a0d2-432c-ca41", "hidden": false, "import": true, "targetId": "a7c2-1534-93b0-c0eb", "type": "selectionEntry"},
+      {
+        "name": "Ogryn Bodyguard",
+        "id": "2265-a0d2-432c-ca41",
+        "hidden": false,
+        "import": true,
+        "targetId": "a7c2-1534-93b0-c0eb",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "CHARACTER", "id": "kw-2265-a0d2-432c-ca41-character", "hidden": false, "targetId": "kw-character", "type": "category"}]
+      },
       {"name": "Ogryn Squad", "id": "ae81-eb8-844-95e7", "hidden": false, "import": true, "targetId": "c9eb-2007-af01-a853", "type": "selectionEntry"},
       {"name": "Primaris Psyker", "id": "f1f4-72d3-d4f4-97de", "hidden": false, "import": true, "targetId": "4ad0-e988-a513-9530", "type": "selectionEntry"},
       {
@@ -473,6 +499,7 @@
         "import": true,
         "targetId": "2127-efcc-1f62-7fab",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-c7e0-68a4-64af-88e4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -506,6 +533,7 @@
         "import": true,
         "targetId": "1b48-2f2-8e9c-1308",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-b5d3-ef49-da86-62ab-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -523,6 +551,7 @@
         "import": true,
         "targetId": "892b-678c-72e6-ee58",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-8621-8c62-2041-9bb5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -539,6 +568,7 @@
         "import": true,
         "targetId": "5430-18e-d7b0-1d54",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-3b7d-b60f-4c12-3ab0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -555,6 +585,7 @@
         "import": true,
         "targetId": "11e5-d4ab-d140-ac38",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-fd9d-7a51-43be-16d1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -571,6 +602,7 @@
         "import": true,
         "targetId": "4b67-f814-358e-f776",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-f6f4-dd0a-a388-a9fe-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -605,6 +637,7 @@
         "import": true,
         "targetId": "d11b-c49d-41bf-1f36",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-f9a6-cebc-48db-8236-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -639,6 +672,7 @@
         "import": true,
         "targetId": "67bc-a760-7ed5-9952",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-d3fe-e9f2-d76b-a67-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -1055,6 +1089,7 @@
         "import": true,
         "targetId": "c8fc-b9fa-d126-a296",
         "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-77bd-ada2-f0c9-5aaf-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -1643,7 +1678,15 @@
       {"name": "Krieg Command Squad", "id": "7109-8a5b-463b-43af", "hidden": false, "import": true, "targetId": "fbcd-274b-0196-b4f6", "type": "selectionEntry"},
       {"name": "Catachan Command Squad", "id": "35fd-6169-2183-5edf", "hidden": false, "import": true, "targetId": "7d22-9fb6-a7e0-c21b", "type": "selectionEntry"},
       {"name": "Artillery Team", "id": "c446-72c9-4147-8fcb", "hidden": false, "import": true, "targetId": "0595-6d6c-a783-12ab", "type": "selectionEntry"},
-      {"name": "Rogal Dorn Commander", "id": "c447-a6f6-2245-f7da", "hidden": false, "import": true, "targetId": "78b6-f280-bba9-0594", "type": "selectionEntry"},
+      {
+        "name": "Rogal Dorn Commander",
+        "id": "c447-a6f6-2245-f7da",
+        "hidden": false,
+        "import": true,
+        "targetId": "78b6-f280-bba9-0594",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-c447-a6f6-2245-f7da-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Ministorum Priest", "id": "1a39-2529-3722-60d3", "hidden": false, "import": true, "targetId": "ba72-7b05-33c9-a1c0", "type": "selectionEntry"},
       {"name": "Krieg Combat Engineers", "id": "6fd0-a0ae-a673-1b14", "hidden": false, "import": true, "targetId": "3e90-9359-2aaa-205e", "type": "selectionEntry"},
       {"name": "Krieg Heavy Weapons Squad", "id": "4bde-dc8a-4a53-6924", "hidden": false, "import": true, "targetId": "1669-d311-eff9-243b", "type": "selectionEntry"},
@@ -1700,13 +1743,45 @@
         "targetId": "7280-8daf-312a-b01d",
         "type": "selectionEntry"
       },
-      {"name": "Commissar Graves", "id": "29df-3b97-03bf-0275", "hidden": false, "import": true, "targetId": "50b8-1f13-9807-0069", "type": "selectionEntry"},
-      {"name": "Commissar Graves on Foot", "id": "b6f0-9fc2-ce6c-debb", "hidden": false, "import": true, "targetId": "d624-2be1-87a3-41ca", "type": "selectionEntry"},
-      {"name": "Commissar Yarrick", "id": "1f33-61d2-bb9b-86a7", "hidden": false, "import": true, "targetId": "3962-1fa9-7088-aedd", "type": "selectionEntry"},
+      {
+        "name": "Commissar Graves",
+        "id": "29df-3b97-03bf-0275",
+        "hidden": false,
+        "import": true,
+        "targetId": "50b8-1f13-9807-0069",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "COMMISSAR", "id": "kw-29df-3b97-03bf-0275-commissar", "hidden": false, "targetId": "kw-commissar", "type": "category"}]
+      },
+      {
+        "name": "Commissar Graves on Foot",
+        "id": "b6f0-9fc2-ce6c-debb",
+        "hidden": false,
+        "import": true,
+        "targetId": "d624-2be1-87a3-41ca",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "COMMISSAR", "id": "kw-b6f0-9fc2-ce6c-debb-commissar", "hidden": false, "targetId": "kw-commissar", "type": "category"}]
+      },
+      {
+        "name": "Commissar Yarrick",
+        "id": "1f33-61d2-bb9b-86a7",
+        "hidden": false,
+        "import": true,
+        "targetId": "3962-1fa9-7088-aedd",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "COMMISSAR", "id": "kw-1f33-61d2-bb9b-86a7-commissar", "hidden": false, "targetId": "kw-commissar", "type": "category"}]
+      },
       {"name": "Hippogriff AFV", "id": "7a39-89ff-6e36-f03c", "hidden": false, "import": true, "targetId": "b566-8903-3a36-62f1", "type": "selectionEntry"},
       {"name": "Centaur RSV", "id": "3a44-9eb0-d51d-6b46", "hidden": false, "import": true, "targetId": "c871-4769-71ed-c4b3", "type": "selectionEntry"},
       {"name": "Cadian Recon Squad", "id": "39a7-1ea5-9552-d4ba", "hidden": false, "import": true, "targetId": "05de-5701-33a0-b23d", "type": "selectionEntry"},
       {"name": "Ciaphas Cain [Legends]", "id": "ad2e-a4f4-6664-945e", "hidden": false, "import": true, "targetId": "4aa7-5845-84ad-2d7d", "type": "selectionEntry"}
+    ],
+    "sharedRules": [
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      }
     ]
   }
 }

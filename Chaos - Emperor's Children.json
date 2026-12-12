@@ -41,7 +41,12 @@
     "categoryEntries": [
       {"name": "Faction: Emperor's Children", "id": "31bb-7d77-943e-94bd", "hidden": false},
       {"name": "Lucius the Eternal", "id": "7173-b746-135a-9179", "hidden": false},
-      {"name": "Fulgrim", "id": "2cd4-dec3-a94e-bca6", "hidden": false},
+      {
+        "name": "Fulgrim",
+        "id": "2cd4-dec3-a94e-bca6",
+        "hidden": false,
+        "infoLinks": [{"name": "MOBILE", "id": "kw-2cd4-dec3-a94e-bca6-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+      },
       {"name": "Lord Exultant", "id": "6264-8211-3a47-31d6", "hidden": false},
       {"name": "Lord Kakophonist", "id": "5c22-0807-79af-03da", "hidden": false},
       {"name": "Sorcerer", "id": "51c1-ec72-3088-dc2b", "hidden": false},
@@ -175,7 +180,15 @@
           {"name": "Show Titans", "id": "0a49-616c-3e79-4032", "hidden": false, "import": true, "targetId": "f26b-79db-80e0-3a3b", "type": "selectionEntry"}
         ]
       },
-      {"name": "Fulgrim", "id": "fdfc-1d52-ab77-2605", "hidden": false, "import": true, "targetId": "1e0a-cf2b-6602-2a34", "type": "selectionEntry"},
+      {
+        "name": "Fulgrim",
+        "id": "fdfc-1d52-ab77-2605",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e0a-cf2b-6602-2a34",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "MOBILE", "id": "kw-fdfc-1d52-ab77-2605-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+      },
       {"name": "Lord Exultant", "id": "c2cc-c272-6138-673b", "hidden": false, "import": true, "targetId": "7b4c-dfe0-6a0a-304a", "type": "selectionEntry"},
       {"name": "Lord Kakophonist", "id": "3144-df82-3e22-2ab1", "hidden": false, "import": true, "targetId": "ee50-955a-0a81-41f1", "type": "selectionEntry"},
       {"name": "Sorcerer", "id": "b6e8-a3d7-e4e4-ffc2", "hidden": false, "import": true, "targetId": "2cd1-13f5-d59d-cc7f", "type": "selectionEntry"},
@@ -193,11 +206,27 @@
       {"name": "Flawless Blades", "id": "9f04-d6da-3dff-4d23", "hidden": false, "import": true, "targetId": "183e-f3bb-3ce6-7b55", "type": "selectionEntry"},
       {"name": "Chaos Terminators", "id": "8584-5fcd-53bf-7cc5", "hidden": false, "import": true, "targetId": "5926-4deb-a85d-c73a", "type": "selectionEntry"},
       {"name": "Chaos Spawn", "id": "9759-acbf-5109-75a0", "hidden": false, "import": true, "targetId": "896c-5816-3abd-5199", "type": "selectionEntry"},
-      {"name": "Chaos Land Raider", "id": "ff50-aaa8-e1f0-0dbc", "hidden": false, "import": true, "targetId": "f10c-5f3e-c09d-0b12", "type": "selectionEntry"},
+      {
+        "name": "Chaos Land Raider",
+        "id": "ff50-aaa8-e1f0-0dbc",
+        "hidden": false,
+        "import": true,
+        "targetId": "f10c-5f3e-c09d-0b12",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-ff50-aaa8-e1f0-0dbc-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Noise Marines", "id": "382e-7f67-4810-beef", "hidden": false, "import": true, "targetId": "5817-0d6c-973c-68f8", "type": "selectionEntry"},
       {"name": "Heldrake", "id": "2bb8-bcbf-ca09-57ae", "hidden": false, "import": true, "targetId": "3750-df25-165d-d003", "type": "selectionEntry"},
       {"name": "Maulerfiend", "id": "d7b0-a290-4f8d-f338", "hidden": false, "import": true, "targetId": "656c-8b78-8e59-0591", "type": "selectionEntry"},
-      {"name": "Chaos Rhino", "id": "8359-7588-cbb4-d9fb", "hidden": false, "import": true, "targetId": "8ae1-aa47-e1d1-1b31", "type": "selectionEntry"},
+      {
+        "name": "Chaos Rhino",
+        "id": "8359-7588-cbb4-d9fb",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ae1-aa47-e1d1-1b31",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-8359-7588-cbb4-d9fb-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Detachment", "id": "1ff8-c67b-509e-1bbb", "hidden": false, "import": true, "targetId": "a6ad-d379-46ee-2c24", "type": "selectionEntry"},
       {"name": "Shalaxi Helbane", "id": "7e4e-a930-4283-1d1d", "hidden": false, "import": true, "targetId": "20df-143c-fc59-77e0", "type": "selectionEntry"},
       {"name": "Keeper of Secrets", "id": "b113-c019-887d-37f0", "hidden": false, "import": true, "targetId": "7b2b-4508-263d-f20f", "type": "selectionEntry"},
@@ -341,6 +370,18 @@
         "id": "1674-23e6-eacf-9624",
         "description": "If your Army Faction is **^^Emperor's Children^^**, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:\n- It cannot target a unit it was within Engagement Range of at the start of the turn\n- It cannot target a unit that was the target of another unit's charge or attack this phase.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -414,7 +455,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
           },
-          {"name": "Lone Operative", "id": "0583-ed31-4145-7a1e", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}
+          {"name": "Lone Operative", "id": "0583-ed31-4145-7a1e", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-e390-b58b-db9-816-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -562,7 +610,14 @@
           {"name": "Faction: Emperor's Children", "id": "632f-4013-7907-3bfc", "hidden": false, "primary": false, "targetId": "31bb-7d77-943e-94bd"},
           {"name": "Chaos", "id": "cb3d-3aed-b170-4409", "hidden": false, "primary": false, "targetId": "4c00-2578-faf5-6918"},
           {"name": "Slaanesh", "id": "846a-4595-c793-20d4", "hidden": false, "primary": false, "targetId": "b2a9-ede5-7a83-4da8"},
-          {"name": "Fulgrim", "id": "f340-214b-68bc-1063", "hidden": false, "primary": false, "targetId": "2cd4-dec3-a94e-bca6"},
+          {
+            "name": "Fulgrim",
+            "id": "f340-214b-68bc-1063",
+            "hidden": false,
+            "primary": false,
+            "targetId": "2cd4-dec3-a94e-bca6",
+            "infoLinks": [{"name": "MOBILE", "id": "kw-f340-214b-68bc-1063-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+          },
           {"name": "Primarch", "id": "62a5-5c2b-e88a-d4bb", "hidden": false, "primary": false, "targetId": "6474-0ce3-6b5a-120c"},
           {"name": "Daemon", "id": "464d-5c71-519d-319a", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
           {"name": "Monster", "id": "7bf2-2b78-9513-a051", "hidden": false, "primary": false, "targetId": "9693-cf84-fe69-37a9"},
@@ -644,7 +699,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "MOBILE", "id": "fp-kw-1e0a-cf2b-6602-2a34-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}
+          {"name": "MOBILE", "id": "fp-kw-1e0a-cf2b-6602-2a34-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-1e0a-cf2b-6602-2a34-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -662,7 +724,8 @@
               {"name": "OC", "$text": "6", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "130mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "MOBILE", "id": "kw-d681-b2d6-9e27-e7c0-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
           },
           {
             "name": "Daemonic Poisons",
@@ -996,6 +1059,13 @@
               },
               {"field": "name", "type": "append", "value": "6\""}
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-7b4c-dfe0-6a0a-304a-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2930,7 +3000,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Thrill Seekers", "id": "b68c-27d6-00e2-5277", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"}
+          {"name": "Thrill Seekers", "id": "b68c-27d6-00e2-5277", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-ad59-b823-900d-ee2d-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -3377,7 +3454,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Thrill Seekers", "id": "3c13-f5e5-b73b-d7f4", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"},
-          {"name": "Deep Strike", "id": "7f25-4c6d-39a4-2b3a", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "7f25-4c6d-39a4-2b3a", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-e452-08be-33e6-3864-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -7662,7 +7746,8 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-1204-e042-b8fb-d16c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Assault Ramp",
@@ -7690,7 +7775,8 @@
                 "$text": "This model has a transport capacity of 14 **^^Emperor's Children Infantry^^** models. Each **^^Terminator^^** and ^^**Flawless Blade^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-6987-e064-d6d8-401f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Damaged: 1-5 wounds remaining",
@@ -9847,7 +9933,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-b909-211b-2a4a-833b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Assault Vehicle",
@@ -9875,7 +9962,8 @@
                 "$text": "This model has a transport capacity of 12 **^^Emperor's Children Infantry^^**models (excluding ^^**Terminator**^^ and ^^**Flawless Blade**^^ models).",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-1ad0-2bd0-ba02-0db9-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [

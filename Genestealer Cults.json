@@ -37,8 +37,18 @@
       {"name": "Acolyte Iconward", "id": "9777-55d5-ffae-c07", "hidden": false},
       {"name": "Atalan Jackals", "id": "5c5f-d483-11e3-3f12", "hidden": false},
       {"name": "Clamavus", "id": "e90-a1ac-e276-9652", "hidden": false},
-      {"name": "Goliath Rockgrinder", "id": "d059-fcf6-93f4-3da6", "hidden": false},
-      {"name": "Goliath Truck", "id": "c45f-f232-3ef0-3ab7", "hidden": false},
+      {
+        "name": "Goliath Rockgrinder",
+        "id": "d059-fcf6-93f4-3da6",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-d059-fcf6-93f4-3da6-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
+      {
+        "name": "Goliath Truck",
+        "id": "c45f-f232-3ef0-3ab7",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-c45f-f232-3ef0-3ab7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Hybrid Metamorphs", "id": "d117-9319-7f52-f4c3", "hidden": false},
       {"name": "Jackal Alphus", "id": "d1ae-4000-bdd2-333b", "hidden": false},
       {"name": "Nexos", "id": "8b0d-31c9-98a2-8430", "hidden": false},
@@ -59,8 +69,24 @@
       {"name": "Atalan Jackals", "id": "6a6e-8288-4a70-3633", "hidden": false, "import": true, "targetId": "3a81-2b84-bf4c-4f85", "type": "selectionEntry"},
       {"name": "Biophagus", "id": "d70b-5d37-70d9-a69e", "hidden": false, "import": true, "targetId": "725f-8a41-dc78-52f5", "type": "selectionEntry"},
       {"name": "Clamavus", "id": "3f2-2c6d-8edd-e659", "hidden": false, "import": true, "targetId": "5543-973a-cd2e-c941", "type": "selectionEntry"},
-      {"name": "Goliath Rockgrinder", "id": "b6b2-af4a-8770-8626", "hidden": false, "import": true, "targetId": "5ac1-3adb-212a-5e02", "type": "selectionEntry"},
-      {"name": "Goliath Truck", "id": "444b-3641-9364-81bd", "hidden": false, "import": true, "targetId": "1d1-f0d2-b810-12fe", "type": "selectionEntry"},
+      {
+        "name": "Goliath Rockgrinder",
+        "id": "b6b2-af4a-8770-8626",
+        "hidden": false,
+        "import": true,
+        "targetId": "5ac1-3adb-212a-5e02",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-b6b2-af4a-8770-8626-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
+      {
+        "name": "Goliath Truck",
+        "id": "444b-3641-9364-81bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "1d1-f0d2-b810-12fe",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-444b-3641-9364-81bd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Hybrid Metamorphs", "id": "346a-db55-bd65-60ce", "hidden": false, "import": true, "targetId": "8a84-a8fd-977e-9118", "type": "selectionEntry"},
       {
         "name": "Jackal Alphus",
@@ -5464,6 +5490,18 @@
             "conditions": [{"childId": "1d6e-2579-8e7f-1ed4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -11618,7 +11656,13 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {"name": "Goliath Rockgrinder", "id": "6642-7f9a-6a7-485e", "primary": false, "targetId": "d059-fcf6-93f4-3da6"},
+          {
+            "name": "Goliath Rockgrinder",
+            "id": "6642-7f9a-6a7-485e",
+            "primary": false,
+            "targetId": "d059-fcf6-93f4-3da6",
+            "infoLinks": [{"name": "FRAME", "id": "kw-6642-7f9a-6a7-485e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Faction: Genestealer Cults", "id": "28de-e8c8-993a-95ce", "primary": false, "targetId": "226b-cf1e-353a-ae7f"},
           {"name": "Vehicle", "id": "d9ea-b6df-8c2a-9fb3", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Great Devourer", "id": "eb24-b89-2d02-9f32", "primary": false, "targetId": "7850-cc5a-c191-b80d"},
@@ -11947,7 +11991,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-9a75-6059-57b1-1d40-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Grinding Line-breaker",
@@ -11969,7 +12014,8 @@
             "hidden": false,
             "typeId": "74f8-5443-9d6d-1f1e",
             "typeName": "Transport",
-            "characteristics": [{"name": "Capacity", "$text": "This model has a transport capacity of 6 GENESTEALER CULTS INFANTRY models.", "typeId": "30f2-be70-861d-1b84"}]
+            "characteristics": [{"name": "Capacity", "$text": "This model has a transport capacity of 6 GENESTEALER CULTS INFANTRY models.", "typeId": "30f2-be70-861d-1b84"}],
+            "infoLinks": [{"name": "FRAME", "id": "kw-ae9f-1465-7a41-c32c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -12402,7 +12448,13 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {"name": "Goliath Truck", "id": "b32f-d872-f845-622e", "primary": false, "targetId": "c45f-f232-3ef0-3ab7"},
+          {
+            "name": "Goliath Truck",
+            "id": "b32f-d872-f845-622e",
+            "primary": false,
+            "targetId": "c45f-f232-3ef0-3ab7",
+            "infoLinks": [{"name": "FRAME", "id": "kw-b32f-d872-f845-622e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Faction: Genestealer Cults", "id": "89cd-f54-28be-39fd", "primary": false, "targetId": "226b-cf1e-353a-ae7f"},
           {"name": "Vehicle", "id": "b1d4-92aa-d1b1-7efb", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Dedicated Transport", "id": "a467-187b-df9b-534d", "primary": true, "targetId": "ba07-411c-2832-1f79"},
@@ -12722,7 +12774,8 @@
             "hidden": false,
             "typeId": "74f8-5443-9d6d-1f1e",
             "typeName": "Transport",
-            "characteristics": [{"name": "Capacity", "$text": "This model has a transport capacity of 12 GENESTEALER CULTS INFANTRY models.", "typeId": "30f2-be70-861d-1b84"}]
+            "characteristics": [{"name": "Capacity", "$text": "This model has a transport capacity of 12 GENESTEALER CULTS INFANTRY models.", "typeId": "30f2-be70-861d-1b84"}],
+            "infoLinks": [{"name": "FRAME", "id": "kw-483a-4cb-6beb-2e2d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Goliath Truck",
@@ -12739,7 +12792,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-33d1-3163-d41d-8f0e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Fire Support",
@@ -18139,7 +18193,14 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "ccee-1044-9445-7316", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Infiltrators", "id": "45aa-b29-115c-5733", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
-          {"name": "Leader", "id": "93d3-721a-a9e7-5b13", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "93d3-721a-a9e7-5b13", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-2a91-a18e-bd08-fa66-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -18643,6 +18704,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-30e9-42fa-3a6e-e8ef-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
           }
         ],
         "modifierGroups": [

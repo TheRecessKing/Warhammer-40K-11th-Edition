@@ -231,7 +231,8 @@
         "hidden": false,
         "import": true,
         "targetId": "4251-bd4f-f7ac-9487",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-79da-4515-ca6e-ce6c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Annihilator",
@@ -240,7 +241,8 @@
         "hidden": false,
         "import": true,
         "targetId": "497c-f787-5a7e-1020",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-2036-652e-faf4-0d0e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Destructor",
@@ -249,7 +251,8 @@
         "hidden": false,
         "import": true,
         "targetId": "04a0-269e-3bab-2c61",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-0b05-8696-2b92-85a5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Defiler",
@@ -303,7 +306,8 @@
         "hidden": false,
         "import": true,
         "targetId": "e849-ce40-ee43-7623",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-891d-f175-70de-994e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Spawn",
@@ -321,7 +325,8 @@
         "hidden": false,
         "import": true,
         "targetId": "836c-f65b-6bcb-9663",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-92f2-c2b5-a0c8-6e19-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Blessings of Khorne Reference",
@@ -5111,6 +5116,18 @@
         "id": "269f-6b39-4a8e-0872",
         "description": "When a friendly **WORLD EATERS CHARACTER** unit (excluding **EPIC HERO** units) is **selected to fight**, that unit's **CHARACTER** models' melee attacks can have: \n- **[CLEAVE 1]**. \n- Or: +1 **AP**.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -5190,7 +5207,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Deep Strike", "id": "77d5-5b00-c4ca-a7b6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "392b-d21e-7a78-16d5", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "392b-d21e-7a78-16d5", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-f4b8-1179-de57-4d69-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -5758,7 +5782,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "6\""}]
           },
           {"name": "Blessings of Khorne", "id": "5894-1c7e-9336-2c96", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
-          {"name": "Deep Strike", "id": "7076-b0da-b51c-1a6c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "7076-b0da-b51c-1a6c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-3b15-b424-2059-71fa-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -6093,7 +6124,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Blessings of Khorne", "id": "fe1b-14fd-b42f-2bbf", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "fe1b-14fd-b42f-2bbf", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-40c5-9ebd-6d42-2855-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -6543,7 +6581,14 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Deep Strike", "id": "a436-293f-75c6-65dc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "41de-78e-b9aa-66f1", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "41de-78e-b9aa-66f1", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-0294-61a4-c6ed-b2e8-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -7005,7 +7050,14 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "4f5c-e2fe-23b9-e4b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "87e8-46cb-9300-fc4", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "87e8-46cb-9300-fc4", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-ec72-f024-4283-0558-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -13307,7 +13359,8 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-121e-1b23-b621-8d1a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Assault Ramp",
@@ -13335,7 +13388,8 @@
                 "$text": "This model has a transport capacity of 14 ^^**World Eaters Infantry^^** models. Each ^^**Possessed^^** and ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-c1b4-eec2-24ec-30dd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -13971,7 +14025,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-9cf1-4e54-ebdd-6fa2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Blood-hungry Annihilator",
@@ -14637,7 +14692,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-f90a-a651-b6c5-0741-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Punishing Suppression",
@@ -18468,7 +18524,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-34ec-cd25-5627-e541-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Meet Any Challenge",
@@ -18496,7 +18553,8 @@
                 "$text": "This model has a transport capacity of 12 ^^**World Eaters Infantry**^^ models. It cannot transport ^^**Possessed^^** or ^^**Terminator^^** models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-7526-3b9f-33ca-b410-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -19235,7 +19293,8 @@
               {"name": "OC", "$text": "8", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-eb16-9af1-520b-80f0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Idol of Blessed Blood",

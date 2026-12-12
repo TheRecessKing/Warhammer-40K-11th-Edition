@@ -48,7 +48,12 @@
       {"name": "Cypher", "id": "f029-7060-b5a7-b95", "hidden": false},
       {"name": "Master of Possession", "id": "afa8-767e-2c48-81ca", "hidden": false},
       {"name": "Chaos Lord", "id": "544c-7152-ce3a-a85c", "hidden": false},
-      {"name": "Chaos Lord in Terminator Armour", "id": "1b08-321d-6975-ff12", "hidden": false},
+      {
+        "name": "Chaos Lord in Terminator Armour",
+        "id": "1b08-321d-6975-ff12",
+        "hidden": false,
+        "infoLinks": [{"name": "CHAOS LORD", "id": "kw-1b08-321d-6975-ff12-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+      },
       {"name": "Sorcerer", "id": "d7fa-6a01-3641-5e7b", "hidden": false},
       {"name": "Sorcerer in Terminator Armour", "id": "2934-fd7-ba59-ba9c", "hidden": false},
       {"name": "Lord Discordant", "id": "63ac-6730-c741-856d", "hidden": false},
@@ -70,7 +75,12 @@
       {"name": "Warp Talons", "id": "db10-7557-1767-f9d0", "hidden": false},
       {"name": "Havocs", "id": "5e23-29a3-e23-c9e9", "hidden": false},
       {"name": "Obliterators", "id": "9211-2700-e2fd-b3ca", "hidden": false},
-      {"name": "Noctilith Crown", "id": "4b73-a0-5278-747e", "hidden": false},
+      {
+        "name": "Noctilith Crown",
+        "id": "4b73-a0-5278-747e",
+        "hidden": false,
+        "infoLinks": [{"name": "FRAME", "id": "kw-4b73-a0-5278-747e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+      },
       {"name": "Vashtorr the Arkifane", "id": "d8c1-31d4-c736-f7c3", "hidden": false},
       {"name": "Traitor Guardsmen Squad", "id": "d7bd-738e-db0e-18c2", "hidden": false},
       {"name": "Fellgor Beastmen", "id": "f7a5-b664-9a2-1757", "hidden": false},
@@ -313,7 +323,8 @@
         "hidden": false,
         "import": true,
         "targetId": "b206-250d-84aa-fc42",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "CHAOS LORD", "id": "kw-dcce-1991-7e0f-e98c-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
       },
       {
         "name": "Sorcerer",
@@ -511,7 +522,8 @@
         "hidden": false,
         "import": true,
         "targetId": "a3ab-ed12-fa70-2042",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "FRAME", "id": "kw-add-bf9a-723c-95ce-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Vashtorr the Arkifane",
@@ -557,7 +569,8 @@
         "import": true,
         "targetId": "6de7-36d5-6015-7a51",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "7434-08a4-2c77-0de6", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "7434-08a4-2c77-0de6", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-6bc9-c38b-40fa-49de-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Annihilator",
@@ -567,7 +580,8 @@
         "import": true,
         "targetId": "279e-62d4-bff1-141",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "399e-4537-9212-efda", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "399e-4537-9212-efda", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-bb34-d2c-2f8e-4c73-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Predator Destructor",
@@ -577,7 +591,8 @@
         "import": true,
         "targetId": "3dfb-3b2a-94b-2fbe",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "32f1-6030-22c8-1b9f", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "32f1-6030-22c8-1b9f", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-390c-50ca-b035-6ef8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Vindicator",
@@ -587,7 +602,8 @@
         "import": true,
         "targetId": "e687-6d7a-bb28-dcaa",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "66fe-5e1a-874b-af6d", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "66fe-5e1a-874b-af6d", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-4f23-20ad-7b6a-ce4a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Defiler",
@@ -636,7 +652,8 @@
         "import": true,
         "targetId": "e981-27ae-112f-aa9a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "8e61-8671-3c7e-f844", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "8e61-8671-3c7e-f844", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-bd1-b506-69be-d983-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Khorne Lord of Skulls",
@@ -646,7 +663,8 @@
         "import": true,
         "targetId": "b27f-1c85-5e7f-4e7d",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "c564-d3a2-799b-bf20", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}]
+        "categoryLinks": [{"name": "Heretic Astartes Vehicle", "id": "c564-d3a2-799b-bf20", "hidden": false, "primary": false, "targetId": "71d8-c345-059b-e793"}],
+        "infoLinks": [{"name": "FRAME", "id": "kw-bbe4-98a0-4512-2454-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
       },
       {
         "name": "Chaos Spawn",
@@ -6114,6 +6132,18 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -7029,7 +7059,14 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "8a23-811a-b2f8-856d", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "39ad-5d72-522a-96c6", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Dark Pacts", "id": "32fb-6678-4556-d79e", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "32fb-6678-4556-d79e", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-76b4-a2c4-208e-ceb9-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -7505,7 +7542,14 @@
         "infoLinks": [
           {"name": "Dark Pacts", "id": "1eaa-95e5-ea51-da37", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Deep Strike", "id": "30c2-f19-d2e5-3ad3", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "2500-242-d99d-42cf", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "2500-242-d99d-42cf", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-d93f-6d73-1792-cb18-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -7957,6 +8001,13 @@
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-d9e3-8baf-128f-6389-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -8213,7 +8264,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Dark Pacts", "id": "54e8-31ec-19cb-721d", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "54e8-31ec-19cb-721d", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-9bbd-a535-a4ef-9680-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -8806,7 +8864,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Dark Pacts", "id": "4e78-3632-b3c9-b05d", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "4e78-3632-b3c9-b05d", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-2a1d-2757-347c-58f2-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -11223,7 +11288,14 @@
         "infoLinks": [
           {"name": "Dark Pacts", "id": "2482-e78a-30bf-78c8", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Leader", "id": "53c3-513d-ef7d-cd88", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Lord of Chaos", "id": "6160-6e0a-1a69-754c", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"}
+          {"name": "Lord of Chaos", "id": "6160-6e0a-1a69-754c", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-e496-5a54-4cb2-4fc1-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -11903,7 +11975,14 @@
           {"name": "Character", "id": "891a-3e71-52fe-2219", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
           {"name": "Chaos", "id": "2e27-d121-e9e8-6c91", "hidden": false, "primary": false, "targetId": "4c00-2578-faf5-6918"},
           {"name": "Terminator", "id": "3bd5-b4e6-ffa3-cf7a", "hidden": false, "primary": false, "targetId": "740a-892c-8958-defa"},
-          {"name": "Chaos Lord in Terminator Armour", "id": "ada2-9408-d83d-6707", "hidden": false, "primary": false, "targetId": "1b08-321d-6975-ff12"},
+          {
+            "name": "Chaos Lord in Terminator Armour",
+            "id": "ada2-9408-d83d-6707",
+            "hidden": false,
+            "primary": false,
+            "targetId": "1b08-321d-6975-ff12",
+            "infoLinks": [{"name": "CHAOS LORD", "id": "kw-ada2-9408-d83d-6707-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+          },
           {"name": "Chaos Lord", "id": "9aa0-c43c-9aa8-ce1a", "hidden": false, "primary": false, "targetId": "544c-7152-ce3a-a85c"},
           {"name": "Leader", "id": "bfb4-ef84-c33b-8ef3", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
@@ -11979,7 +12058,14 @@
           {"name": "Leader", "id": "46ad-c129-5ed9-7d01", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Lord of Chaos", "id": "212c-24f1-8f4-68f3", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
           {"name": "Deep Strike", "id": "9c6e-4893-75b5-b422", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "CHAOS LORD", "id": "fp-kw-b206-250d-84aa-fc42-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}
+          {"name": "CHAOS LORD", "id": "fp-kw-b206-250d-84aa-fc42-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-b206-250d-84aa-fc42-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -12164,7 +12250,8 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "CHAOS LORD", "id": "kw-aef8-9ea8-a7c8-e0fb-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
           },
           {
             "name": "Leader",
@@ -14082,7 +14169,16 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Dark Pacts", "id": "db3-926b-d725-9966", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Dark Pacts", "id": "db3-926b-d725-9966", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-46e1-2159-7c26-9105-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ],
         "modifierGroups": [
           {
             "comment": "Crusade modifiers",
@@ -30164,7 +30260,14 @@
           {"name": "Faction: Heretic Astartes", "id": "db3d-f7d9-ca01-8a22", "hidden": false, "primary": false, "targetId": "1e42-dfae-cbdd-207d"},
           {"name": "Fortification", "id": "755f-d44e-b06b-e80", "hidden": false, "primary": true, "targetId": "19d7-9c74-2140-5851"},
           {"name": "Chaos", "id": "bfc8-e3e7-760a-a19f", "hidden": false, "primary": false, "targetId": "4c00-2578-faf5-6918"},
-          {"name": "Noctilith Crown", "id": "506b-372b-88a5-4bc5", "hidden": false, "primary": false, "targetId": "4b73-a0-5278-747e"},
+          {
+            "name": "Noctilith Crown",
+            "id": "506b-372b-88a5-4bc5",
+            "hidden": false,
+            "primary": false,
+            "targetId": "4b73-a0-5278-747e",
+            "infoLinks": [{"name": "FRAME", "id": "kw-506b-372b-88a5-4bc5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+          },
           {"name": "Frame", "id": "ab59-1e0f-2428-8c2c", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -30240,7 +30343,8 @@
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-a7d7-bc6-e686-9375-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Malevolent Locus (Aura)",
@@ -30377,7 +30481,14 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Deep Strike", "id": "f69b-415b-dd7a-336c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "f69b-415b-dd7a-336c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-dcc0-b70c-9779-e6c9-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
@@ -33835,7 +33946,8 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-4b90-f177-7b35-fb99-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Assault Ramp",
@@ -33863,7 +33975,8 @@
                 "$text": "This model has a transport capacity of 12 ^^**Heretic Astartes Infantry**^^ (excluding ^^**Obliterator^^** and ^^**Jump Pack^^** models). Each ^^**Possessed, Mutilators^^** and ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-b25d-bdc-de8f-c811-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -34440,7 +34553,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-f57e-21c8-b50a-4b4b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Annihilator",
@@ -35101,7 +35215,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-87ed-113a-dd03-40ca-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Destructor",
@@ -35660,7 +35775,8 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-5989-9bdb-4f0a-1747-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -38621,7 +38737,8 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-3aca-73f-c6ba-3d6f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Self-repair",
@@ -38643,7 +38760,8 @@
                 "$text": "This model has a transport capacity of 12 ^^**Heretic Astartes Infantry**^^ models. It cannot transport ^^**Terminator, Jump Pack, Mutilators, Obliterators**^^ or ^^**Possessed**^^ models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-8228-b68f-4ae1-c60a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           }
         ],
         "selectionEntryGroups": [
@@ -39016,7 +39134,8 @@
               {"name": "OC", "$text": "8", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "FRAME", "id": "kw-d900-6ac9-13d2-83ec-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
           },
           {
             "name": "Plough Through the Enemy",
@@ -57682,7 +57801,14 @@
           {"name": "Leader", "id": "56d6-1960-9a11-e9cf", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Deep Strike", "id": "c78c-c561-348a-c6e8", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Lord of Chaos", "id": "7487-5b8-e9a0-cbad", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
-          {"name": "Dark Pacts", "id": "cfd3-2a58-ef1a-f1ba", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "cfd3-2a58-ef1a-f1ba", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-d880-9968-2ed9-5a21-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -64077,7 +64203,14 @@
         "infoLinks": [
           {"name": "Dark Pacts", "id": "ce3f-2588-0e51-681b", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Infiltrators", "id": "f3b1-1623-3b7e-2141", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
-          {"name": "Leader", "id": "870e-3677-8903-51cd", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "870e-3677-8903-51cd", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-beed-356b-2fec-2c2a-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifierGroups": [
           {
@@ -67653,7 +67786,14 @@
         "infoLinks": [
           {"name": "Dark Pacts", "id": "6384-4b7d-1770-fbb6", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Deep Strike", "id": "3b26-3a75-9e25-a401", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "a457-e11e-deda-c9bc", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "a457-e11e-deda-c9bc", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-eec8-c21f-c284-a682-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "profiles": [
           {
