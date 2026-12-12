@@ -38,21 +38,7 @@
       {"name": "Archaeopter Fusilave", "id": "f826-1ad1-a542-2058", "hidden": false},
       {"name": "Archaeopter Stratoraptor", "id": "37b3-cded-c814-6e63", "hidden": false},
       {"name": "Archaeopter Transvector", "id": "350e-af73-7e37-1ec0", "hidden": false},
-      {
-        "name": "Belisarius Cawl",
-        "id": "9106-4e44-7994-8859",
-        "hidden": false,
-        "infoLinks": [
-          {"name": "MOBILE", "id": "kw-9106-4e44-7994-8859-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-9106-4e44-7994-8859-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
-        ]
-      },
+      {"name": "Belisarius Cawl", "id": "9106-4e44-7994-8859", "hidden": false},
       {"name": "Electro-Priests", "id": "439d-b5b7-5fcc-a665", "hidden": false},
       {"name": "Corpuscarii", "id": "ef9e-98c6-5b9f-37d8", "hidden": false},
       {"name": "Cybernetica Datasmith", "id": "6785-add8-89f-d960", "hidden": false},
@@ -72,18 +58,8 @@
       {"name": "Marshal", "id": "58c1-8e13-6d05-ee24", "hidden": false},
       {"name": "Rangers", "id": "bdec-fa84-45c0-24dc", "hidden": false},
       {"name": "Vanguard", "id": "44d2-dd77-4da9-7f22", "hidden": false},
-      {
-        "name": "Skorpius Disintegrator",
-        "id": "fa0f-f87-da7e-66f1",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-fa0f-f87-da7e-66f1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Skorpius Dunerider",
-        "id": "e00f-4d12-4115-718a",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-e00f-4d12-4115-718a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Skorpius Disintegrator", "id": "fa0f-f87-da7e-66f1", "hidden": false},
+      {"name": "Skorpius Dunerider", "id": "e00f-4d12-4115-718a", "hidden": false},
       {"name": "Dominus", "id": "c39d-5908-6bc1-8212", "hidden": false},
       {"name": "Enginseer", "id": "c23-782d-e9c1-1da5", "hidden": false},
       {"name": "Manipulus", "id": "63f-669c-2b61-cb04", "hidden": false},
@@ -212,17 +188,7 @@
         "hidden": false,
         "import": true,
         "targetId": "1f1e-2989-4762-cf88",
-        "type": "selectionEntry",
-        "infoLinks": [
-          {"name": "MOBILE", "id": "kw-cb05-4e43-6776-3c51-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-cb05-4e43-6776-3c51-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
-        ]
+        "type": "selectionEntry"
       },
       {
         "name": "Corpuscarii Electro-Priests",
@@ -400,8 +366,7 @@
         "hidden": false,
         "import": true,
         "targetId": "3fcc-b6a1-399b-1a29",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-8560-45df-99ff-57d4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Skorpius Dunerider",
@@ -410,8 +375,7 @@
         "hidden": false,
         "import": true,
         "targetId": "2b9c-3982-701d-f8fd",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-b14b-a1bf-b27f-5c18-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Tech-Priest Dominus",
@@ -1728,23 +1692,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Belisarius Cawl",
-            "id": "518b-cef6-2da8-e455",
-            "hidden": false,
-            "primary": false,
-            "targetId": "9106-4e44-7994-8859",
-            "infoLinks": [
-              {"name": "MOBILE", "id": "kw-518b-cef6-2da8-e455-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
-              {
-                "name": "Strategic Commander",
-                "id": "rlink-518b-cef6-2da8-e455-strategic-commander",
-                "hidden": false,
-                "targetId": "rule-strategic-commander-11e",
-                "type": "rule"
-              }
-            ]
-          },
+          {"name": "Belisarius Cawl", "id": "518b-cef6-2da8-e455", "hidden": false, "primary": false, "targetId": "9106-4e44-7994-8859"},
           {"name": "Epic Hero", "id": "c67c-7e09-59d1-1392", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
           {"name": "Monster", "id": "b6c7-a87e-ccb1-ea32", "hidden": false, "primary": false, "targetId": "9693-cf84-fe69-37a9"},
           {"name": "Character", "id": "a68e-3745-f64e-a8c7", "hidden": false, "primary": false, "targetId": "9cfd-1c32-585f-7d5c"},
@@ -1838,15 +1786,7 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
-          {"name": "MOBILE", "id": "fp-kw-1f1e-2989-4762-cf88-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-1f1e-2989-4762-cf88-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
         ],
         "profiles": [
           {
@@ -1864,16 +1804,6 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "105x70mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [
-              {"name": "MOBILE", "id": "kw-1f5d-20a5-f37c-7d5a-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
-              {
-                "name": "Strategic Commander",
-                "id": "rlink-1f5d-20a5-f37c-7d5a-strategic-commander",
-                "hidden": false,
-                "targetId": "rule-strategic-commander-11e",
-                "type": "rule"
-              }
             ]
           },
           {
@@ -11513,14 +11443,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Skorpius Disintegrator",
-            "id": "c5e2-bd7f-c589-d5fc",
-            "hidden": false,
-            "primary": false,
-            "targetId": "fa0f-f87-da7e-66f1",
-            "infoLinks": [{"name": "FRAME", "id": "kw-c5e2-bd7f-c589-d5fc-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Skorpius Disintegrator", "id": "c5e2-bd7f-c589-d5fc", "hidden": false, "primary": false, "targetId": "fa0f-f87-da7e-66f1"},
           {"name": "Imperium", "id": "c7de-8f68-2bee-9229", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Adeptus Mechanicus", "id": "1a60-ced2-bebf-1fc4", "hidden": false, "primary": false, "targetId": "5418-f86b-6e76-c5a"},
           {"name": "Skitarii", "id": "7808-b6dd-5052-729e", "hidden": false, "primary": false, "targetId": "2a4e-9018-d675-74f1"},
@@ -11564,8 +11487,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Doctrina Imperatives", "id": "5e8-8318-6bd3-f40c", "hidden": false, "targetId": "7a21-a958-e47d-5c0d", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-3fcc-b6a1-399b-1a29-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Doctrina Imperatives", "id": "5e8-8318-6bd3-f40c", "hidden": false, "targetId": "7a21-a958-e47d-5c0d", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -11721,8 +11643,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-17bf-7ba9-cb9c-ba7e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Broad spectrum data-tether",
@@ -11980,14 +11901,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Skorpius Dunerider",
-            "id": "40da-cd00-3ae7-2d3f",
-            "hidden": false,
-            "primary": false,
-            "targetId": "e00f-4d12-4115-718a",
-            "infoLinks": [{"name": "FRAME", "id": "kw-40da-cd00-3ae7-2d3f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Skorpius Dunerider", "id": "40da-cd00-3ae7-2d3f", "hidden": false, "primary": false, "targetId": "e00f-4d12-4115-718a"},
           {"name": "Imperium", "id": "3396-5cd1-94c4-9bef", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Adeptus Mechanicus", "id": "181b-4fea-bc4e-ae24", "hidden": false, "primary": false, "targetId": "5418-f86b-6e76-c5a"},
           {"name": "Vehicle", "id": "9587-de95-ec91-cc88", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
@@ -12041,8 +11955,7 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          },
-          {"name": "FRAME", "id": "fp-kw-2b9c-3982-701d-f8fd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -12248,8 +12161,7 @@
                 "$text": "This model has a transport capacity of 12 ^^**Adeptus Mechanicus Infantry**^^ models. It cannot transport ^^**Jump Pack, Kataphron**^^ or ^^**Sydonian Skatros**^^ models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-f422-608c-f66e-3ffa-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Skorpius Dunerider",
@@ -12266,8 +12178,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-6f26-d105-b3ab-2144-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -12966,14 +12877,7 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "a40f-594b-5b85-879d", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-6424-ed86-9e15-3e14-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Baffling Data Screed", "id": "a40f-594b-5b85-879d", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -14120,14 +14024,7 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "f28f-f6a0-48f7-75ad", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-2d9b-610a-dc4d-15ae-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Baffling Data Screed", "id": "f28f-f6a0-48f7-75ad", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -22241,14 +22138,7 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "6111-ff4e-0617-324f", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-7135-8430-eb02-ded4-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Baffling Data Screed", "id": "6111-ff4e-0617-324f", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
         ],
         "profiles": [
           {

@@ -177,17 +177,6 @@
         "id": "ee53-cc83-d667-ceb8",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [
-          {"name": "FRAME", "id": "kw-ee53-cc83-d667-ceb8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-          {"name": "NOBLE", "id": "kw-ee53-cc83-d667-ceb8-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-ee53-cc83-d667-ceb8-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
-        ],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -708,7 +697,6 @@
         "id": "f733-8fad-fee2-2d31",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-f733-8fad-fee2-2d31-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -734,7 +722,6 @@
         "id": "7925-76e2-7700-68e4",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-7925-76e2-7700-68e4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -835,7 +822,6 @@
         "id": "6c94-8c39-5b8-f764",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-6c94-8c39-5b8-f764-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -911,7 +897,6 @@
         "id": "430f-7c5f-7c00-7e97",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-430f-7c5f-7c00-7e97-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -937,7 +922,6 @@
         "id": "f6cb-6287-1d9d-ed48",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-f6cb-6287-1d9d-ed48-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -963,7 +947,6 @@
         "id": "e379-de-d272-104a",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-e379-de-d272-104a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -995,7 +978,6 @@
         "id": "d79f-457-30be-69b1",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-d79f-457-30be-69b1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1121,7 +1103,6 @@
         "id": "34d3-49c7-8658-2127",
         "hidden": false,
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
-        "infoLinks": [{"name": "FRAME", "id": "kw-34d3-49c7-8658-2127-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1299,25 +1280,7 @@
       {"name": "Skorpekh Lord", "id": "6733-60f-2fbe-e3bd", "hidden": false, "import": true, "targetId": "c401-d95f-c5ce-7738", "type": "selectionEntry"},
       {"name": "Lokhust Lord", "id": "c503-8a89-4788-6c55", "hidden": false, "import": true, "targetId": "8725-de36-7ef7-45f6", "type": "selectionEntry"},
       {"name": "Lord [Legends]", "id": "12e6-3029-26ea-30a8", "hidden": false, "import": true, "targetId": "8005-b0eb-72ab-aed5", "type": "selectionEntry"},
-      {
-        "name": "Catacomb Command Barge",
-        "id": "4946-825d-357-d831",
-        "hidden": false,
-        "import": true,
-        "targetId": "e667-b37c-61c-4893",
-        "type": "selectionEntry",
-        "infoLinks": [
-          {"name": "FRAME", "id": "kw-4946-825d-357-d831-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-          {"name": "NOBLE", "id": "kw-4946-825d-357-d831-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-4946-825d-357-d831-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
-        ]
-      },
+      {"name": "Catacomb Command Barge", "id": "4946-825d-357-d831", "hidden": false, "import": true, "targetId": "e667-b37c-61c-4893", "type": "selectionEntry"},
       {"name": "Overlord", "id": "4c4e-f077-670e-1de9", "hidden": false, "import": true, "targetId": "dbe5-257e-e2bd-1b40", "type": "selectionEntry"},
       {"name": "Technomancer", "id": "84b7-2141-3e2-66cc", "hidden": false, "import": true, "targetId": "852a-ba39-e93f-6b62", "type": "selectionEntry"},
       {"name": "Psychomancer", "id": "2045-f1d0-2d5c-1c83", "hidden": false, "import": true, "targetId": "aea6-b6a1-a924-d31", "type": "selectionEntry"},
@@ -1332,15 +1295,7 @@
       {"name": "Flayed Ones", "id": "2365-c045-7cef-722d", "hidden": false, "import": true, "targetId": "c219-a708-f5b0-f0e7", "type": "selectionEntry"},
       {"name": "Cryptothralls", "id": "7c8c-7a4-9827-8ada", "hidden": false, "import": true, "targetId": "ef7a-c413-c779-2d18", "type": "selectionEntry"},
       {"name": "Skorpekh Destroyers", "id": "d353-6bfd-a702-7457", "hidden": false, "import": true, "targetId": "66e-26f2-7c38-e4d8", "type": "selectionEntry"},
-      {
-        "name": "Triarch Stalker",
-        "id": "5c91-dc66-485c-cb7b",
-        "hidden": false,
-        "import": true,
-        "targetId": "14fa-6813-e51b-7942",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-5c91-dc66-485c-cb7b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Triarch Stalker", "id": "5c91-dc66-485c-cb7b", "hidden": false, "import": true, "targetId": "14fa-6813-e51b-7942", "type": "selectionEntry"},
       {
         "name": "C'tan Shard of the Deceiver",
         "id": "70fb-892c-2465-de9d",
@@ -1372,75 +1327,19 @@
       {"name": "Tomb Blades", "id": "77cf-f4ac-7e36-6464", "hidden": false, "import": true, "targetId": "77d-d442-a3-422c", "type": "selectionEntry"},
       {"name": "Triarch Praetorians", "id": "bfbd-40ed-e9db-b4ac", "hidden": false, "import": true, "targetId": "6829-6dcb-b342-afe4", "type": "selectionEntry"},
       {"name": "Canoptek Wraiths", "id": "3d26-f5b0-de7-57c6", "hidden": false, "import": true, "targetId": "a022-9bf6-f08b-c416", "type": "selectionEntry"},
-      {
-        "name": "Annihilation Barge",
-        "id": "e14a-7f59-59a2-80fd",
-        "hidden": false,
-        "import": true,
-        "targetId": "1ff-6384-ef1a-8297",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-e14a-7f59-59a2-80fd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Doomsday Ark",
-        "id": "166f-78e9-3ef-63a0",
-        "hidden": false,
-        "import": true,
-        "targetId": "e046-8220-d8a2-1d19",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-166f-78e9-3ef-63a0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Annihilation Barge", "id": "e14a-7f59-59a2-80fd", "hidden": false, "import": true, "targetId": "1ff-6384-ef1a-8297", "type": "selectionEntry"},
+      {"name": "Doomsday Ark", "id": "166f-78e9-3ef-63a0", "hidden": false, "import": true, "targetId": "e046-8220-d8a2-1d19", "type": "selectionEntry"},
       {"name": "Lokhust Destroyers", "id": "d8f0-1727-fcdd-7ee9", "hidden": false, "import": true, "targetId": "6f72-b8f7-fd8d-5c2c", "type": "selectionEntry"},
       {"name": "Lokhust Heavy Destroyers", "id": "654f-6cb0-c27a-2e73", "hidden": false, "import": true, "targetId": "d9ea-2965-24-d3a3", "type": "selectionEntry"},
       {"name": "Canoptek Doomstalker", "id": "2763-bfec-e510-6469", "hidden": false, "import": true, "targetId": "ff8f-2e43-8af1-3470", "type": "selectionEntry"},
-      {
-        "name": "Ghost Ark",
-        "id": "f300-69a7-d144-4c88",
-        "hidden": false,
-        "import": true,
-        "targetId": "9928-da6-4e86-ec9f",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-f300-69a7-d144-4c88-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Ghost Ark", "id": "f300-69a7-d144-4c88", "hidden": false, "import": true, "targetId": "9928-da6-4e86-ec9f", "type": "selectionEntry"},
       {"name": "Night Scythe", "id": "2b97-4d0b-44dd-ad6b", "hidden": false, "import": true, "targetId": "2a86-2d6-6446-7f1", "type": "selectionEntry"},
       {"name": "Doom Scythe", "id": "8948-9f32-ab71-f41e", "hidden": false, "import": true, "targetId": "52fb-edb1-c747-415a", "type": "selectionEntry"},
-      {
-        "name": "Obelisk",
-        "id": "8f86-8797-420a-dfa1",
-        "hidden": false,
-        "import": true,
-        "targetId": "256d-92cd-5d14-bbab",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-8f86-8797-420a-dfa1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tesseract Vault",
-        "id": "169-6293-f763-76d8",
-        "hidden": false,
-        "import": true,
-        "targetId": "5451-67b5-a66c-71d2",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-169-6293-f763-76d8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Monolith",
-        "id": "1d2d-84be-9efc-b2f7",
-        "hidden": false,
-        "import": true,
-        "targetId": "db10-2662-da6a-516e",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-1d2d-84be-9efc-b2f7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Obelisk", "id": "8f86-8797-420a-dfa1", "hidden": false, "import": true, "targetId": "256d-92cd-5d14-bbab", "type": "selectionEntry"},
+      {"name": "Tesseract Vault", "id": "169-6293-f763-76d8", "hidden": false, "import": true, "targetId": "5451-67b5-a66c-71d2", "type": "selectionEntry"},
+      {"name": "Monolith", "id": "1d2d-84be-9efc-b2f7", "hidden": false, "import": true, "targetId": "db10-2662-da6a-516e", "type": "selectionEntry"},
       {"name": "The Silent King", "id": "9bf2-9132-e24a-20cb", "hidden": false, "import": true, "targetId": "7422-7fbf-8694-364c", "type": "selectionEntry"},
-      {
-        "name": "Convergence of Dominion",
-        "id": "6da9-8ef0-6f41-b7a8",
-        "hidden": false,
-        "import": true,
-        "targetId": "919f-7076-c827-b844",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-6da9-8ef0-6f41-b7a8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Convergence of Dominion", "id": "6da9-8ef0-6f41-b7a8", "hidden": false, "import": true, "targetId": "919f-7076-c827-b844", "type": "selectionEntry"},
       {
         "name": "Canoptek Tomb Stalker [Legends]",
         "id": "156f-73c-f98a-58c5",
@@ -1466,15 +1365,7 @@
         "type": "selectionEntry"
       },
       {"name": "Tesseract Ark [Legends]", "id": "374a-2fd5-4034-4991", "hidden": false, "import": true, "targetId": "ef1-14e1-cf28-4701", "type": "selectionEntry"},
-      {
-        "name": "Seraptek Heavy Construct",
-        "id": "538e-c4c6-370d-6bb4",
-        "hidden": false,
-        "import": true,
-        "targetId": "fa11-cd65-fcf6-427c",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-538e-c4c6-370d-6bb4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Seraptek Heavy Construct", "id": "538e-c4c6-370d-6bb4", "hidden": false, "import": true, "targetId": "fa11-cd65-fcf6-427c", "type": "selectionEntry"},
       {"name": "Gauss Pylon [Legends]", "id": "ec3e-6dbf-944c-b1d7", "hidden": false, "import": true, "targetId": "b6b0-9a60-d2e4-7ef0", "type": "selectionEntry"},
       {"name": "Sentry Pylon [Legends]", "id": "47c3-1852-53c-f5bf", "hidden": false, "import": true, "targetId": "37d1-5b3e-b4e6-f8ef", "type": "selectionEntry"},
       {"name": "Night Shroud [Legends]", "id": "191e-4a0d-e197-6404", "hidden": false, "import": true, "targetId": "e6d4-56e1-3bbd-475", "type": "selectionEntry"},
@@ -2540,14 +2431,7 @@
         "infoLinks": [
           {"name": "Reanimation Protocols", "id": "7f82-50f6-ef12-62a7", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
           {"name": "Leader", "id": "9ce4-7376-83f8-cfb8", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Detachment Rules", "id": "4fca-8136-8318-9f9e", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-49fd-a80d-8cc0-c76b-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Detachment Rules", "id": "4fca-8136-8318-9f9e", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"}
         ],
         "profiles": [
           {
@@ -2595,20 +2479,6 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-49fd-a80d-8cc0-c76b-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
             ]
           }
         ],
@@ -3592,14 +3462,7 @@
         "infoLinks": [
           {"name": "Leader", "id": "7b5b-6ad4-9e08-f4e9", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Detachment Rules", "id": "1340-842-4223-5c19", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
-          {"name": "Reanimation Protocols", "id": "65d0-6517-761-8d48", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-c1e6-b88a-2003-174d-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Reanimation Protocols", "id": "65d0-6517-761-8d48", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
         ],
         "profiles": [
           {
@@ -5404,23 +5267,7 @@
           {"name": "Vehicle", "id": "9c19-7f21-f08e-6a67", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Character", "id": "af-f05c-3cb3-f5fb", "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
           {"name": "Fly", "id": "86e5-deca-280c-3051", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Catacomb Command Barge",
-            "id": "e950-a1dd-6710-af68",
-            "primary": false,
-            "targetId": "ee53-cc83-d667-ceb8",
-            "infoLinks": [
-              {"name": "FRAME", "id": "kw-e950-a1dd-6710-af68-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-              {"name": "NOBLE", "id": "kw-e950-a1dd-6710-af68-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
-              {
-                "name": "Strategic Commander",
-                "id": "rlink-e950-a1dd-6710-af68-strategic-commander",
-                "hidden": false,
-                "targetId": "rule-strategic-commander-11e",
-                "type": "rule"
-              }
-            ]
-          },
+          {"name": "Catacomb Command Barge", "id": "e950-a1dd-6710-af68", "primary": false, "targetId": "ee53-cc83-d667-ceb8"},
           {"name": "Frame", "id": "b926-022f-d209-d2d7", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"},
           {"name": "Noble", "id": "1f09-391c-88eb-2b2c", "hidden": false, "primary": false, "targetId": "b473-c92b-6882-86b0"}
         ],
@@ -5467,15 +5314,6 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
-          },
-          {"name": "FRAME", "id": "fp-kw-e667-b37c-61c-4893-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-          {"name": "NOBLE", "id": "fp-kw-e667-b37c-61c-4893-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-e667-b37c-61c-4893-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -5653,17 +5491,6 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [
-              {"name": "FRAME", "id": "kw-27c2-cff5-9ce5-176d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-              {"name": "NOBLE", "id": "kw-27c2-cff5-9ce5-176d-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
-              {
-                "name": "Strategic Commander",
-                "id": "rlink-27c2-cff5-9ce5-176d-strategic-commander",
-                "hidden": false,
-                "targetId": "rule-strategic-commander-11e",
-                "type": "rule"
-              }
             ]
           },
           {
@@ -6046,13 +5873,6 @@
                 ]
               }
             ]
-          },
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-dbe5-257e-e2bd-1b40-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6275,34 +6095,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-dbe5-257e-e2bd-1b40-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
-            ]
-          },
-          {
-            "name": "Resurrection Orb",
-            "id": "fp-ab-dbe5-257e-e2bd-1b40-resurrection-orb",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
-                "typeId": "desc"
               }
             ]
           }
@@ -12082,8 +11874,7 @@
             "targetId": "ada6-bac1-ffe0-d6f7",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "8\""}]
-          },
-          {"name": "FRAME", "id": "fp-kw-14fa-6813-e51b-7942-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -12291,8 +12082,7 @@
               {"name": "OC", "$text": "4", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-2320-fe01-4368-be15-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Targeting Relay",
@@ -16394,13 +16184,7 @@
           {"name": "Faction: Necrons", "id": "cb4d-60e8-63fa-ff9a", "primary": false, "targetId": "ee0-cf31-4fb5-6b26"},
           {"name": "Vehicle", "id": "1032-e429-b987-26c7", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Fly", "id": "1eb9-dd89-8ef6-d432", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Annihilation Barge",
-            "id": "bdee-2891-97b0-2aaf",
-            "primary": false,
-            "targetId": "f733-8fad-fee2-2d31",
-            "infoLinks": [{"name": "FRAME", "id": "kw-bdee-2891-97b0-2aaf-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Annihilation Barge", "id": "bdee-2891-97b0-2aaf", "primary": false, "targetId": "f733-8fad-fee2-2d31"},
           {"name": "Frame", "id": "81e5-f003-df35-b82a", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -16439,8 +16223,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
           },
-          {"name": "Reanimation Protocols", "id": "58aa-6464-cbb0-7ba4", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-1ff-6384-ef1a-8297-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Reanimation Protocols", "id": "58aa-6464-cbb0-7ba4", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -16604,8 +16387,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-9b54-de16-5f4a-154c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Malevolent Arcing",
@@ -16796,13 +16578,7 @@
           {"name": "Faction: Necrons", "id": "297-5bcf-dc1e-8d86", "primary": false, "targetId": "ee0-cf31-4fb5-6b26"},
           {"name": "Vehicle", "id": "c28f-18a1-10c3-9cab", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Fly", "id": "3957-e801-1525-1a9e", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Doomsday Ark",
-            "id": "30b8-6bcc-b79e-3ee8",
-            "primary": false,
-            "targetId": "7925-76e2-7700-68e4",
-            "infoLinks": [{"name": "FRAME", "id": "kw-30b8-6bcc-b79e-3ee8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Doomsday Ark", "id": "30b8-6bcc-b79e-3ee8", "primary": false, "targetId": "7925-76e2-7700-68e4"},
           {"name": "Frame", "id": "34ec-3172-b0c2-2498", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -16841,8 +16617,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Reanimation Protocols", "id": "1d21-a1b7-c74c-807a", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-e046-8220-d8a2-1d19-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Reanimation Protocols", "id": "1d21-a1b7-c74c-807a", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -17047,8 +16822,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-7c71-cfc9-f2c9-ad9a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Overwhelming Obliteration",
@@ -18626,13 +18400,7 @@
           {"name": "Fly", "id": "27df-7700-81b8-da4e", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Transport", "id": "426-52be-e93c-8f46", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Dedicated Transport", "id": "3c98-de0-e06a-92d2", "primary": true, "targetId": "ba07-411c-2832-1f79"},
-          {
-            "name": "Ghost Ark",
-            "id": "c23e-43c6-1e3f-a007",
-            "primary": false,
-            "targetId": "6c94-8c39-5b8-f764",
-            "infoLinks": [{"name": "FRAME", "id": "kw-c23e-43c6-1e3f-a007-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Ghost Ark", "id": "c23e-43c6-1e3f-a007", "primary": false, "targetId": "6c94-8c39-5b8-f764"},
           {"name": "Frame", "id": "1ac0-b81c-8fa5-76a3", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -18671,8 +18439,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Reanimation Protocols", "id": "6b4e-d07e-a11-31b0", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-9928-da6-4e86-ec9f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Reanimation Protocols", "id": "6b4e-d07e-a11-31b0", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -18847,8 +18614,7 @@
                 "$text": "This model has a transport capacity of 10 NECRON WARRIOR models and 1 NECRONS INFANTRY CHARACTER model.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-8801-c46f-3bb4-7009-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Ghost Ark",
@@ -18865,8 +18631,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-112f-249b-2b31-18b7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -19662,13 +19427,7 @@
           {"name": "Titanic", "id": "8192-feef-64b2-f6de", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Fly", "id": "7dbd-e586-803-64ec", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Towering", "id": "d986-7665-11bb-6a78", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
-          {
-            "name": "Obelisk",
-            "id": "cf1d-63cf-b154-a32b",
-            "primary": false,
-            "targetId": "430f-7c5f-7c00-7e97",
-            "infoLinks": [{"name": "FRAME", "id": "kw-cf1d-63cf-b154-a32b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Obelisk", "id": "cf1d-63cf-b154-a32b", "primary": false, "targetId": "430f-7c5f-7c00-7e97"},
           {"name": "Frame", "id": "93a1-ab9c-a53f-6224", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -19708,8 +19467,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Deep Strike", "id": "34d3-4625-f6c4-7c1f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-256d-92cd-5d14-bbab-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Deep Strike", "id": "34d3-4625-f6c4-7c1f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -19891,8 +19649,7 @@
               {"name": "OC", "$text": "8", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-95e0-73ef-66fa-be35-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Damaged: 1-8 wounds remaining",
@@ -20152,13 +19909,7 @@
           {"name": "Titanic", "id": "9662-bd62-3365-6384", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Fly", "id": "2f3b-6f8c-eeb-8084", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Towering", "id": "bb75-70cf-1608-9b52", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
-          {
-            "name": "Tesseract Vault",
-            "id": "b7e1-a41a-895e-6666",
-            "primary": false,
-            "targetId": "f6cb-6287-1d9d-ed48",
-            "infoLinks": [{"name": "FRAME", "id": "kw-b7e1-a41a-895e-6666-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Tesseract Vault", "id": "b7e1-a41a-895e-6666", "primary": false, "targetId": "f6cb-6287-1d9d-ed48"},
           {"name": "Frame", "id": "975a-671b-d26d-9e2a", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -20197,8 +19948,7 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6+3"}]
-          },
-          {"name": "FRAME", "id": "fp-kw-5451-67b5-a66c-71d2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -20380,8 +20130,7 @@
               {"name": "OC", "$text": "8", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-dd52-5616-8d3a-4041-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Damaged: 1-8 wounds remaining",
@@ -20586,13 +20335,7 @@
           {"name": "Titanic", "id": "3afe-ecf1-835c-40d", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Fly", "id": "65ad-a3a8-3a01-f654", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Towering", "id": "8c4c-ba77-3cc-e82e", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
-          {
-            "name": "Monolith",
-            "id": "e691-75a9-fe39-8f1f",
-            "primary": false,
-            "targetId": "e379-de-d272-104a",
-            "infoLinks": [{"name": "FRAME", "id": "kw-e691-75a9-fe39-8f1f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Monolith", "id": "e691-75a9-fe39-8f1f", "primary": false, "targetId": "e379-de-d272-104a"},
           {"name": "Frame", "id": "baed-8e38-7577-3a42", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -20632,8 +20375,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Deep Strike", "id": "b537-ec26-2a74-633f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-db10-2662-da6a-516e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Deep Strike", "id": "b537-ec26-2a74-633f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -20829,8 +20571,7 @@
               {"name": "OC", "$text": "8", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "160mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-d5b9-ce3b-1ca1-5b71-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Eternity Gate",
@@ -21095,14 +20836,7 @@
         ],
         "infoLinks": [
           {"name": "Detachment Rules", "id": "dc4e-dd7a-33cf-a1c2", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
-          {"name": "Reanimation Protocols", "id": "fbd0-1de0-3066-5d83", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-7422-7fbf-8694-364c-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Reanimation Protocols", "id": "fbd0-1de0-3066-5d83", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -21483,20 +21217,13 @@
           {"name": "Faction: Necrons", "id": "f5e2-42b2-b2ab-9e1a", "primary": false, "targetId": "ee0-cf31-4fb5-6b26"},
           {"name": "Fortification", "id": "357d-31a3-41c5-a657", "primary": true, "targetId": "19d7-9c74-2140-5851"},
           {"name": "Vehicle", "id": "f257-8a2b-81e6-1ab5", "primary": false, "targetId": "dbd4-63-af05-998"},
-          {
-            "name": "Convergence of Dominion",
-            "id": "dcfd-5a8a-5dce-deb8",
-            "primary": false,
-            "targetId": "d79f-457-30be-69b1",
-            "infoLinks": [{"name": "FRAME", "id": "kw-dcfd-5a8a-5dce-deb8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Convergence of Dominion", "id": "dcfd-5a8a-5dce-deb8", "primary": false, "targetId": "d79f-457-30be-69b1"},
           {"name": "Frame", "id": "5c71-a518-6d59-6d22", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "infoLinks": [
           {"name": "Detachment Rules", "id": "3ce7-e5be-130b-75c7", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
           {"name": "Reanimation Protocols", "id": "9e60-fb94-cb9a-c8ca", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "Fortification", "id": "13f4-aea5-8ad-cccd", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-919f-7076-c827-b844-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Fortification", "id": "13f4-aea5-8ad-cccd", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"}
         ],
         "profiles": [
           {
@@ -21514,8 +21241,7 @@
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-3836-dd6-8f9d-d5af-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Reanimation Nodes (Aura)",
@@ -23106,13 +22832,7 @@
           {"name": "Walker", "id": "280d-cda4-98f4-89ec", "primary": false, "targetId": "6dda-e157-334d-e93a"},
           {"name": "Titanic", "id": "3202-cd1-109e-ac47", "primary": false, "targetId": "5929-ad51-d006-e008"},
           {"name": "Towering", "id": "5264-70fa-88c8-aad5", "primary": false, "targetId": "d666-e2c9-b6cc-5716"},
-          {
-            "name": "Seraptek Heavy Construct",
-            "id": "9f0d-d1b4-cc13-8ae3",
-            "primary": false,
-            "targetId": "34d3-49c7-8658-2127",
-            "infoLinks": [{"name": "FRAME", "id": "kw-9f0d-d1b4-cc13-8ae3-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Seraptek Heavy Construct", "id": "9f0d-d1b4-cc13-8ae3", "primary": false, "targetId": "34d3-49c7-8658-2127"},
           {"name": "Frame", "id": "a38f-2202-fa79-0ac3", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -23142,8 +22862,7 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6+2"}]
-          },
-          {"name": "FRAME", "id": "fp-kw-fa11-cd65-fcf6-427c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -23315,8 +23034,7 @@
               {"name": "OC", "$text": "10", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-af7e-af40-2ff1-330a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Terrifying Monstrosity",
@@ -24422,13 +24140,6 @@
                 ]
               }
             ]
-          },
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-2e4-afdd-efdd-c5c8-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -24651,34 +24362,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-2e4-afdd-efdd-c5c8-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
-            ]
-          },
-          {
-            "name": "Resurrection Orb",
-            "id": "fp-ab-2e4-afdd-efdd-c5c8-resurrection-orb",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
-                "typeId": "desc"
               }
             ]
           }
@@ -26316,14 +25999,7 @@
           {"name": "Reanimation Protocols", "id": "d53b-d2b5-43c7-9387", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
           {"name": "Detachment Rules", "id": "af08-5b4c-4157-371a", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
           {"name": "Deep Strike", "id": "5774-548b-ac97-2ee5", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Fights First", "id": "8b05-ea13-aefe-e4a4", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-1d4b-a179-ae99-3283-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Fights First", "id": "8b05-ea13-aefe-e4a4", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"}
         ],
         "modifierGroups": [
           {

@@ -102,8 +102,7 @@
         "hidden": false,
         "import": true,
         "targetId": "1259-ffa3-74f4-7320",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-641e-5600-24f6-1dbd-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
+        "type": "selectionEntry"
       },
       {"name": "Dragon Claws", "id": "a3ab-3413-3179-4276", "hidden": false, "import": true, "targetId": "fffc-2901-ae40-1f5d", "type": "selectionEntry"},
       {"name": "Dragon Claw Dreadnought", "id": "1689-7919-b417-e5a5", "hidden": false, "import": true, "targetId": "3009-7654-c028-b112", "type": "selectionEntry"}
@@ -405,7 +404,7 @@
           {"name": "Chaplain", "id": "6718-8b1b-ca57-09ae", "primary": false, "targetId": "1fb1-3603-a4bd-485"},
           {"name": "Faction: Adeptus Astartes", "id": "980c-9ca7-dfce-eaf3", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Faction: Black Dragons", "id": "315e-f049-8127-7826", "primary": false, "targetId": "51b2-57ae-dc7e-9e11"},
-          {"name": "High Chaplain bar-El", "id": "33b8-c743-7500-2c04", "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
+          {"name": "Captain Zartath", "id": "33b8-c743-7500-2c04", "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
           {"name": "Leader", "id": "0ac8-aae3-2b91-5ef5", "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [{"id": "c579-11b1-6c80-fa99", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
@@ -5403,8 +5402,7 @@
           },
           {"name": "Deep Strike", "id": "b085-35f7-ae92-fdf6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Wrath of the Cursed Founding", "id": "46e1-d7c5-82c6-916f", "hidden": false, "targetId": "e1bb-5771-db23-4ef6", "type": "profile"},
-          {"name": "Combat Doctrines", "id": "0347-6bdd-b597-a1d1", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "IMPERIUM", "id": "sm-kw-1259-ffa3-74f4-7320-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}
+          {"name": "Combat Doctrines", "id": "0347-6bdd-b597-a1d1", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -5563,8 +5561,7 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-e25e-42f7-1739-e546-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
+            ]
           },
           {
             "name": "Unbound Mutation",

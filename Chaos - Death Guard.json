@@ -59,12 +59,7 @@
       {"name": "Helbrute", "id": "5d42-daa2-fd12-7120", "hidden": false},
       {"name": "Myphitic Blight-hauler", "id": "cef-8477-ba87-91dc", "hidden": false},
       {"name": "Foetid Bloat-drone", "id": "49a1-f5d-c162-cd36", "hidden": false},
-      {
-        "name": "Plagueburst Crawler",
-        "id": "4c91-4274-fb70-1293",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-4c91-4274-fb70-1293-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Plagueburst Crawler", "id": "4c91-4274-fb70-1293", "hidden": false},
       {"name": "Land Raider", "id": "d112-e0ab-1f69-f84c", "hidden": false},
       {"name": "Predator Annihilator", "id": "6827-5075-9b9d-a714", "hidden": false},
       {"name": "Predator Destructor", "id": "53e9-1065-3b4f-9de", "hidden": false},
@@ -72,12 +67,7 @@
       {"name": "Rhino", "id": "43d3-aab8-f264-70da", "hidden": false},
       {"name": "Mortarion", "id": "cea3-a4bc-e37d-5412", "hidden": false},
       {"name": "Death Guard Icon Bearer", "id": "483a-2919-74ca-338e", "hidden": false},
-      {
-        "name": "Miasmic Malignifier",
-        "id": "bc3f-8250-48e4-22aa",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-bc3f-8250-48e4-22aa-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Miasmic Malignifier", "id": "bc3f-8250-48e4-22aa", "hidden": false},
       {"name": "Palanquin of Nurgle", "id": "9a8f-6201-471e-9adc", "hidden": false},
       {"name": "Gellerpox Infected", "id": "b5ac-c8b6-72d9-abf5", "hidden": false},
       {"name": "Hellblade", "id": "522-4473-ea58-fb99", "hidden": false},
@@ -213,63 +203,22 @@
       {"name": "Chaos Spawn", "id": "3ec7-cb34-a128-da74", "hidden": false, "import": true, "targetId": "1d85-475f-5ab-9823", "type": "selectionEntry"},
       {"name": "Myphitic Blight-hauler", "id": "d49b-c44e-3421-4d3f", "hidden": false, "import": true, "targetId": "35b2-7490-1a7b-cd99", "type": "selectionEntry"},
       {"name": "Foetid Bloat-drone", "id": "c935-4db0-a2f-1bd8", "hidden": false, "import": true, "targetId": "26d5-ec73-3517-f3f", "type": "selectionEntry"},
-      {
-        "name": "Plagueburst Crawler",
-        "id": "6ccf-b8b-fa83-8476",
-        "hidden": false,
-        "import": true,
-        "targetId": "e58b-507a-937f-7abf",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-6ccf-b8b-fa83-8476-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Chaos Land Raider",
-        "id": "6d9b-82d6-be21-f3b3",
-        "hidden": false,
-        "import": true,
-        "targetId": "89d-b0c0-6e19-f017",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-6d9b-82d6-be21-f3b3-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Plagueburst Crawler", "id": "6ccf-b8b-fa83-8476", "hidden": false, "import": true, "targetId": "e58b-507a-937f-7abf", "type": "selectionEntry"},
+      {"name": "Chaos Land Raider", "id": "6d9b-82d6-be21-f3b3", "hidden": false, "import": true, "targetId": "89d-b0c0-6e19-f017", "type": "selectionEntry"},
       {
         "name": "Chaos Predator Annihilator",
         "id": "6175-44bb-ff39-6469",
         "hidden": false,
         "import": true,
         "targetId": "9b58-210d-c12f-4d46",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-6175-44bb-ff39-6469-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "type": "selectionEntry"
       },
-      {
-        "name": "Chaos Predator Destructor",
-        "id": "a11c-fd5a-5d19-d5ae",
-        "hidden": false,
-        "import": true,
-        "targetId": "ab4e-466d-e9e8-89d5",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-a11c-fd5a-5d19-d5ae-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Chaos Predator Destructor", "id": "a11c-fd5a-5d19-d5ae", "hidden": false, "import": true, "targetId": "ab4e-466d-e9e8-89d5", "type": "selectionEntry"},
       {"name": "Defiler", "id": "cf37-5524-8172-85c8", "hidden": false, "import": true, "targetId": "bc88-0833-743e-0146", "type": "selectionEntry"},
-      {
-        "name": "Chaos Rhino",
-        "id": "a0fc-8a48-f51e-f81b",
-        "hidden": false,
-        "import": true,
-        "targetId": "b899-92e2-693a-975f",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-a0fc-8a48-f51e-f81b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Chaos Rhino", "id": "a0fc-8a48-f51e-f81b", "hidden": false, "import": true, "targetId": "b899-92e2-693a-975f", "type": "selectionEntry"},
       {"name": "Mortarion", "id": "4109-85ad-cf45-d294", "hidden": false, "import": true, "targetId": "f5ac-4f37-fe7b-36b6", "type": "selectionEntry"},
       {"name": "Icon Bearer", "id": "9d60-2b6f-4b65-7d62", "hidden": false, "import": true, "targetId": "3e5b-23db-4ccd-ea97", "type": "selectionEntry"},
-      {
-        "name": "Miasmic Malignifier",
-        "id": "153c-aeaf-664f-2c67",
-        "hidden": false,
-        "import": true,
-        "targetId": "55c7-e5b8-9737-f58e",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-153c-aeaf-664f-2c67-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Miasmic Malignifier", "id": "153c-aeaf-664f-2c67", "hidden": false, "import": true, "targetId": "55c7-e5b8-9737-f58e", "type": "selectionEntry"},
       {
         "name": "Kratos [Legends]",
         "id": "cd07-156e-de4e-d99d",
@@ -4450,14 +4399,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Nurgle's Gift (Aura)", "id": "8a8-9010-3dbb-9c5b", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-4cb3-e6b6-4e82-23bf-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Nurgle's Gift (Aura)", "id": "8a8-9010-3dbb-9c5b", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4650,20 +4592,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-4cb3-e6b6-4e82-23bf-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -4805,14 +4733,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "314-90e6-366c-bf66", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Deep Strike", "id": "96e0-a037-7586-63c9", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-f4d7-244d-16c4-f2f3-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Deep Strike", "id": "96e0-a037-7586-63c9", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -5138,14 +5059,7 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "a479-83fd-f742-47b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "3fa1-1c61-8d3d-7417", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "fab3-4597-8608-e9d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-e6a4-7055-fd23-5123-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Leader", "id": "fab3-4597-8608-e9d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "profiles": [
           {
@@ -5205,20 +5119,6 @@
                 "name": "Description",
                 "$text": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this ^^**Psyker^^** (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this ^^**Psyker^^** and roll one D6: on a 1, this ^^**Psyker^^**'s unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Eater Plague",
-            "id": "fp-ab-e6a4-7055-fd23-5123-eater-plague",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this PSYKER (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this PSYKER) and roll one D6: on a 1, this PSYKER's unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
-                "typeId": "desc"
               }
             ]
           }
@@ -5431,7 +5331,7 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "e38c-e265-681a-78eb", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Leader", "id": "4254-1e18-a079-482c", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Chaos Lord", "id": "6638-cc1d-3524-58cc", "hidden": false, "targetId": "2e70-7085-af42-e162", "type": "profile"},
+          {"name": "Chaos Lord", "id": "6638-cc1d-3524-58cc", "hidden": false, "targetId": "ca73-6068-bfc9-c0dd", "type": "category"},
           {"name": "Dessication Conduit (Aura)", "id": "31d7-a45f-2be9-cfda", "hidden": false, "targetId": "8e2-8f3e-c390-791a", "type": "profile"}
         ],
         "modifierGroups": [
@@ -6281,7 +6181,7 @@
         "infoLinks": [
           {"name": "Leader", "id": "6af7-15ae-3c69-425b", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Nurgle's Gift (Aura)", "id": "522b-5186-d5c5-9fd8", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Chaos Lord", "id": "4463-b42-e2ae-84db", "hidden": false, "targetId": "2e70-7085-af42-e162", "type": "profile"},
+          {"name": "Chaos Lord", "id": "4463-b42-e2ae-84db", "hidden": false, "targetId": "ca73-6068-bfc9-c0dd", "type": "category"},
           {"name": "Dessication Conduit (Aura)", "id": "efb8-29de-953d-45f1", "hidden": false, "targetId": "8e2-8f3e-c390-791a", "type": "profile"},
           {"name": "Deep Strike", "id": "cb31-1457-e46f-423d", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
@@ -6894,14 +6794,7 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "ba99-1167-43aa-b571", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "49-6391-66a7-31d4", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "663e-1092-1749-4810", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-c15c-2b5a-dcab-7627-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Leader", "id": "663e-1092-1749-4810", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -7336,14 +7229,7 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "baf7-1281-3eba-e637", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "f205-3837-632d-c4be", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "88bc-314-dfba-6c1f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-8700-3d3-efbb-ef8d-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Leader", "id": "88bc-314-dfba-6c1f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -17594,13 +17480,7 @@
           {"name": "Chaos", "id": "c0ed-7bf3-92d4-1b2b", "primary": false, "targetId": "4c00-2578-faf5-6918"},
           {"name": "Nurgle", "id": "29ea-df0e-7304-5cf7", "primary": false, "targetId": "ed0d-8e2a-225c-2340"},
           {"name": "Daemon", "id": "1ccd-d372-adeb-af2b", "primary": false, "targetId": "9c0e-7e25-4580-e439"},
-          {
-            "name": "Plagueburst Crawler",
-            "id": "824b-8983-f94d-ad09",
-            "primary": false,
-            "targetId": "4c91-4274-fb70-1293",
-            "infoLinks": [{"name": "FRAME", "id": "kw-824b-8983-f94d-ad09-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Plagueburst Crawler", "id": "824b-8983-f94d-ad09", "primary": false, "targetId": "4c91-4274-fb70-1293"},
           {"name": "Frame", "id": "0071-653f-a157-3dc2", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -17640,8 +17520,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "3f15-bbef-357d-2884", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Damaged: 1-4 wounds remaining", "id": "1cdb-80ac-1b6a-ad75", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-e58b-507a-937f-7abf-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Damaged: 1-4 wounds remaining", "id": "1cdb-80ac-1b6a-ad75", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -17822,8 +17701,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-af08-6bc1-3208-5728-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Spore-laced Shock Waves",
@@ -18357,8 +18235,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Damaged: 1-5 wounds remaining", "id": "ea5a-6f83-882-5a49", "hidden": false, "targetId": "9af1-f954-9e43-747f", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "f0dc-2c2e-4dcf-facc", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-89d-b0c0-6e19-f017-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Nurgle's Gift (Aura)", "id": "f0dc-2c2e-4dcf-facc", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -18539,8 +18416,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-9ed1-e84b-39e0-1705-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Assault Ramp",
@@ -18568,8 +18444,7 @@
                 "$text": "This model has a transport capacity of 14 ^^**Death Guard Infantry^^** models. Each ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-1faf-2468-730f-28b0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -18941,8 +18816,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "3934-64aa-5d76-d120", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "4640-1e7-2aa2-14d6", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-9b58-210d-c12f-4d46-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Nurgle's Gift (Aura)", "id": "4640-1e7-2aa2-14d6", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -19131,8 +19005,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-8de4-27f5-9d30-ac35-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Metalophagic Infection",
@@ -19522,8 +19395,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "3af7-c17d-744a-d445", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "4561-b963-6b32-84b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-ab4e-466d-e9e8-89d5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Nurgle's Gift (Aura)", "id": "4561-b963-6b32-84b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -19712,8 +19584,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-f861-3559-c0cb-e650-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Hail of Corrosive Disease",
@@ -20238,8 +20109,7 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          },
-          {"name": "FRAME", "id": "fp-kw-b899-92e2-693a-975f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -20420,8 +20290,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-cb71-124d-f8d0-ffb6-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Fire Support",
@@ -20449,8 +20318,7 @@
                 "$text": "This model has a transport capacity of 12 ^^**Death Guard Infantry**^^ models. It cannot transport ^^**Terminator**^^ models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-a30-f657-cd89-33c1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -20663,14 +20531,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
           },
-          {"name": "Deep Strike", "id": "cbdc-3975-fcbe-7869", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-f5ac-4f37-fe7b-36b6-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Deep Strike", "id": "cbdc-3975-fcbe-7869", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "profiles": [
           {
@@ -21240,13 +21101,7 @@
           {"name": "Fortification", "id": "f613-75b8-1c61-53a4", "primary": true, "targetId": "19d7-9c74-2140-5851"},
           {"name": "Chaos", "id": "9f4a-20e9-9344-a0a1", "primary": false, "targetId": "4c00-2578-faf5-6918"},
           {"name": "Nurgle", "id": "cae5-20f8-9482-824d", "primary": false, "targetId": "ed0d-8e2a-225c-2340"},
-          {
-            "name": "Miasmic Malignifier",
-            "id": "b4db-a869-283a-7f58",
-            "primary": false,
-            "targetId": "bc3f-8250-48e4-22aa",
-            "infoLinks": [{"name": "FRAME", "id": "kw-b4db-a869-283a-7f58-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Miasmic Malignifier", "id": "b4db-a869-283a-7f58", "primary": false, "targetId": "bc3f-8250-48e4-22aa"},
           {"name": "Frame", "id": "4e7a-e375-d460-1f89", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [{"id": "c1fc-dbf0-667d-ce39", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
@@ -21267,8 +21122,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "6a79-f94e-50bc-d5b9", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Fortification", "id": "c8cc-26de-9020-d1c6", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-55c7-e5b8-9737-f58e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Fortification", "id": "c8cc-26de-9020-d1c6", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -21305,8 +21159,7 @@
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-5f6b-5fa4-25aa-899f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Putrescent Fog (Aura)",
@@ -25019,14 +24872,7 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "5719-1fb3-c846-6cb5", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Nurgle's Gift (Aura)", "id": "845a-110a-828b-a411", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-c5a7-5f07-2b1a-8f98-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Nurgle's Gift (Aura)", "id": "845a-110a-828b-a411", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
         ],
         "modifierGroups": [
           {

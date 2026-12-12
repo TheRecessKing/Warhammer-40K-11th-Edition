@@ -59,54 +59,14 @@
       {"name": "Hounds", "id": "18e9-bb22-6283-f077", "hidden": false},
       {"name": "Broadside", "id": "cc7e-612b-ac7d-c162", "hidden": false},
       {"name": "Riptide", "id": "5a55-f02e-d30c-85e", "hidden": false},
-      {
-        "name": "Hammerhead Gunship",
-        "id": "7b0b-ad0-8397-2937",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-7b0b-ad0-8397-2937-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Sky Ray Gunship",
-        "id": "8ecd-70d4-ce52-f480",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-8ecd-70d4-ce52-f480-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Devilfish",
-        "id": "9b0-3c53-1484-3843",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-9b0-3c53-1484-3843-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Razorshark Strike Fighter",
-        "id": "e8f5-87d8-7e02-89fd",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-e8f5-87d8-7e02-89fd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Sun Shark Bomber",
-        "id": "cdb3-2eb9-88c7-56a7",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-cdb3-2eb9-88c7-56a7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Shieldline",
-        "id": "88d1-d0ab-d5a7-48f2",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-88d1-d0ab-d5a7-48f2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Droneport",
-        "id": "b7a-b0ee-a2ae-e54",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-b7a-b0ee-a2ae-e54-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Gunrig",
-        "id": "5151-516e-3ecc-8b51",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-5151-516e-3ecc-8b51-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Hammerhead Gunship", "id": "7b0b-ad0-8397-2937", "hidden": false},
+      {"name": "Sky Ray Gunship", "id": "8ecd-70d4-ce52-f480", "hidden": false},
+      {"name": "Devilfish", "id": "9b0-3c53-1484-3843", "hidden": false},
+      {"name": "Razorshark Strike Fighter", "id": "e8f5-87d8-7e02-89fd", "hidden": false},
+      {"name": "Sun Shark Bomber", "id": "cdb3-2eb9-88c7-56a7", "hidden": false},
+      {"name": "Tidewall Shieldline", "id": "88d1-d0ab-d5a7-48f2", "hidden": false},
+      {"name": "Tidewall Droneport", "id": "b7a-b0ee-a2ae-e54", "hidden": false},
+      {"name": "Tidewall Gunrig", "id": "5151-516e-3ecc-8b51", "hidden": false},
       {"name": "Stormsurge", "id": "1ad9-8254-80e7-5425", "hidden": false},
       {"name": "Tactical Drones", "id": "a36e-3fe6-19a8-80f0", "hidden": false},
       {"name": "Farstalkers", "id": "d4bd-9928-e74e-9605", "hidden": false},
@@ -471,91 +431,19 @@
       {"name": "Ghostkeel Battlesuit", "id": "9004-87fb-677b-6859", "hidden": false, "import": true, "targetId": "5268-6e9-8f5c-c810", "type": "selectionEntry"},
       {"name": "Firesight Team", "id": "8c17-3f10-3376-363f", "hidden": false, "import": true, "targetId": "5fe4-86de-b88c-a47b", "type": "selectionEntry"},
       {"name": "Pathfinder Team", "id": "c62a-bda5-844c-e8c6", "hidden": false, "import": true, "targetId": "2598-d700-9952-e439", "type": "selectionEntry"},
-      {
-        "name": "Piranhas",
-        "id": "b34c-aebf-a559-1ddb",
-        "hidden": false,
-        "import": true,
-        "targetId": "ad2-6549-8a19-d745",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-b34c-aebf-a559-1ddb-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Piranhas", "id": "b34c-aebf-a559-1ddb", "hidden": false, "import": true, "targetId": "ad2-6549-8a19-d745", "type": "selectionEntry"},
       {"name": "Vespid Stingwings", "id": "fd16-3705-d392-a163", "hidden": false, "import": true, "targetId": "b91-ba27-3842-76c", "type": "selectionEntry"},
       {"name": "Kroot Hounds", "id": "9080-347f-a193-a87e", "hidden": false, "import": true, "targetId": "6883-85aa-b338-b88", "type": "selectionEntry"},
       {"name": "Broadside Battlesuits", "id": "4247-49bc-8f4c-889f", "hidden": false, "import": true, "targetId": "a594-317-b90a-a226", "type": "selectionEntry"},
       {"name": "Riptide Battlesuit", "id": "f797-682a-ac64-c6fd", "hidden": false, "import": true, "targetId": "5d8f-5530-263d-651b", "type": "selectionEntry"},
-      {
-        "name": "Hammerhead Gunship",
-        "id": "5f-e59d-3d17-8cc5",
-        "hidden": false,
-        "import": true,
-        "targetId": "ca9-49ab-17c1-8556",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-5f-e59d-3d17-8cc5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Sky Ray Gunship",
-        "id": "a643-a68c-d58b-56f0",
-        "hidden": false,
-        "import": true,
-        "targetId": "bfe0-2e9f-6f57-b48f",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-a643-a68c-d58b-56f0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Devilfish",
-        "id": "dfe-4279-be61-2c72",
-        "hidden": false,
-        "import": true,
-        "targetId": "14f3-9aa6-21af-7fe3",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-dfe-4279-be61-2c72-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Razorshark Strike Fighter",
-        "id": "c21e-f204-8a12-f1ff",
-        "hidden": false,
-        "import": true,
-        "targetId": "cac0-2569-67c8-f492",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-c21e-f204-8a12-f1ff-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Sun Shark Bomber",
-        "id": "274b-2834-a2ee-e578",
-        "hidden": false,
-        "import": true,
-        "targetId": "8d6a-3409-52db-a8c",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-274b-2834-a2ee-e578-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Shieldline",
-        "id": "ccdd-dd99-2db3-bcad",
-        "hidden": false,
-        "import": true,
-        "targetId": "1d72-cdbd-796f-7c0d",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-ccdd-dd99-2db3-bcad-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Droneport",
-        "id": "f809-4387-ed6f-16ef",
-        "hidden": false,
-        "import": true,
-        "targetId": "af7f-fc61-e9c0-6a7e",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-f809-4387-ed6f-16ef-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Tidewall Gunrig",
-        "id": "bf6c-669e-7c86-b731",
-        "hidden": false,
-        "import": true,
-        "targetId": "e412-ea81-6767-9974",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-bf6c-669e-7c86-b731-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Hammerhead Gunship", "id": "5f-e59d-3d17-8cc5", "hidden": false, "import": true, "targetId": "ca9-49ab-17c1-8556", "type": "selectionEntry"},
+      {"name": "Sky Ray Gunship", "id": "a643-a68c-d58b-56f0", "hidden": false, "import": true, "targetId": "bfe0-2e9f-6f57-b48f", "type": "selectionEntry"},
+      {"name": "Devilfish", "id": "dfe-4279-be61-2c72", "hidden": false, "import": true, "targetId": "14f3-9aa6-21af-7fe3", "type": "selectionEntry"},
+      {"name": "Razorshark Strike Fighter", "id": "c21e-f204-8a12-f1ff", "hidden": false, "import": true, "targetId": "cac0-2569-67c8-f492", "type": "selectionEntry"},
+      {"name": "Sun Shark Bomber", "id": "274b-2834-a2ee-e578", "hidden": false, "import": true, "targetId": "8d6a-3409-52db-a8c", "type": "selectionEntry"},
+      {"name": "Tidewall Shieldline", "id": "ccdd-dd99-2db3-bcad", "hidden": false, "import": true, "targetId": "1d72-cdbd-796f-7c0d", "type": "selectionEntry"},
+      {"name": "Tidewall Droneport", "id": "f809-4387-ed6f-16ef", "hidden": false, "import": true, "targetId": "af7f-fc61-e9c0-6a7e", "type": "selectionEntry"},
+      {"name": "Tidewall Gunrig", "id": "bf6c-669e-7c86-b731", "hidden": false, "import": true, "targetId": "e412-ea81-6767-9974", "type": "selectionEntry"},
       {"name": "Stormsurge", "id": "cc1a-c4b-4647-965a", "hidden": false, "import": true, "targetId": "439b-e08-4466-e162", "type": "selectionEntry"},
       {"name": "Tactical Drones [Legends]", "id": "6924-e9e8-f6e2-278b", "hidden": false, "import": true, "targetId": "f98a-5aa8-9305-2ed", "type": "selectionEntry"},
       {"name": "Kroot Farstalkers", "id": "3f15-c0c4-5df4-fed9", "hidden": false, "import": true, "targetId": "72f2-7d0b-80f9-43b7", "type": "selectionEntry"},
@@ -1144,14 +1032,7 @@
           {"name": "Infiltrators", "id": "def6-ee0e-3340-cfd7", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Lone Operative", "id": "30b0-b00c-9536-d7e7", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "2bd0-da75-5958-6f3", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "For The Greater Good", "id": "2a80-4ea2-fc93-5757", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-4d0d-af9d-53c2-bc31-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "For The Greater Good", "id": "2a80-4ea2-fc93-5757", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -1456,14 +1337,7 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "9fdd-c9a3-b984-5cc1", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "e8c8-744b-8bcb-456f", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "Leader", "id": "2863-ea2-577e-4133", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-a67c-e2aa-41d7-e91e-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Leader", "id": "2863-ea2-577e-4133", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -1668,20 +1542,6 @@
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n- **CRISIS BATTLESUITS**\n- **CRISIS FIREKNIFE BATTLESUITS**\n- **CRISIS STARSCYTHE BATTLESUITS**\n- **CRISIS SUNFORGE BATTLESUITS**",
                 "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-a67c-e2aa-41d7-e91e-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
               }
             ]
           }
@@ -2532,14 +2392,7 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "1bfe-9987-6e7c-2056", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "3488-60ca-b08c-1f5d", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "Leader", "id": "efa8-13db-ca32-675", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-99fa-35-ba6e-5354-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Leader", "id": "efa8-13db-ca32-675", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3134,14 +2987,7 @@
           {"name": "Deep Strike", "id": "f2a1-5438-f96f-f7e2", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "15e6-7688-2047-a6bd", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
           {"name": "Leader", "id": "7755-9139-14a-51d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Assault", "id": "830c-d142-e571-4f24", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-3a73-7255-c639-e89e-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Assault", "id": "830c-d142-e571-4f24", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -11751,8 +11597,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "9\""}]
           },
-          {"name": "For The Greater Good", "id": "9054-e082-642-32a2", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-ad2-6549-8a19-d745-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "9054-e082-642-32a2", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -12127,7 +11972,6 @@
                 "type": "selectionEntry"
               }
             ],
-            "infoLinks": [{"name": "FRAME", "id": "fp-kw-fe61-6f7e-e7e8-f6ce-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
             "modifierGroups": [
               {
                 "comment": "Boarding Actions modifiers",
@@ -12169,8 +12013,7 @@
                   {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
                   {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
                   {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-                ],
-                "infoLinks": [{"name": "FRAME", "id": "kw-860-92ee-490-74f4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -14794,13 +14637,7 @@
         "categoryLinks": [
           {"name": "Vehicle", "id": "e68f-6982-be52-ceeb", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Fly", "id": "5630-81cf-f850-7b", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Hammerhead Gunship",
-            "id": "729e-880c-e7b7-a078",
-            "primary": false,
-            "targetId": "7b0b-ad0-8397-2937",
-            "infoLinks": [{"name": "FRAME", "id": "kw-729e-880c-e7b7-a078-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Hammerhead Gunship", "id": "729e-880c-e7b7-a078", "primary": false, "targetId": "7b0b-ad0-8397-2937"},
           {"name": "Faction: T'au Empire", "id": "99da-9954-dd59-13cb", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "bb3e-b87a-2fba-b9ec", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"},
           {"name": "Frame", "id": "4809-73af-cc9e-bcab", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
@@ -14845,8 +14682,7 @@
           },
           {"name": "Damaged: 1-5 Wounds Remaining", "id": "fb57-a3b8-30e-5325", "hidden": false, "targetId": "4f24-6581-c017-3daa", "type": "profile"},
           {"name": "Targeting Array", "id": "31ac-fe19-ecae-43cf", "hidden": false, "targetId": "6c1e-179e-a2dc-85d6", "type": "profile"},
-          {"name": "For The Greater Good", "id": "cb8e-c725-eb4f-d703", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-ca9-49ab-17c1-8556-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "cb8e-c725-eb4f-d703", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -15153,8 +14989,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-a346-fe31-7e8-7628-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Armour Hunter",
@@ -15434,13 +15269,7 @@
           {"name": "Vehicle", "id": "e39d-73d-72d7-9be7", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Fly", "id": "6ae6-9ead-1c45-1a84", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Markerlight", "id": "29c9-45f3-c57f-dc2c", "primary": false, "targetId": "1685-dd28-8e90-e10d"},
-          {
-            "name": "Sky Ray Gunship",
-            "id": "7aa1-b8b8-6264-34f2",
-            "primary": false,
-            "targetId": "8ecd-70d4-ce52-f480",
-            "infoLinks": [{"name": "FRAME", "id": "kw-7aa1-b8b8-6264-34f2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Sky Ray Gunship", "id": "7aa1-b8b8-6264-34f2", "primary": false, "targetId": "8ecd-70d4-ce52-f480"},
           {"name": "Faction: T'au Empire", "id": "5b5c-4ede-7307-2519", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "408a-ba87-0db1-c617", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"},
           {"name": "Frame", "id": "cb78-d0f4-f51b-cffb", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
@@ -15485,8 +15314,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Targeting Array", "id": "dcc8-afa7-e37a-5146", "hidden": false, "targetId": "6c1e-179e-a2dc-85d6", "type": "profile"},
-          {"name": "For The Greater Good", "id": "6439-495c-c439-e091", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-bfe0-2e9f-6f57-b48f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "6439-495c-c439-e091", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -15768,8 +15596,7 @@
               {"name": "OC", "$text": "3", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-dd04-efd8-8f8f-750f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Velocity Tracker",
@@ -15969,13 +15796,7 @@
           {"name": "Fly", "id": "9f56-c43b-25af-d927", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Transport", "id": "42a0-1e3d-357c-266b", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Dedicated Transport", "id": "f9d-b44f-2b7d-b9ff", "primary": true, "targetId": "ba07-411c-2832-1f79"},
-          {
-            "name": "Devilfish",
-            "id": "3b36-c860-a82e-ac12",
-            "primary": false,
-            "targetId": "9b0-3c53-1484-3843",
-            "infoLinks": [{"name": "FRAME", "id": "kw-3b36-c860-a82e-ac12-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Devilfish", "id": "3b36-c860-a82e-ac12", "primary": false, "targetId": "9b0-3c53-1484-3843"},
           {"name": "Faction: T'au Empire", "id": "b447-953f-7fec-62bf", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "b0ef-754e-cc54-4d0b", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"},
           {"name": "Frame", "id": "12f8-dbcd-9a22-4c90", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
@@ -16018,8 +15839,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "For The Greater Good", "id": "16ce-784f-e1ca-8b9", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-14f3-9aa6-21af-7fe3-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "16ce-784f-e1ca-8b9", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -16217,8 +16037,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm Flying", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-3e4c-15ec-7146-f08-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Rapid Deployment",
@@ -16246,8 +16065,7 @@
                 "$text": "This model has a transport capacity of 12 T’AU EMPIRE INFANTRY models. It cannot transport BATTLESUIT, KROOT or VESPID STINGWINGS models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-cdb4-e0e7-adc0-bb3b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -16391,13 +16209,7 @@
           {"name": "Vehicle", "id": "1405-32f7-ce52-7444", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Aircraft", "id": "9fc2-2fbb-c81a-4071", "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"},
           {"name": "Fly", "id": "d71e-32e1-73d6-2859", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Razorshark Strike Fighter",
-            "id": "5f34-836b-8e11-4f4",
-            "primary": false,
-            "targetId": "e8f5-87d8-7e02-89fd",
-            "infoLinks": [{"name": "FRAME", "id": "kw-5f34-836b-8e11-4f4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Razorshark Strike Fighter", "id": "5f34-836b-8e11-4f4", "primary": false, "targetId": "e8f5-87d8-7e02-89fd"},
           {"name": "Faction: T'au Empire", "id": "95ba-5ab-81a-90cd", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "3f1b-9beb-1e24-4fcc", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"}
         ],
@@ -16440,8 +16252,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "bb22-8d4e-a974-4e25", "hidden": false, "targetId": "2220-2459-9f07-490e", "type": "profile"},
-          {"name": "For The Greater Good", "id": "7b70-b340-c18e-a12c", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-cac0-2569-67c8-f492-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "7b70-b340-c18e-a12c", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -16723,8 +16534,7 @@
               {"name": "OC", "$text": "-", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-42ad-8287-bd00-5989-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Ground Strike Fighter",
@@ -16890,13 +16700,7 @@
           {"name": "Vehicle", "id": "fa62-9fbd-28df-4929", "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Aircraft", "id": "4953-ebc4-7882-8206", "primary": false, "targetId": "63f1-e6e8-f6f6-a4f0"},
           {"name": "Fly", "id": "654f-f89d-572e-6154", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Sun Shark Bomber",
-            "id": "365a-ce19-d951-c93c",
-            "primary": false,
-            "targetId": "cdb3-2eb9-88c7-56a7",
-            "infoLinks": [{"name": "FRAME", "id": "kw-365a-ce19-d951-c93c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Sun Shark Bomber", "id": "365a-ce19-d951-c93c", "primary": false, "targetId": "cdb3-2eb9-88c7-56a7"},
           {"name": "Faction: T'au Empire", "id": "18d-ec1b-cef5-4bb2", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "db25-b49f-2b53-9059", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"}
         ],
@@ -16939,8 +16743,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "b096-f2e9-178f-957e", "hidden": false, "targetId": "2220-2459-9f07-490e", "type": "profile"},
-          {"name": "For The Greater Good", "id": "ecb-a10b-7fbe-8752", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "FRAME", "id": "fp-kw-8d6a-3409-52db-a8c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "For The Greater Good", "id": "ecb-a10b-7fbe-8752", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -17222,8 +17025,7 @@
               {"name": "OC", "$text": "-", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "120x92mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-ff15-9eaa-4168-a8d9-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Pulse Bombs",
@@ -17410,13 +17212,7 @@
           {"name": "Vehicle", "id": "93b0-6ca3-ab28-7355", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Transport", "id": "9f81-e43f-9741-8422", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Fly", "id": "dfa-c39e-8284-cdb9", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Tidewall Shieldline",
-            "id": "43ce-9c06-75bc-a3c6",
-            "primary": false,
-            "targetId": "88d1-d0ab-d5a7-48f2",
-            "infoLinks": [{"name": "FRAME", "id": "kw-43ce-9c06-75bc-a3c6-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Tidewall Shieldline", "id": "43ce-9c06-75bc-a3c6", "primary": false, "targetId": "88d1-d0ab-d5a7-48f2"},
           {"name": "Faction: T'au Empire", "id": "d60e-19d8-bb8-7eb", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "8d06-3eb6-4b0c-b08d", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"}
         ],
@@ -17440,8 +17236,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 20}]
           },
-          {"name": "Tidewall Cover", "id": "cb70-84fb-7cef-c4be", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-1d72-cdbd-796f-7c0d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Tidewall Cover", "id": "cb70-84fb-7cef-c4be", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -17496,7 +17291,6 @@
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
             ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-f60e-82ae-5ab1-21f9-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
             "modifiers": [
               {
                 "field": "750a-a2ec-90d3-21fe",
@@ -17528,8 +17322,7 @@
                 "$text": "This model has a transport capacity of 11 T’AU EMPIRE INFANTRY models. It cannot transport BATTLESUIT, KROOT or VESPID STINGWINGS models. If this model is equipped with a Tidewall defence platform, it has a transport capacity of 22 T’AU INFANTRY models instead.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-ca95-3b9e-2fbb-1bac-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -17579,13 +17372,7 @@
           {"name": "Transport", "id": "e175-e319-5db5-c910", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Fly", "id": "54da-8c35-d861-486d", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Faction: T'au Empire", "id": "c8e2-c38e-e0a9-6466", "primary": false, "targetId": "3d58-2655-391e-ecc"},
-          {
-            "name": "Tidewall Droneport",
-            "id": "b9db-97ba-fb5-ff75",
-            "primary": false,
-            "targetId": "b7a-b0ee-a2ae-e54",
-            "infoLinks": [{"name": "FRAME", "id": "kw-b9db-97ba-fb5-ff75-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Tidewall Droneport", "id": "b9db-97ba-fb5-ff75", "primary": false, "targetId": "b7a-b0ee-a2ae-e54"},
           {"name": "Non-Kroot", "id": "a6a1-e32d-5083-92a7", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"},
           {"name": "Frame", "id": "2ba5-ae89-a32b-8a39", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
@@ -17609,8 +17396,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": 11}]
           },
           {"name": "Fortification", "id": "85ce-a14d-3f70-913a", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "Tidewall Cover", "id": "9c4f-f0ea-8b64-3f3c", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-af7f-fc61-e9c0-6a7e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Tidewall Cover", "id": "9c4f-f0ea-8b64-3f3c", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -17664,8 +17450,7 @@
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-5799-a1a2-f1ec-9054-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Droneport",
@@ -17693,8 +17478,7 @@
                 "$text": "This model has a transport capacity of 11 T’AU EMPIRE INFANTRY models. It cannot transport BATTLESUIT, KROOT or VESPID STINGWINGS models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-a334-a990-143d-fe61-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntries": [
@@ -17744,13 +17528,7 @@
           {"name": "Vehicle", "id": "fe3d-5cca-2118-afe", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Transport", "id": "2332-8490-d5ee-7e9f", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Fly", "id": "cf2-b909-63af-9a30", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
-          {
-            "name": "Tidewall Gunrig",
-            "id": "f49b-7753-ba48-8f8e",
-            "primary": false,
-            "targetId": "5151-516e-3ecc-8b51",
-            "infoLinks": [{"name": "FRAME", "id": "kw-f49b-7753-ba48-8f8e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Tidewall Gunrig", "id": "f49b-7753-ba48-8f8e", "primary": false, "targetId": "5151-516e-3ecc-8b51"},
           {"name": "Faction: T'au Empire", "id": "2f0-5c6-a45d-2759", "primary": false, "targetId": "3d58-2655-391e-ecc"},
           {"name": "Non-Kroot", "id": "eee8-fb8e-679a-165a", "hidden": false, "primary": false, "targetId": "4814-7b6d-aea6-4228"},
           {"name": "Frame", "id": "eb3b-e6d2-e916-84e0", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
@@ -17775,8 +17553,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Fortification", "id": "3e7f-60bf-7234-da32", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "Tidewall Cover", "id": "9fdd-4bad-bd51-7e70", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-e412-ea81-6767-9974-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Tidewall Cover", "id": "9fdd-4bad-bd51-7e70", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -17830,8 +17607,7 @@
               {"name": "OC", "$text": "0", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-99db-d097-be48-6768-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Tidewall Gunrig",
@@ -17845,8 +17621,7 @@
                 "$text": "This model has a transport capacity of 11 T’AU EMPIRE INFANTRY models. It cannot transport BATTLESUIT, KROOT or VESPID STINGWINGS models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-4cc0-bf88-84f5-c52b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntries": [
@@ -31006,20 +30781,6 @@
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n- **^^Kroot Carnivores^^**\n- **^^Kroot Farstalkers^^**",
                 "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-e9bc-7a6e-322c-87fd-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
               }
             ]
           }

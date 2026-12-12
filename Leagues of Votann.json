@@ -37,20 +37,10 @@
       {"name": "Einhyr Hearthguard", "id": "5070-c08d-0fa7-0f9d", "hidden": false},
       {"name": "Beserks", "id": "e28c-95f8-3f06-0afa", "hidden": false},
       {"name": "Pioneers", "id": "8b60-36d5-35a8-8a69", "hidden": false},
-      {
-        "name": "Sagitaur",
-        "id": "f588-a5fe-c979-292a",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-f588-a5fe-c979-292a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Sagitaur", "id": "f588-a5fe-c979-292a", "hidden": false},
       {"name": "Thunderkyn", "id": "0b9d-34c5-f0bf-ee60", "hidden": false},
       {"name": "Exoframe", "id": "03e8-e347-349b-ee99", "hidden": false},
-      {
-        "name": "Hekaton Land Fortress",
-        "id": "0e53-5249-cf3f-c10f",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-0e53-5249-cf3f-c10f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Hekaton Land Fortress", "id": "0e53-5249-cf3f-c10f", "hidden": false},
       {"name": "Yaegirs", "id": "5b17-69c0-77f9-d2f4", "hidden": false},
       {"name": "Buri Aegnirssen", "id": "57c8-109d-c7e1-f7a1", "hidden": false},
       {"name": "Memnyr Strategist", "id": "851c-510c-5ca3-a40a", "hidden": false},
@@ -184,8 +174,7 @@
         "hidden": false,
         "import": true,
         "targetId": "9655-8367-7467-9e6e",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-41df-f0bf-c93b-7985-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Brôkhyr Thunderkyn",
@@ -203,8 +192,7 @@
         "hidden": false,
         "import": true,
         "targetId": "a110-e538-4e85-159b",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-91d8-e4b4-36db-2a90-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "type": "selectionEntry"
       },
       {"name": "Show/Hide Options", "id": "d10f-df25-9eb8-59cb", "hidden": false, "import": true, "targetId": "e8ef-836a-a9d1-901d", "type": "selectionEntry"},
       {"name": "Hernkyn Yaegirs", "id": "0cd5-244a-7f7c-54d2", "hidden": false, "import": true, "targetId": "5b0b-c18d-1470-44bb", "type": "selectionEntry"},
@@ -988,14 +976,7 @@
         "infoLinks": [
           {"name": "Leader", "id": "79d3-b005-92f2-a0e0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Prioritised Efficiency", "id": "fabe-a7e6-dff1-f548", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "2fba-7a57-ee61-474b", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-2e6e-95a1-60ad-7b1c-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Guerrilla Adepts", "id": "2fba-7a57-ee61-474b", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
         ],
         "profiles": [
           {
@@ -1048,20 +1029,6 @@
                 "name": "Description",
                 "$text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP.",
                 "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-2e6e-95a1-60ad-7b1c-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
               }
             ]
           }
@@ -3123,14 +3090,7 @@
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "9255-8508-8525-ab6e", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {"name": "Leader", "id": "20d5-8358-15be-4342", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "87b0-5aae-bcd9-f0b9", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-1b00-2abb-718f-def6-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Guerrilla Adepts", "id": "87b0-5aae-bcd9-f0b9", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -9869,14 +9829,7 @@
           {"name": "Vehicle", "id": "7caf-8e88-c638-c7cb", "hidden": false, "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Transport", "id": "4bb0-7b9b-a6f8-c67c", "hidden": false, "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Dedicated Transport", "id": "dee9-c3c0-76b5-6e28", "hidden": false, "primary": true, "targetId": "ba07-411c-2832-1f79"},
-          {
-            "name": "Sagitaur",
-            "id": "f8f0-ec3b-349c-769a",
-            "hidden": false,
-            "primary": false,
-            "targetId": "f588-a5fe-c979-292a",
-            "infoLinks": [{"name": "FRAME", "id": "kw-f8f0-ec3b-349c-769a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Sagitaur", "id": "f8f0-ec3b-349c-769a", "hidden": false, "primary": false, "targetId": "f588-a5fe-c979-292a"},
           {"name": "Frame", "id": "8a09-de8a-eda8-9e71", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -9954,8 +9907,7 @@
                 ]
               }
             ]
-          },
-          {"name": "FRAME", "id": "fp-kw-9655-8367-7467-9e6e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -10136,8 +10088,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-fde8-be9f-0fa6-4591-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Blistering Advance",
@@ -10165,8 +10116,7 @@
                 "$text": "This model has a transport capacity of 6 **LEAGUES OF VOTANN INFANTRY **models. It cannot transport **ARTILLERY, EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** models.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hearthkyn Warriors^^** unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport^^**; the other can start the battle embarked within another ^^**Transport^^**, or it can be deployed as a separate unit.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-c622-c5a6-391f-e9ec-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -11308,14 +11258,7 @@
           {"name": "Faction: Leagues of Votann", "id": "bd7a-de2b-969f-1137", "hidden": false, "primary": false, "targetId": "8474-765-16a9-f00d"},
           {"name": "Vehicle", "id": "c54b-b246-3c54-9bc8", "hidden": false, "primary": true, "targetId": "dbd4-63-af05-998"},
           {"name": "Transport", "id": "834e-9539-4a73-0734", "hidden": false, "primary": false, "targetId": "75e8-57c4-40e3-1817"},
-          {
-            "name": "Hekaton Land Fortress",
-            "id": "d717-0ea7-c0ef-46a1",
-            "hidden": false,
-            "primary": false,
-            "targetId": "0e53-5249-cf3f-c10f",
-            "infoLinks": [{"name": "FRAME", "id": "kw-d717-0ea7-c0ef-46a1-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Hekaton Land Fortress", "id": "d717-0ea7-c0ef-46a1", "hidden": false, "primary": false, "targetId": "0e53-5249-cf3f-c10f"},
           {"name": "Frame", "id": "a791-1602-1c16-ec56", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -11366,8 +11309,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Guerrilla Adepts", "id": "e0fd-0248-be8b-c981", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
-          {"name": "Firebase Control (Aura)", "id": "5c3a-3ec5-f1c9-0621", "hidden": false, "targetId": "d890-09df-9ccc-0d3b", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-a110-e538-4e85-159b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Firebase Control (Aura)", "id": "5c3a-3ec5-f1c9-0621", "hidden": false, "targetId": "d890-09df-9ccc-0d3b", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -11556,8 +11498,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-3d20-658f-d5de-a094-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "MultiCOG Targeting",
@@ -11599,8 +11540,7 @@
                 "$text": "This model has a transport capacity of 14 **LEAGUES OF VOTANN INFANTRY **models. Each **EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** model takes up the space of 2 models. It cannot transport **ARTILLERY** models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-9d9a-6673-cbb2-ec72-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -13085,14 +13025,7 @@
           {"name": "Lone Operative", "id": "6ddf-b57b-bd3f-78bc", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "f7c9-f184-642c-5a2b", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
           {"name": "Prioritised Efficiency", "id": "5511-9c37-6e81-d2a0", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "4bfd-e542-fd71-1fb3", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-b7e1-55fd-9aae-b690-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Guerrilla Adepts", "id": "4bfd-e542-fd71-1fb3", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
         ],
         "profiles": [
           {
@@ -17916,13 +17849,6 @@
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "4+"}]
-          },
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-c7ea-1b76-c8c1-4786-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
           }
         ],
         "modifiers": [

@@ -48,24 +48,8 @@
       {"name": "Kabalite Warriors", "id": "c45d-8c86-3405-8215", "hidden": false, "import": true, "targetId": "d20b-783-ccf6-b29d", "type": "selectionEntry"},
       {"name": "Lelith Hesperax", "id": "fb3e-8f1b-63d7-f761", "hidden": false, "import": true, "targetId": "ae1b-1a96-5b4c-cecc", "type": "selectionEntry"},
       {"name": "Mandrakes", "id": "a128-870b-3f8b-59e0", "hidden": false, "import": true, "targetId": "6a3a-7973-b509-532e", "type": "selectionEntry"},
-      {
-        "name": "Raider",
-        "id": "ead3-cdad-4f60-e095",
-        "hidden": false,
-        "import": true,
-        "targetId": "635b-21f4-f801-453",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-ead3-cdad-4f60-e095-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Ravager",
-        "id": "db8-7a89-3b82-c492",
-        "hidden": false,
-        "import": true,
-        "targetId": "3376-d337-6a33-4bca",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-db8-7a89-3b82-c492-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Raider", "id": "ead3-cdad-4f60-e095", "hidden": false, "import": true, "targetId": "635b-21f4-f801-453", "type": "selectionEntry"},
+      {"name": "Ravager", "id": "db8-7a89-3b82-c492", "hidden": false, "import": true, "targetId": "3376-d337-6a33-4bca", "type": "selectionEntry"},
       {"name": "Razorwing Jetfighter", "id": "1356-8664-65d6-7600", "hidden": false, "import": true, "targetId": "fbc4-c7d0-db5b-91c", "type": "selectionEntry"},
       {"name": "Reavers", "id": "77b-3115-cf3b-5acc", "hidden": false, "import": true, "targetId": "2c3a-9752-2516-69ab", "type": "selectionEntry"},
       {
@@ -79,15 +63,7 @@
       {"name": "Succubus", "id": "70b6-9051-a20e-365f", "hidden": false, "import": true, "targetId": "b5a9-c802-10f0-6768", "type": "selectionEntry"},
       {"name": "Talos", "id": "eae1-89c6-5754-9ac4", "hidden": false, "import": true, "targetId": "5c5f-b70b-f6ee-a81e", "type": "selectionEntry"},
       {"name": "Urien Rakarth [Legends]", "id": "ea25-2609-22d8-7463", "hidden": false, "import": true, "targetId": "76c4-e2ba-e247-560e", "type": "selectionEntry"},
-      {
-        "name": "Venom",
-        "id": "9ab-3dd9-480d-5435",
-        "hidden": false,
-        "import": true,
-        "targetId": "ee2c-6ca0-5e29-37a6",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-9ab-3dd9-480d-5435-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Venom", "id": "9ab-3dd9-480d-5435", "hidden": false, "import": true, "targetId": "ee2c-6ca0-5e29-37a6", "type": "selectionEntry"},
       {"name": "Voidraven Bomber", "id": "673b-c008-9da7-4704", "hidden": false, "import": true, "targetId": "71e1-7d54-4856-4ce1", "type": "selectionEntry"},
       {"name": "Wracks", "id": "20c5-c1e3-ebe4-8fcc", "hidden": false, "import": true, "targetId": "2659-7a1b-3ce6-8e4b", "type": "selectionEntry"},
       {"name": "Wyches", "id": "a387-bbe1-7b73-2dd9", "hidden": false, "import": true, "targetId": "edca-1a1b-902d-421a", "type": "selectionEntry"},

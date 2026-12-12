@@ -2638,8 +2638,7 @@
         "infoLinks": [
           {"name": "Acts of Faith", "id": "21ed-31a3-958c-23f4", "hidden": false, "targetId": "7ef7-dca6-e2ea-ecc8", "type": "rule"},
           {"name": "Sacred Command", "id": "664e-dc7d-430c-b8e7", "hidden": false, "targetId": "e8c6-0df9-48c0-7c29", "type": "profile"},
-          {"name": "Leader", "id": "cbee-955d-9cb3-177b", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Strategic Commander", "id": "as-sc-c338-14f9-4ee-f223", "hidden": false, "targetId": "rule-strategic-commander-11e", "type": "rule"}
+          {"name": "Leader", "id": "cbee-955d-9cb3-177b", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -8712,8 +8711,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
           },
           {"name": "Stealth", "id": "5e0a-9249-9930-c986", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Leader", "id": "b69e-b3fd-82ea-3fec", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Strategic Commander", "id": "as-sc-8f9a-8a8b-2539-547f", "hidden": false, "targetId": "rule-strategic-commander-11e", "type": "rule"}
+          {"name": "Leader", "id": "b69e-b3fd-82ea-3fec", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -9584,8 +9582,7 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
-          },
-          {"name": "Strategic Commander", "id": "as-sc-7188-4d20-8216-c68a", "hidden": false, "targetId": "rule-strategic-commander-11e", "type": "rule"}
+          }
         ],
         "profiles": [
           {
@@ -16660,8 +16657,7 @@
           {"name": "Deep Strike", "id": "c0cc-38c1-6f8c-a17e", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Sacred Command", "id": "6180-19b4-15bc-d4fa", "hidden": false, "targetId": "e8c6-0df9-48c0-7c29", "type": "profile"},
           {"name": "Condemnatory Psalms", "id": "90af-7fe6-5c73-7189", "hidden": false, "targetId": "fae1-d802-ca71-8a55", "type": "profile"},
-          {"name": "Leader", "id": "9d0c-235c-dc41-c696", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Strategic Commander", "id": "as-sc-e80a-4a97-2c3b-710e", "hidden": false, "targetId": "rule-strategic-commander-11e", "type": "rule"}
+          {"name": "Leader", "id": "9d0c-235c-dc41-c696", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -21566,8 +21562,7 @@
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
-          },
-          {"name": "Strategic Commander", "id": "as-sc-e59a-2a90-e102-940f", "hidden": false, "targetId": "rule-strategic-commander-11e", "type": "rule"}
+          }
         ],
         "profiles": [
           {

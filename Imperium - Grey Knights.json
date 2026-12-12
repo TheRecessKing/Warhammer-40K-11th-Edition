@@ -49,36 +49,11 @@
       {"name": "Grand Master", "id": "ce31-227c-65ca-e27e", "hidden": false},
       {"name": "Grand Master in Nemesis Dreadknight", "id": "a738-1a96-db57-ba6f", "hidden": false},
       {"name": "Grand Master Voldus", "id": "472c-f807-880-b6", "hidden": false},
-      {
-        "name": "Land Raider",
-        "id": "adfb-534b-3eb7-2781",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-adfb-534b-3eb7-2781-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Land Raider Crusader",
-        "id": "4a04-1f1b-8ffb-b183",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-4a04-1f1b-8ffb-b183-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Land Raider Redeemer",
-        "id": "51dd-461e-1657-1017",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-51dd-461e-1657-1017-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Razorback",
-        "id": "88ad-5f29-ba09-9427",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-88ad-5f29-ba09-9427-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Rhino",
-        "id": "5ced-f445-91c2-a55e",
-        "hidden": false,
-        "infoLinks": [{"name": "FRAME", "id": "kw-5ced-f445-91c2-a55e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Land Raider", "id": "adfb-534b-3eb7-2781", "hidden": false},
+      {"name": "Land Raider Crusader", "id": "4a04-1f1b-8ffb-b183", "hidden": false},
+      {"name": "Land Raider Redeemer", "id": "51dd-461e-1657-1017", "hidden": false},
+      {"name": "Razorback", "id": "88ad-5f29-ba09-9427", "hidden": false},
+      {"name": "Rhino", "id": "5ced-f445-91c2-a55e", "hidden": false},
       {"name": "Stormhawk Interceptor", "id": "82f-4771-c58e-1755", "hidden": false},
       {"name": "Stormraven Gunship", "id": "54b8-5bba-f749-e5ef", "hidden": false},
       {"name": "Stormtalon Gunship", "id": "99eb-b003-79ba-7d46", "hidden": false},
@@ -149,51 +124,11 @@
         "type": "selectionEntry"
       },
       {"name": "Grand Master Voldus", "id": "e3ba-ed19-bc91-81ee", "hidden": false, "import": true, "targetId": "7256-bb3a-3e79-31fe", "type": "selectionEntry"},
-      {
-        "name": "Land Raider",
-        "id": "99b4-6a62-b540-e864",
-        "hidden": false,
-        "import": true,
-        "targetId": "512d-b972-911e-4cac",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-99b4-6a62-b540-e864-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Land Raider Crusader",
-        "id": "ed2d-a39d-c9e1-7e2e",
-        "hidden": false,
-        "import": true,
-        "targetId": "4c63-cca-8d26-6330",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-ed2d-a39d-c9e1-7e2e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Land Raider Redeemer",
-        "id": "8d8f-b8f9-8344-ef40",
-        "hidden": false,
-        "import": true,
-        "targetId": "ada7-eb0b-c920-d77f",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-8d8f-b8f9-8344-ef40-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Razorback",
-        "id": "9d6b-4332-27c3-c669",
-        "hidden": false,
-        "import": true,
-        "targetId": "841f-98b-fbf3-c8ee",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-9d6b-4332-27c3-c669-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
-      {
-        "name": "Rhino",
-        "id": "41e6-9a15-f40e-149f",
-        "hidden": false,
-        "import": true,
-        "targetId": "5ffd-f698-a1bb-fba7",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-41e6-9a15-f40e-149f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-      },
+      {"name": "Land Raider", "id": "99b4-6a62-b540-e864", "hidden": false, "import": true, "targetId": "512d-b972-911e-4cac", "type": "selectionEntry"},
+      {"name": "Land Raider Crusader", "id": "ed2d-a39d-c9e1-7e2e", "hidden": false, "import": true, "targetId": "4c63-cca-8d26-6330", "type": "selectionEntry"},
+      {"name": "Land Raider Redeemer", "id": "8d8f-b8f9-8344-ef40", "hidden": false, "import": true, "targetId": "ada7-eb0b-c920-d77f", "type": "selectionEntry"},
+      {"name": "Razorback", "id": "9d6b-4332-27c3-c669", "hidden": false, "import": true, "targetId": "841f-98b-fbf3-c8ee", "type": "selectionEntry"},
+      {"name": "Rhino", "id": "41e6-9a15-f40e-149f", "hidden": false, "import": true, "targetId": "5ffd-f698-a1bb-fba7", "type": "selectionEntry"},
       {"name": "Stormhawk Interceptor", "id": "6906-148b-2d4a-f6cd", "hidden": false, "import": true, "targetId": "fa-e288-2107-d22e", "type": "selectionEntry"},
       {"name": "Stormraven Gunship", "id": "9ad4-5c9e-4d7d-8ffd", "hidden": false, "import": true, "targetId": "2efe-459b-9562-e7a9", "type": "selectionEntry"},
       {"name": "Stormtalon Gunship", "id": "98a2-a561-b183-56a", "hidden": false, "import": true, "targetId": "84ac-b9ea-921f-9082", "type": "selectionEntry"},
@@ -3650,14 +3585,7 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "e09e-913c-8134-757b", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "d946-7c6-9030-b5d7", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Gate of Infinity", "id": "da48-4b10-c657-533e", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-9ddb-760d-8cf7-1c8a-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Gate of Infinity", "id": "da48-4b10-c657-533e", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3975,14 +3903,7 @@
           {"name": "Deep Strike", "id": "14-5133-4c03-b851", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "2626-7524-ad0a-4a47", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Warrior Strategist", "id": "2b7b-2f15-5798-f6e3", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
-          {"name": "Gate of Infinity", "id": "a6ea-add8-13fd-a179", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-1a56-706b-a8f1-631a-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Gate of Infinity", "id": "a6ea-add8-13fd-a179", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4219,20 +4140,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-1a56-706b-a8f1-631a-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -4375,14 +4282,7 @@
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "26c6-e1c5-92d6-34bd", "hidden": false, "targetId": "abf6-e340-d8e8-5486", "type": "profile"},
           {"name": "Gate of Infinity", "id": "2094-53e6-f1d8-82fc", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {"name": "Warrior Strategist", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-3625-f9f1-122b-bf9d-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Warrior Strategist", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -4598,20 +4498,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "fp-ab-3625-f9f1-122b-bf9d-tactical-leader",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-                "typeId": "desc"
-              }
-            ]
           }
         ],
         "selectionEntryGroups": [
@@ -4818,14 +4704,7 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "4369-e175-5ac5-231b", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "5034-3b66-4628-9ee0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Gate of Infinity", "id": "2857-22f3-c3ce-fb64", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {
-            "name": "Strategic Commander",
-            "id": "rlink-7256-bb3a-3e79-31fe-strategic-commander",
-            "hidden": false,
-            "targetId": "rule-strategic-commander-11e",
-            "type": "rule"
-          }
+          {"name": "Gate of Infinity", "id": "2857-22f3-c3ce-fb64", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4935,14 +4814,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Sanctuary",
-            "id": "fp-ab-7256-bb3a-3e79-31fe-sanctuary",
-            "hidden": false,
-            "typeId": "abilities",
-            "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "This unit has Stealth. Melee attacks that target this unit have -1 to hit rolls.", "typeId": "desc"}]
           }
         ],
         "selectionEntries": [
@@ -5031,13 +4902,7 @@
           {"name": "Smoke", "id": "48d8-c3b9-26d8-5dd", "primary": false, "targetId": "6df-937-16bc-8c1a"},
           {"name": "Transport", "id": "a6c7-5a01-5363-49b2", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Imperium", "id": "2747-434a-c047-c33a", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {
-            "name": "Land Raider",
-            "id": "f13d-271c-abfb-fa0",
-            "primary": false,
-            "targetId": "adfb-534b-3eb7-2781",
-            "infoLinks": [{"name": "FRAME", "id": "kw-f13d-271c-abfb-fa0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Land Raider", "id": "f13d-271c-abfb-fa0", "primary": false, "targetId": "adfb-534b-3eb7-2781"},
           {"name": "Faction: Grey Knights", "id": "4aba-996a-aafc-d5e5", "hidden": false, "primary": false, "targetId": "d564-3284-bf44-b873"},
           {"name": "Frame", "id": "521d-be56-bb0f-dc97", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
@@ -5075,8 +4940,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "e845-0ece-6a81-329b", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-512d-b972-911e-4cac-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "e845-0ece-6a81-329b", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -5269,8 +5133,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-5eb5-ef56-7823-faa0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Assault Ramp",
@@ -5298,8 +5161,7 @@
                 "$text": "This model has a transport capacity of 12 ^^**Grey Knights Infantry^^** models. Each ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-511a-e5a0-5e4f-89e4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -5425,13 +5287,7 @@
           {"name": "Smoke", "id": "ba68-5ea0-4f9e-2dd4", "primary": false, "targetId": "6df-937-16bc-8c1a"},
           {"name": "Imperium", "id": "112d-a130-24a8-1ac4", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Grenades", "id": "cee7-cbe9-4b88-6fe4", "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
-          {
-            "name": "Land Raider Crusader",
-            "id": "fd99-568c-8e1-3c50",
-            "primary": false,
-            "targetId": "4a04-1f1b-8ffb-b183",
-            "infoLinks": [{"name": "FRAME", "id": "kw-fd99-568c-8e1-3c50-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Land Raider Crusader", "id": "fd99-568c-8e1-3c50", "primary": false, "targetId": "4a04-1f1b-8ffb-b183"},
           {"name": "Faction: Grey Knights", "id": "8f75-2292-d413-3744", "hidden": false, "primary": false, "targetId": "d564-3284-bf44-b873"},
           {"name": "Frame", "id": "8fab-dfd4-22dd-b866", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
@@ -5462,8 +5318,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "a2e9-0e7e-dfc4-4336", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-4c63-cca-8d26-6330-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "a2e9-0e7e-dfc4-4336", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -5656,8 +5511,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-88aa-3a4d-4ff3-1b4c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Assault Ramp",
@@ -5685,8 +5539,7 @@
                 "$text": "This model has a transport capacity of 16 ^^**Grey Knights Infantry^^** models. Each ^^**Terminator^^** model takes up the space of 2 models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-4c37-b59b-e445-d686-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -5788,13 +5641,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Land Raider Redeemer",
-            "id": "f63-e411-a94b-b671",
-            "primary": false,
-            "targetId": "51dd-461e-1657-1017",
-            "infoLinks": [{"name": "FRAME", "id": "kw-f63-e411-a94b-b671-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Land Raider Redeemer", "id": "f63-e411-a94b-b671", "primary": false, "targetId": "51dd-461e-1657-1017"},
           {"name": "Faction: Grey Knights", "id": "15a4-b6ff-d470-4278", "primary": false, "targetId": "d564-3284-bf44-b873"},
           {"name": "Grenades", "id": "b9af-488c-f33c-ff4e", "primary": false, "targetId": "5a61-81ac-eb7c-a87e"},
           {"name": "Imperium", "id": "dbbe-40e3-b6f9-3f35", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
@@ -5840,8 +5687,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "192f-628b-f5ca-9796", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
-          {"name": "FRAME", "id": "fp-kw-ada7-eb0b-c920-d77f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "192f-628b-f5ca-9796", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
         ],
         "modifierGroups": [
           {
@@ -6042,8 +5888,7 @@
               {"name": "OC", "$text": "5", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-36a8-d1b9-a5e8-b70f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Land Raider Redeemer",
@@ -6057,8 +5902,7 @@
                 "$text": "This model has a transport capacity of 14 ^^**Grey Knights Infantry^^** models. Each ^^**Terminator^^** model takes up the space of 2 models",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-203b-c2a4-cba0-ee49-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Assault Ramp",
@@ -6193,13 +6037,7 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Razorback",
-            "id": "1f3-5245-3cc2-e6cf",
-            "primary": false,
-            "targetId": "88ad-5f29-ba09-9427",
-            "infoLinks": [{"name": "FRAME", "id": "kw-1f3-5245-3cc2-e6cf-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Razorback", "id": "1f3-5245-3cc2-e6cf", "primary": false, "targetId": "88ad-5f29-ba09-9427"},
           {"name": "Faction: Grey Knights", "id": "d083-4c1a-236a-7dfd", "primary": false, "targetId": "d564-3284-bf44-b873"},
           {"name": "Dedicated Transport", "id": "a381-cb06-2fe0-9834", "primary": true, "targetId": "ba07-411c-2832-1f79"},
           {"name": "Vehicle", "id": "5f4e-96f1-fa70-7e18", "primary": false, "targetId": "dbd4-63-af05-998"},
@@ -6244,8 +6082,7 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
-          },
-          {"name": "FRAME", "id": "fp-kw-841f-98b-fbf3-c8ee-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -6438,8 +6275,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-44b5-6d17-8379-c609-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Razorback",
@@ -6453,8 +6289,7 @@
                 "$text": "This model has a transport capacity of 6 ^^**Grey Knights Infantry^^** models. It cannot transport ^^**Terminator^^** models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-69f9-2b19-561e-aeb5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Fire Focus",
@@ -6564,26 +6399,14 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
-          {
-            "name": "Rhino",
-            "id": "bcf8-779b-c8c8-53b6",
-            "primary": false,
-            "targetId": "5ced-f445-91c2-a55e",
-            "infoLinks": [{"name": "FRAME", "id": "kw-bcf8-779b-c8c8-53b6-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Rhino", "id": "bcf8-779b-c8c8-53b6", "primary": false, "targetId": "5ced-f445-91c2-a55e"},
           {"name": "Faction: Grey Knights", "id": "efb5-d648-92d5-5651", "primary": false, "targetId": "d564-3284-bf44-b873"},
           {"name": "Transport", "id": "c3d-3af1-1364-be04", "primary": false, "targetId": "75e8-57c4-40e3-1817"},
           {"name": "Vehicle", "id": "94cf-eb82-d99-396d", "primary": false, "targetId": "dbd4-63-af05-998"},
           {"name": "Dedicated Transport", "id": "1cf4-f88-9548-981e", "primary": true, "targetId": "ba07-411c-2832-1f79"},
           {"name": "Imperium", "id": "6a2-5785-3e72-cb14", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Smoke", "id": "d93f-65ef-ae59-b374", "primary": false, "targetId": "6df-937-16bc-8c1a"},
-          {
-            "name": "Rhino",
-            "id": "91fd-28ef-15c1-31b",
-            "primary": false,
-            "targetId": "50a2-5557-84bb-ca4d",
-            "infoLinks": [{"name": "FRAME", "id": "kw-91fd-28ef-15c1-31b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
-          },
+          {"name": "Rhino", "id": "91fd-28ef-15c1-31b", "primary": false, "targetId": "50a2-5557-84bb-ca4d"},
           {"name": "Frame", "id": "f604-543d-c77d-972e", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"}
         ],
         "constraints": [
@@ -6630,8 +6453,7 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          },
-          {"name": "FRAME", "id": "fp-kw-5ffd-f698-a1bb-fba7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
+          }
         ],
         "modifierGroups": [
           {
@@ -6824,8 +6646,7 @@
               {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "Hull", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-ceee-2a3f-1c1-3151-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Rhino",
@@ -6839,8 +6660,7 @@
                 "$text": "This model has a transport capacity of 12 ^^**Grey Knights Infantry^^** models. It cannot transport ^^**Terminator^^** models.",
                 "typeId": "30f2-be70-861d-1b84"
               }
-            ],
-            "infoLinks": [{"name": "FRAME", "id": "kw-4b87-568-feeb-bc57-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+            ]
           },
           {
             "name": "Truesilver Aegis (Psychic)",

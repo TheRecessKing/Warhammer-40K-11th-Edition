@@ -147,8 +147,7 @@
         "hidden": false,
         "import": true,
         "targetId": "2574-a949-ae3f-58c2",
-        "type": "selectionEntry",
-        "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-db59-6442-eafa-f8db-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
+        "type": "selectionEntry"
       },
       {
         "name": "Death Company Marines with Bolt Rifles [Legends]",
@@ -9038,8 +9037,7 @@
           },
           {"name": "Deep Strike", "id": "d22b-2e57-b257-c3ab", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Death Vision of Sanguinius", "id": "6a6d-a2ef-b326-5e86", "hidden": false, "targetId": "b276-0bcd-8baf-3c14", "type": "profile"},
-          {"name": "Combat Doctrines", "id": "3c0e-36f3-d131-aec6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "IMPERIUM", "id": "sm-kw-2574-a949-ae3f-58c2-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}
+          {"name": "Combat Doctrines", "id": "3c0e-36f3-d131-aec6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -9198,8 +9196,7 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
-            ],
-            "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-7c67-3ef1-6e01-f830-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
+            ]
           },
           {
             "name": "Lost to Fury",

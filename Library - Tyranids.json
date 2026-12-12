@@ -345,8 +345,7 @@
           },
           {"name": "Deep Strike", "id": "b12e-7b6d-4af8-4757", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Shadow in the Warp", "id": "d052-102a-fd71-ef99", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
-          {"name": "Synapse", "id": "52e5-4e0d-4d0e-572c", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Will of the Hive Mind", "id": "edb4-b975-82dc-c551", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"}
+          {"name": "Synapse", "id": "52e5-4e0d-4d0e-572c", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -766,7 +765,7 @@
               }
             ]
           },
-          {"name": "Synapse", "id": "928c-8494-2e2e-5495", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "928c-8494-2e2e-5495", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Shadow in the Warp", "id": "563c-dd94-fae4-b249", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Leader", "id": "e101-af93-c493-64ad", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
@@ -1211,7 +1210,7 @@
           {"name": "Infiltrators", "id": "a6bf-e39f-4b5c-661c", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Lone Operative", "id": "d638-601e-fc4d-b225", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "ee29-bee3-d0ff-fc53", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Synapse", "id": "c239-36a3-7bb9-c712", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "c239-36a3-7bb9-c712", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {
             "name": "Deep Strike",
             "id": "907b-760a-c030-8e18",
@@ -1401,7 +1400,7 @@
           }
         ],
         "infoLinks": [
-          {"name": "Synapse", "id": "2ef9-e490-bf66-4ca0", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "2ef9-e490-bf66-4ca0", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Deep Strike", "id": "fc71-c6e4-15d4-88da", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {
             "name": "Stealth",
@@ -1841,7 +1840,7 @@
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "2520-6b87-ebf8-8cbc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Synapse", "id": "f26a-4878-1c2c-def9", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "f26a-4878-1c2c-def9", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Sustained Hits", "id": "d314-5ba8-6770-9186", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
           {"name": "Leader", "id": "c307-9d76-b81b-42a0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
@@ -2508,7 +2507,7 @@
           {"name": "Infiltrators", "id": "f8ba-c1ed-22bf-60d5", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Lone Operative", "id": "b2d6-5e38-3984-e04a", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "4527-86e-e85-1c3d", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Synapse", "id": "2322-209e-5d26-a06b", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "2322-209e-5d26-a06b", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {
             "name": "Deep Strike",
             "id": "3cd3-ad11-863b-90b7",
@@ -2840,7 +2839,7 @@
         ],
         "infoLinks": [
           {"name": "Damaged: 1-5 Wounds Remaining", "id": "7d08-be71-f23c-d1be", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"},
-          {"name": "Synapse", "id": "8d5-1695-657a-85b9", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "8d5-1695-657a-85b9", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Deep Strike", "id": "4814-8dd1-68fc-98e8", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],
         "modifierGroups": [
@@ -3269,7 +3268,7 @@
           {"name": "Lone Operative", "id": "c3e6-e344-1978-7856", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Infiltrators", "id": "8135-18a1-df24-1415", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Stealth", "id": "43e5-d613-7da9-b21c", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Synapse", "id": "ef47-a251-e3e7-ec73", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "ef47-a251-e3e7-ec73", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {
             "name": "Deep Strike",
             "id": "da9b-0900-058b-db0d",
@@ -3673,7 +3672,7 @@
           {"name": "Deep Strike", "id": "21d8-348a-b423-dbe", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Lone Operative", "id": "9896-94da-baab-62f5", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "49f-799d-a6ab-8d36", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "Synapse", "id": "5d13-15eb-7d5c-2962", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "5d13-15eb-7d5c-2962", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Shadow in the Warp", "id": "e592-f7b4-fc49-bd73", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"}
         ],
         "modifierGroups": [
@@ -4108,7 +4107,7 @@
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "d8d8-bf79-8ad4-cd43", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Synapse", "id": "c5a3-8e54-e6ed-cf26", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "c5a3-8e54-e6ed-cf26", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {
             "name": "Stealth",
             "id": "b464-e8de-a0ca-f72e",
@@ -4658,7 +4657,7 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "6f-a0b-fb24-9008", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Damaged: 1-5 Wounds Remaining", "id": "c8ec-fa8c-42c5-66e3", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"},
-          {"name": "Synapse", "id": "3848-3f5a-37a3-d13", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"}
+          {"name": "Synapse", "id": "3848-3f5a-37a3-d13", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -5055,7 +5054,7 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Deep Strike", "id": "9787-c977-2233-c996", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Synapse", "id": "2c88-3122-88f-1bc3", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"}
+          {"name": "Synapse", "id": "2c88-3122-88f-1bc3", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -5498,7 +5497,7 @@
           {"name": "Stealth", "id": "1f56-fd97-61b6-8f50", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
           {"name": "Fights First", "id": "cc4b-f93f-dcc5-9f00", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"},
           {"name": "Infiltrators", "id": "581c-3a4a-404d-ef8a", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
-          {"name": "Synapse", "id": "4754-2887-c980-83d2", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"}
+          {"name": "Synapse", "id": "4754-2887-c980-83d2", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6060,7 +6059,7 @@
               }
             ]
           },
-          {"name": "Synapse", "id": "701e-696-940-8d2e", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"}
+          {"name": "Synapse", "id": "701e-696-940-8d2e", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6662,7 +6661,7 @@
           {"name": "Leader", "id": "55b5-f694-4fc0-bc4e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Sustained Hits", "id": "baf9-7356-8231-3fe2", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
           {"name": "Shadow in the Warp", "id": "6a15-60d5-7eca-1397", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
-          {"name": "Synapse", "id": "c741-fe73-985d-071e", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "c741-fe73-985d-071e", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Crucible", "id": "f3ef-9fc3-f878-2cca", "hidden": false, "targetId": "5ce6-a3cf-e871-f081", "type": "rule"}
         ],
         "modifierGroups": [
@@ -7178,7 +7177,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Synapse", "id": "e1da-995e-501a-7628", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "e1da-995e-501a-7628", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Crucible", "id": "5816-4fa6-2f03-8313", "hidden": false, "targetId": "5ce6-a3cf-e871-f081", "type": "rule"},
           {"name": "Leader", "id": "ef20-63bd-4477-cfa7", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
         ],
@@ -7543,7 +7542,7 @@
           }
         ],
         "infoLinks": [
-          {"name": "Synapse", "id": "2198-5205-6541-b8b5", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "2198-5205-6541-b8b5", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {
             "name": "Deadly Demise",
             "id": "54eb-4077-6841-53c1",
@@ -8044,7 +8043,7 @@
         ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "5624-e290-aec7-2b91", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Synapse", "id": "493c-1242-4a33-61cf", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
+          {"name": "Synapse", "id": "493c-1242-4a33-61cf", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"},
           {"name": "Chitinous Horrors (Aura)", "id": "a947-fe4a-215a-5993", "hidden": false, "targetId": "533-9226-7e51-ee0", "type": "profile"}
         ],
         "modifiers": [
@@ -8256,7 +8255,7 @@
         "entryLinks": [{"name": "Warlord", "id": "f866-abf5-a5a5-1bfb", "hidden": false, "import": true, "sortIndex": 2, "targetId": "ceab-62d9-31bf-7c61", "type": "selectionEntry"}],
         "infoLinks": [
           {"name": "Deep Strike", "id": "1400-528a-c6d8-ecc6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Synapse", "id": "8973-90e7-6d3f-2e6f", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"}
+          {"name": "Synapse", "id": "8973-90e7-6d3f-2e6f", "hidden": false, "targetId": "4129-a453-686a-d38a", "type": "category"}
         ],
         "modifierGroups": [
           {
