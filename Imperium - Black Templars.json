@@ -231,7 +231,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this unit contains one or more Cenobyte Servitor models, select up to one of the abilities in the Temple Relics section. Until the start of your next Command phase, this model has that ability.\n\n\nBanner of the Emperor Victorious\nThis unit has +1 to advance rolls and charge rolls.\n\n\nColumn from the Major Altar\nThis unit has +1 T.\n\n\nWater from the Stoup of Elucidation\nThis unit's melee attacks have +1 AP.",
+                "$text": "At the start of your Command phase, if this unit contains one or more Cenobyte Servitor models, select up to one of the abilities in the Temple Relics section. Until the start of your next Command phase, this model has that ability.\nBanner of the Emperor Victorious\nThis unit has +1 to advance rolls and charge rolls.\nColumn from the Major Altar\nThis unit has +1 T.\nWater from the Stoup of Elucidation\nThis unit's melee attacks have +1 AP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -245,7 +245,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit can be attached to the following units:\n\n■ Assault Intercessor Squad\n■ Infernus Squad\n■ Intercessor Squad\n■ Crusader Squad\n■ Sword Brethren",
+                "$text": "This unit can be attached to the following units:\n■ Assault Intercessor Squad\n■ Infernus Squad\n■ Intercessor Squad\n■ Crusader Squad\n■ Sword Brethren",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -256,7 +256,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "- \n- Each Cenobyte Servitor model in this unit takes up 0 transport capacity.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [{"name": "Description", "$text": "- Each Cenobyte Servitor model in this unit takes up 0 transport capacity.", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntries": [

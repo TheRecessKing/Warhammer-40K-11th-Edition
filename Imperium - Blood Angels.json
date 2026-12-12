@@ -179,7 +179,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "- This unit's melee attacks can re-roll hit rolls of 1.\n- While this unit is not within 6\" of one or more friendly **^^Blood Angels Character^^** models, or not within 12\" of one or more friendly ^^**Chaplain**^^ models, it cannot make a fall-back move and its OC is modified to 0.\n\n",
+            "$text": "- This unit's melee attacks can re-roll hit rolls of 1.\n- While this unit is not within 6\" of one or more friendly **^^Adeptus Astartes Character^^** models, or not within 12\" of one or more friendly ^^**Chaplain**^^ models, it cannot make a fall-back move and its OC is modified to 0.\n\n",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2006,7 +2006,7 @@
                   {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
                   {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                  {"name": "Keywords", "$text": "Assault, Close-quarters", "typeId": "7f1b-8591-2fcf-d01c"}
+                  {"name": "Keywords", "$text": "Assault, Close-quarters, Hazardous", "typeId": "7f1b-8591-2fcf-d01c"}
                 ]
               }
             ]
