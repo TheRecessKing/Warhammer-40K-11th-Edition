@@ -5331,7 +5331,7 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "e38c-e265-681a-78eb", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Leader", "id": "4254-1e18-a079-482c", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Chaos Lord", "id": "6638-cc1d-3524-58cc", "hidden": false, "targetId": "ca73-6068-bfc9-c0dd", "type": "category"},
+          {"name": "Chaos Lord", "id": "6638-cc1d-3524-58cc", "hidden": false, "targetId": "cat-chaos-lord-11e", "type": "category"},
           {"name": "Dessication Conduit (Aura)", "id": "31d7-a45f-2be9-cfda", "hidden": false, "targetId": "8e2-8f3e-c390-791a", "type": "profile"}
         ],
         "modifierGroups": [
@@ -6181,7 +6181,7 @@
         "infoLinks": [
           {"name": "Leader", "id": "6af7-15ae-3c69-425b", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Nurgle's Gift (Aura)", "id": "522b-5186-d5c5-9fd8", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Chaos Lord", "id": "4463-b42-e2ae-84db", "hidden": false, "targetId": "ca73-6068-bfc9-c0dd", "type": "category"},
+          {"name": "Chaos Lord", "id": "4463-b42-e2ae-84db", "hidden": false, "targetId": "cat-chaos-lord-11e", "type": "category"},
           {"name": "Dessication Conduit (Aura)", "id": "efb8-29de-953d-45f1", "hidden": false, "targetId": "8e2-8f3e-c390-791a", "type": "profile"},
           {"name": "Deep Strike", "id": "cb31-1457-e46f-423d", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
         ],

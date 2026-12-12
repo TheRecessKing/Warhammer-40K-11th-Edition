@@ -1258,7 +1258,13 @@
       {"name": "Spectrus Kill Team", "id": "2b33-05a8-bf42-72f9", "hidden": false},
       {"name": "Allies: Tyranids", "id": "747a-c6a9-6f4f-7f09", "hidden": false},
       {"name": "Faction: Blood Ravens", "id": "891c-b96c-54d2-b473", "hidden": false},
-      {"name": "Faction: Black Dragons", "id": "51b2-57ae-dc7e-9e11", "hidden": false}
+      {"name": "Faction: Black Dragons", "id": "51b2-57ae-dc7e-9e11", "hidden": false},
+      {"name": "HARVESTER", "id": "cat-harvester-11e", "hidden": false},
+      {"name": "NOBLE", "id": "cat-noble-11e", "hidden": false},
+      {"name": "SYNAPSE", "id": "cat-synapse-11e", "hidden": false},
+      {"name": "VANGUARD INVADER", "id": "cat-vanguard-invader-11e", "hidden": false},
+      {"name": "CHAOS LORD", "id": "cat-chaos-lord-11e", "hidden": false},
+      {"name": "COMMISSAR", "id": "cat-commissar-11e", "hidden": false}
     ],
     "costTypes": [
       {
@@ -2740,6 +2746,276 @@
         "name": "Damaged",
         "id": "c68c-a968-354f-bb99",
         "description": "This ability always takes the form **Damaged X**. While a model's remaining wounds are equal to or less than **X**, that model is **damaged**:\n- While a model is **damaged**, that model's attacks have -1 to **hit rolls**.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "rule-strategic-commander-11e",
+        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "rule-tactical-leader-11e",
+        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+        "hidden": false
+      },
+      {
+        "name": "Hallucinogen Grenades",
+        "id": "rule-hallucinogen-grenades-11e",
+        "description": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding MONSTER/VEHICLE units) hit by those Starfang Grenade Launcher attacks. That enemy unit is hallucinating until the start of your next turn: While a unit is hallucinating, that unit's ranged attacks have -6\" R (to a minimum of 6\" R).",
+        "hidden": false
+      },
+      {
+        "name": "Harassment Fire",
+        "id": "rule-harassment-fire-11e",
+        "description": "In your Shooting phase, when this unit has shot, if this unit is unengaged, you can use this ability. If you do: This unit can make a normal move of up to D6\". This unit is not eligible to declare a charge until the end of the turn.",
+        "hidden": false
+      },
+      {
+        "name": "Herald of Ynnead",
+        "id": "rule-herald-of-ynnead-11e",
+        "description": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, that model's attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.",
+        "hidden": false
+      },
+      {
+        "name": "Relentless Fusillade",
+        "id": "rule-relentless-fusillade-11e",
+        "description": "When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot.",
+        "hidden": false
+      },
+      {
+        "name": "Dark Destiny",
+        "id": "rule-dark-destiny-11e",
+        "description": "Each time this model's unit makes a Dark Pact and does not fail the resulting leadership roll, if the result of that roll was 7+, you gain 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Lord of Chaos",
+        "id": "rule-lord-of-chaos-11e",
+        "description": "While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.",
+        "hidden": false
+      },
+      {
+        "name": "Warp Rift Firepower",
+        "id": "rule-warp-rift-firepower-11e",
+        "description": "Warp Rift Firepower (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE].",
+        "hidden": false
+      },
+      {
+        "name": "Sunforge",
+        "id": "rule-sunforge-11e",
+        "description": "Each time a model in this unit makes a ranged attack that targets a MONSTER or VEHICLE unit, you can re-roll the Wound roll and you can re-roll the Damage roll.",
+        "hidden": false
+      },
+      {
+        "name": "Precise Targeting",
+        "id": "rule-precise-targeting-11e",
+        "description": "Each time a model in this unit makes an attack that targets a Spotted unit, you can re-roll the Hit roll.",
+        "hidden": false
+      },
+      {
+        "name": "Target Uploaded",
+        "id": "rule-target-uploaded-11e",
+        "description": "Each time a model in this unit makes an attack that targets their Spotted unit, improve the Ballistic Skill characteristic of that attack by 1 and that attack has the [IGNORES COVER] ability.",
+        "hidden": false
+      },
+      {
+        "name": "Nova Charge",
+        "id": "rule-nova-charge-11e",
+        "description": "Once per battle, when this unit is selected to shoot in your Shooting phase, select one ranged weapon equipped by this model. Until the end of the phase, that weapon has the [DEVASTATING WOUNDS] ability.",
+        "hidden": false
+      },
+      {
+        "name": "Forward Observers",
+        "id": "rule-forward-observers-11e",
+        "description": "Each time this unit is an Observer unit, until the end of the phase, each time a ranged attack is made by a model in a Guided unit that targets their Spotted unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+        "hidden": false
+      },
+      {
+        "name": "A Class of Their Own",
+        "id": "rule-a-class-of-their-own-11e",
+        "description": "This unit cannot be given an enhancement, unless otherwise stated.",
+        "hidden": false
+      },
+      {
+        "name": "Sanctuary",
+        "id": "rule-sanctuary-11e",
+        "description": "This unit has Stealth. Melee attacks that target this unit have -1 to hit rolls.",
+        "hidden": false
+      },
+      {
+        "name": "Onslaught",
+        "id": "rule-onslaught-11e",
+        "description": "While a friendly TYRANIDS unit is within 6\" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.",
+        "hidden": false
+      },
+      {
+        "name": "Will of the Hive Mind",
+        "id": "rule-will-of-the-hive-mind-11e",
+        "description": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Malign Presence",
+        "id": "rule-malign-presence-11e",
+        "description": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.",
+        "hidden": false
+      },
+      {
+        "name": "Bio-stimulus",
+        "id": "rule-bio-stimulus-11e",
+        "description": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly TYRANIDS unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
+        "hidden": false
+      },
+      {
+        "name": "Foul Spores",
+        "id": "rule-foul-spores-11e",
+        "description": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+        "hidden": false
+      },
+      {
+        "name": "Pouncing Leap",
+        "id": "rule-pouncing-leap-11e",
+        "description": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase.",
+        "hidden": false
+      },
+      {
+        "name": "Ancestral Fortune",
+        "id": "rule-ancestral-fortune-11e",
+        "description": "Once per turn, you can spend 1YP to change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6.",
+        "hidden": false
+      },
+      {
+        "name": "Pragmatic Hunters",
+        "id": "rule-pragmatic-hunters-11e",
+        "description": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\".",
+        "hidden": false
+      },
+      {
+        "name": "Predictive Guidance",
+        "id": "rule-predictive-guidance-11e",
+        "description": "Once per battle round, when you target this unit with the Fire Overwatch/Heroic Intervention stratagem, you can use this ability. If you do, that use of that stratagem is -1 CP.",
+        "hidden": false
+      },
+      {
+        "name": "Resurrection Orb",
+        "id": "rule-resurrection-orb-11e",
+        "description": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
+        "hidden": false
+      },
+      {
+        "name": "Timesplinter Mantle",
+        "id": "rule-timesplinter-mantle-11e",
+        "description": "This unit has Stealth. Melee attacks that target this unit have -1 to hit rolls.",
+        "hidden": false
+      },
+      {
+        "name": "Tunnelling Horrors",
+        "id": "rule-tunnelling-horrors-11e",
+        "description": "At the end of your opponent's turn, if this unit is unengaged, you can use this ability. If you do: Place this unit in strategic reserves. This unit must make an ingress move in your next Movement phase (including in your first turn).",
+        "hidden": false
+      },
+      {
+        "name": "Living Lightning",
+        "id": "rule-living-lightning-11e",
+        "description": "In your Shooting phase, select one enemy unit within 18\" of and visible to this model (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this model) and roll four D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+        "hidden": false
+      },
+      {
+        "name": "Transdimensional Displacement",
+        "id": "rule-transdimensional-displacement-11e",
+        "description": "In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do: That advance move has no maximum distance. This unit can move through all types of model (including enemy models and MONSTER/VEHICLE models). After moving, this unit must be more than 8\" horizontally from all enemy units.",
+        "hidden": false
+      },
+      {
+        "name": "Scuttling Horrors",
+        "id": "rule-scuttling-horrors-11e",
+        "description": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6\".",
+        "hidden": false
+      },
+      {
+        "name": "Lethal Obsession",
+        "id": "rule-lethal-obsession-11e",
+        "description": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit declares a charge: This unit can re-roll that charge roll. This unit must end that charge move engaged with that enemy unit.",
+        "hidden": false
+      },
+      {
+        "name": "Prince of Darkness",
+        "id": "rule-prince-of-darkness-11e",
+        "description": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+        "hidden": false
+      },
+      {
+        "name": "Driven by Ultimate Rage",
+        "id": "rule-driven-by-ultimate-rage-11e",
+        "description": "While a friendly WORLD EATERS unit is within 6\" of this unit, that unit's melee attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.",
+        "hidden": false
+      },
+      {
+        "name": "Murderous Charge",
+        "id": "rule-murderous-charge-11e",
+        "description": "If this unit made a charge move this turn, this unit's melee attacks have +1 S.",
+        "hidden": false
+      },
+      {
+        "name": "Cult Demagogue",
+        "id": "rule-cult-demagogue-11e",
+        "description": "While this model is leading a unit, each time a model in that unit makes an attack, you can add 1 to the Hit roll.",
+        "hidden": false
+      },
+      {
+        "name": "Infernal Aegis",
+        "id": "rule-infernal-aegis-11e",
+        "description": "Friendly WAR DOG units within 6\" of this unit have Feel No Pain 6+.",
+        "hidden": false
+      },
+      {
+        "name": "Repulsor Grid",
+        "id": "rule-repulsor-grid-11e",
+        "description": "When an enemy unit targets this unit with ranged attacks, until that enemy unit has shot, when this unit makes a save roll: On an unmodified 6, that enemy unit suffers 1 mortal wound after that enemy unit has shot.",
+        "hidden": false
+      },
+      {
+        "name": "Marked by Fate",
+        "id": "rule-marked-by-fate-11e",
+        "description": "At the start of your Shooting phase, select one enemy unit that is visible to this PSYKER model. Until the end of the phase, each time a model in this unit makes an attack that targets that enemy unit, add 1 to the Hit roll.",
+        "hidden": false
+      },
+      {
+        "name": "Barrage of Filth",
+        "id": "rule-barrage-of-filth-11e",
+        "description": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
+        "hidden": false
+      },
+      {
+        "name": "Death Approaches",
+        "id": "rule-death-approaches-11e",
+        "description": "In your Movement phase, each time this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all Afflicted enemy units, and more than 8\" horizontally away from all other enemy units.",
+        "hidden": false
+      },
+      {
+        "name": "Unholy Resilience",
+        "id": "rule-unholy-resilience-11e",
+        "description": "(Once per battle, per unit) When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed, unengaged, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+        "hidden": false
+      },
+      {
+        "name": "Diseased Influence",
+        "id": "rule-diseased-influence-11e",
+        "description": "Just after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly DEATH GUARD unit that is within 6\" of this model, if that DEATH GUARD unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 5\".",
+        "hidden": false
+      },
+      {
+        "name": "Inflamed Reprisal",
+        "id": "rule-inflamed-reprisal-11e",
+        "description": "In your opponent's Shooting phase, when a friendly DEATH GUARD unit within 6\" of this model is selected as the target of an attack, this model can use this ability. If it does, after the attacking unit has finished making its attacks, that DEATH GUARD unit can shoot as if it were your Shooting phase, but when resolving those attacks, worsen the BS characteristic of that attack by 1 and it can only target that enemy unit (and only if it is an eligible target).",
+        "hidden": false
+      },
+      {
+        "name": "Eater Plague",
+        "id": "rule-eater-plague-11e",
+        "description": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this PSYKER (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this PSYKER) and roll one D6: on a 1, this PSYKER's unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
         "hidden": false
       }
     ],
