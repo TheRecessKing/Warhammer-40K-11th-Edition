@@ -147,7 +147,8 @@
         "hidden": false,
         "import": true,
         "targetId": "2574-a949-ae3f-58c2",
-        "type": "selectionEntry"
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-db59-6442-eafa-f8db-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
       },
       {
         "name": "Death Company Marines with Bolt Rifles [Legends]",
@@ -9197,7 +9198,8 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
-            ]
+            ],
+            "infoLinks": [{"name": "IMPERIUM", "id": "sm-kw-7c67-3ef1-6e01-f830-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}]
           },
           {
             "name": "Lost to Fury",
@@ -11366,7 +11368,7 @@
                           {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
                           {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Sustained Hits 1, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Sustained Hits 1, Twin-linked, Rapid Fire 2", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
