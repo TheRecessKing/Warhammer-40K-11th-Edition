@@ -1786,7 +1786,8 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
+          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
+          {"name": "MOBILE", "id": "fp-kw-1f1e-2989-4762-cf88-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}
         ],
         "profiles": [
           {
@@ -3582,7 +3583,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When an enemy unit targets this unit with ranged attacks, until that enemy unit has shot, when this unit makes a save roll: \n- On an unmodified 6, that enemy unit suffers 1 mortal wound after that enemy unit has shot.",
+                "$text": "When an enemy unit targets this unit with ranged attacks, until that enemy unit has shot, when this unit makes a save roll: On an unmodified 6, that enemy unit suffers 1 mortal wound after that enemy unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11487,7 +11488,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Doctrina Imperatives", "id": "5e8-8318-6bd3-f40c", "hidden": false, "targetId": "7a21-a958-e47d-5c0d", "type": "rule"}
+          {"name": "Doctrina Imperatives", "id": "5e8-8318-6bd3-f40c", "hidden": false, "targetId": "7a21-a958-e47d-5c0d", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-3fcc-b6a1-399b-1a29-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -11955,7 +11957,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-2b9c-3982-701d-f8fd-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {

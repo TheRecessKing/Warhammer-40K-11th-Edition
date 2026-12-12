@@ -4798,7 +4798,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Damaged: 1-5 wounds remaining", "id": "f2e5-1c1c-b9f7-abcf", "hidden": false, "targetId": "cb08-29a7-4ffc-2561", "type": "profile"},
-          {"name": "Mortal Sorcery (Aura)", "id": "5b5e-11dd-e8cd-256a", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"}
+          {"name": "Mortal Sorcery (Aura)", "id": "5b5e-11dd-e8cd-256a", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-dfde-eaff-e63e-3aae-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -5427,7 +5428,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "b1ee-18a1-6187-0c6f", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Mortal Sorcery (Aura)", "id": "2a40-2a95-c668-21ff", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"}
+          {"name": "Mortal Sorcery (Aura)", "id": "2a40-2a95-c668-21ff", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-a619-beee-4bde-d049-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6058,7 +6060,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "efcf-2dd2-10ff-4ac0", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Mortal Sorcery (Aura)", "id": "207b-02fe-68bf-ab73", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"}
+          {"name": "Mortal Sorcery (Aura)", "id": "207b-02fe-68bf-ab73", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-4819-dbbe-8547-4e23-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6592,7 +6595,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
           },
-          {"name": "Mortal Sorcery (Aura)", "id": "2248-256b-3ce5-2691", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"}
+          {"name": "Mortal Sorcery (Aura)", "id": "2248-256b-3ce5-2691", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-8d9b-b949-2557-dcc4-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -7311,7 +7315,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "2fd7-a2ae-1591-781f", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Mortal Sorcery (Aura)", "id": "0638-b462-d3d4-6daf", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"}
+          {"name": "Mortal Sorcery (Aura)", "id": "0638-b462-d3d4-6daf", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-3413-b8fd-e22c-da4f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -15352,6 +15357,20 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
+            ]
+          },
+          {
+            "name": "Marked by Fate",
+            "id": "fp-ab-c6d1-e73b-9d26-5d8b-marked-by-fate",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "At the start of your Shooting phase, select one enemy unit that is visible to this PSYKER model. Until the end of the phase, each time a model in this unit makes an attack that targets that enemy unit, add 1 to the Hit roll.",
+                "typeId": "desc"
+              }
             ]
           }
         ],

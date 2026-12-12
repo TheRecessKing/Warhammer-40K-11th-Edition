@@ -643,7 +643,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
-          }
+          },
+          {"name": "MOBILE", "id": "fp-kw-1e0a-cf2b-6602-2a34-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}
         ],
         "profiles": [
           {
@@ -5568,7 +5569,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit **declares a charge**: \n- This unit can re-roll that **charge roll**. \n- This unit must end that **charge move engaged** with that enemy unit.",
+                "$text": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit declares a charge: This unit can re-roll that charge roll. This unit must end that charge move engaged with that enemy unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7301,7 +7302,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6”.",
+                "$text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7341,6 +7342,22 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0}],
+            "profiles": [
+              {
+                "name": "Scuttling Horrors",
+                "id": "fp-ab-b978-5fcc-7930-41f7-scuttling-horrors",
+                "hidden": false,
+                "typeId": "abilities",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "$text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6\".",
+                    "typeId": "desc"
+                  }
+                ]
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Hideous Mutations",
@@ -7463,7 +7480,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Thrill Seekers", "id": "d1cf-1605-8925-2f09", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"}
+          {"name": "Thrill Seekers", "id": "d1cf-1605-8925-2f09", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-f10c-5f3e-c09d-0b12-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -9647,7 +9665,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-8ae1-aa47-e1d1-1b31-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {

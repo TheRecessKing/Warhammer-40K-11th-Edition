@@ -5314,6 +5314,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Driven by Ultimate Rage",
+            "id": "fp-ab-f4b8-1179-de57-4d69-driven-by-ultimate-rage",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While a friendly WORLD EATERS unit is within 6\" of this unit, that unit's melee attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -6289,6 +6303,20 @@
                 "name": "Description",
                 "$text": "Once per battle round, one model from your army with this ability can use it when a friendly ^^**World Eaters^^** unit within 12\" of this model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-40c5-9ebd-6d42-2855-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
               }
             ]
           }
@@ -8073,7 +8101,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "If this unit made a charge move this turn, this unit’s melee attacks have +1 S.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [{"name": "Description", "$text": "If this unit made a charge move this turn, this unit's melee attacks have +1 S.", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntries": [
@@ -13078,7 +13106,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Damaged: 1-5 wounds remaining", "id": "4f1f-bd96-b397-ed0f", "hidden": false, "targetId": "d598-3042-05fc-28b2", "type": "profile"},
-          {"name": "Blessings of Khorne", "id": "c352-eafe-6b0c-e6fb", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "c352-eafe-6b0c-e6fb", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-4251-bd4f-f7ac-9487-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -13733,7 +13762,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "2c8b-8d5c-df4b-b080", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Blessings of Khorne", "id": "72f7-f1ea-ff67-9cf6", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "72f7-f1ea-ff67-9cf6", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-497c-f787-5a7e-1020-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -14398,7 +14428,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "1b9f-9c14-6f77-06c2", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Blessings of Khorne", "id": "aeb2-c779-2848-7e81", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "aeb2-c779-2848-7e81", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-04a0-269e-3bab-2c61-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -18236,7 +18267,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-e849-ce40-ee43-7623-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -18994,7 +19026,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "set", "value": "Super-heavy War Engine"}]
           },
-          {"name": "Terror of Khorne", "id": "64cb-456b-5a54-6770", "hidden": false, "targetId": "f2a2-c16a-bee4-e03d", "type": "profile"}
+          {"name": "Terror of Khorne", "id": "64cb-456b-5a54-6770", "hidden": false, "targetId": "f2a2-c16a-bee4-e03d", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-836c-f65b-6bcb-9663-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {

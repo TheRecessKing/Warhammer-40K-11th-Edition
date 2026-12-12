@@ -9037,7 +9037,8 @@
           },
           {"name": "Deep Strike", "id": "d22b-2e57-b257-c3ab", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Death Vision of Sanguinius", "id": "6a6d-a2ef-b326-5e86", "hidden": false, "targetId": "b276-0bcd-8baf-3c14", "type": "profile"},
-          {"name": "Combat Doctrines", "id": "3c0e-36f3-d131-aec6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
+          {"name": "Combat Doctrines", "id": "3c0e-36f3-d131-aec6", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "IMPERIUM", "id": "sm-kw-2574-a949-ae3f-58c2-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}
         ],
         "modifierGroups": [
           {

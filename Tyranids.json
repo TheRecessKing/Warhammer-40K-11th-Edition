@@ -1060,6 +1060,34 @@
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [{"name": "Description", "$text": "This model can be attached to the following unit:\n- **^^Tyrant Guard^^**", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-13f7-1a3-eff-7393-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
+          },
+          {
+            "name": "Malign Presence",
+            "id": "fp-ab-13f7-1a3-eff-7393-malign-presence",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -1262,7 +1290,8 @@
           },
           {"name": "Synapse", "id": "c52f-a31e-35e3-d878", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
           {"name": "Shadow in the Warp", "id": "b52f-37b8-c833-cbea", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
-          {"name": "Leader", "id": "c401-8a56-6c-d989", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "c401-8a56-6c-d989", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "SYNAPSE", "id": "fp-kw-b86a-b38a-380c-483d-synapse", "hidden": false, "targetId": "kw-synapse", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -7317,6 +7346,20 @@
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [{"name": "Description", "$text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**.", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Foul Spores",
+            "id": "fp-ab-b563-c6d3-d0e5-1b78-foul-spores",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While a friendly TYRANIDS unit is within 6\" of this unit, that unit is shrouded: While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -12190,7 +12233,8 @@
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
-          }
+          },
+          {"name": "SMOKE", "id": "fp-kw-b6ac-f091-a018-dab2-smoke", "hidden": false, "targetId": "kw-smoke", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -12369,7 +12413,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **TYRANIDS** unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly TYRANIDS unit makes a melee attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15696,7 +15740,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "HARVESTER", "id": "fp-kw-6a9b-8e2f-edac-fa2d-harvester", "hidden": false, "targetId": "kw-harvester", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -17117,6 +17162,34 @@
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [{"name": "Description", "$text": "This model can be attached to the following unit:\n- **^^Tyrant Guard^^**", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Onslaught",
+            "id": "fp-ab-3e96-8098-3401-77af-onslaught",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While a friendly TYRANIDS unit is within 6\" of this model, ranged weapons equipped by models in that unit have the [ASSAULT] and [LETHAL HITS] abilities.",
+                "typeId": "desc"
+              }
+            ]
+          },
+          {
+            "name": "Will of the Hive Mind",
+            "id": "fp-ab-3e96-8098-3401-77af-will-of-the-hive-mind",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Once per battle round, one model from your army with this ability can use it when a friendly TYRANIDS unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [

@@ -993,7 +993,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Space Wolves**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
+                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Adeptus Astartes**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17717,7 +17717,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly Space Wolves units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls.",
+                "$text": "Friendly Adeptus Astartes units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

@@ -7072,7 +7072,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a Dark Pact and does not fail the resulting **leadership roll**, if the result of that roll was 7+, you gain 1CP.",
+                "$text": "Each time this model's unit makes a Dark Pact and does not fail the resulting leadership roll, if the result of that roll was 7+, you gain 1CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7126,6 +7126,20 @@
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: CHAOS TERMINATOR SQUAD, CHOSEN", "typeId": "9b8f-694b-e5e-b573"}]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-76b4-a2c4-208e-ceb9-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -8461,7 +8475,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is within 3\" of a friendly ^^**Heretic Astartes Infantry^^** unit, this model has **Lone Operative**.",
+                "$text": "While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model has Lone Operative.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11423,6 +11437,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-e496-5a54-4cb2-4fc1-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -11950,7 +11978,8 @@
           {"name": "Dark Pacts", "id": "8500-31ac-62a2-29a8", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Leader", "id": "46ad-c129-5ed9-7d01", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Lord of Chaos", "id": "212c-24f1-8f4-68f3", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
-          {"name": "Deep Strike", "id": "9c6e-4893-75b5-b422", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "9c6e-4893-75b5-b422", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "CHAOS LORD", "id": "fp-kw-b206-250d-84aa-fc42-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -12156,6 +12185,20 @@
                 "name": "Description",
                 "$text": "Each time an attack is allocated to this model, halve the Damage characteristic of that attack.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-b206-250d-84aa-fc42-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
               }
             ]
           }
@@ -29874,7 +29917,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per unit): In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this unit's ranged attacks have **[INDIRECT FIRE]**.",
+                "$text": "Warp Rift Firepower (Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30159,7 +30202,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-a3ab-ed12-fa70-2042-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifiers": [
           {
@@ -33592,7 +33636,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Damaged: 1-5 wounds remaining", "id": "bf55-5b02-f4b5-a08a", "hidden": false, "targetId": "a23a-5616-4c0a-35b1", "type": "profile"},
-          {"name": "Dark Pacts", "id": "6c07-a763-2ab-852c", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "6c07-a763-2ab-852c", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-6de7-36d5-6015-7a51-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -34188,7 +34233,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "7b42-f243-e2ba-2d55", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Dark Pacts", "id": "2383-8da0-de7a-44c7", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "2383-8da0-de7a-44c7", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-279e-62d4-bff1-141-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -34848,7 +34894,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "7dd9-b50b-f8d6-4182", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Dark Pacts", "id": "861d-20d4-78de-73c2", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "861d-20d4-78de-73c2", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-3dfb-3b2a-94b-2fbe-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -35400,7 +35447,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Dark Pacts", "id": "abdd-3bdb-e177-11a9", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
-          {"name": "Damaged: 1-4 wounds remaining", "id": "cf21-21ba-8472-964b", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"}
+          {"name": "Damaged: 1-4 wounds remaining", "id": "cf21-21ba-8472-964b", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-e687-6d7a-bb28-dcaa-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -38374,7 +38422,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-e981-27ae-112f-aa9a-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -38760,7 +38809,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6+2"}]
           },
-          {"name": "Dark Pacts", "id": "8e63-5dec-267a-b76", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"}
+          {"name": "Dark Pacts", "id": "8e63-5dec-267a-b76", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-b27f-1c85-5e7f-4e7d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -57875,6 +57925,20 @@
                 "name": "Description",
                 "$text": "While this model is leading a unit, each time that unit Piles In or Consolidates, each model in that unit can move up to 6\" instead of up to 3\".",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-d880-9968-2ed9-5a21-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
               }
             ]
           }

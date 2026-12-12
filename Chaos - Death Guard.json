@@ -4592,6 +4592,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-4cb3-e6b6-4e82-23bf-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -5119,6 +5133,20 @@
                 "name": "Description",
                 "$text": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this ^^**Psyker^^** (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this ^^**Psyker^^** and roll one D6: on a 1, this ^^**Psyker^^**'s unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Eater Plague",
+            "id": "fp-ab-e6a4-7055-fd23-5123-eater-plague",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this PSYKER (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this PSYKER) and roll one D6: on a 1, this PSYKER's unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
+                "typeId": "desc"
               }
             ]
           }
@@ -7433,7 +7461,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+                "$text": "(Once per battle, per unit) When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed, unengaged, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13618,7 +13646,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all Afflicted enemy units, and more than 8\" horizontally away from any other enemy units.",
+                "$text": "In your Movement phase, each time this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all Afflicted enemy units, and more than 8\" horizontally away from all other enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17520,7 +17548,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "3f15-bbef-357d-2884", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Damaged: 1-4 wounds remaining", "id": "1cdb-80ac-1b6a-ad75", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"}
+          {"name": "Damaged: 1-4 wounds remaining", "id": "1cdb-80ac-1b6a-ad75", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-e58b-507a-937f-7abf-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -18235,7 +18264,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Damaged: 1-5 wounds remaining", "id": "ea5a-6f83-882-5a49", "hidden": false, "targetId": "9af1-f954-9e43-747f", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "f0dc-2c2e-4dcf-facc", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
+          {"name": "Nurgle's Gift (Aura)", "id": "f0dc-2c2e-4dcf-facc", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-89d-b0c0-6e19-f017-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -18816,7 +18846,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "3934-64aa-5d76-d120", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "4640-1e7-2aa2-14d6", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
+          {"name": "Nurgle's Gift (Aura)", "id": "4640-1e7-2aa2-14d6", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-9b58-210d-c12f-4d46-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -19395,7 +19426,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 wounds remaining", "id": "3af7-c17d-744a-d445", "hidden": false, "targetId": "d44e-2f5-cadf-9eb", "type": "profile"},
-          {"name": "Nurgle's Gift (Aura)", "id": "4561-b963-6b32-84b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
+          {"name": "Nurgle's Gift (Aura)", "id": "4561-b963-6b32-84b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-ab4e-466d-e9e8-89d5-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -20109,7 +20141,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-b899-92e2-693a-975f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -20596,7 +20629,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "Just after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly ^^**Death Guard**^^ unit that is within 6\" of this model, if that ^^**Death Guard**^^ unit is not within Engagement Range of one or more enemy unit, it can make a Normal move of up to 5\".",
+                "$text": "Just after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly DEATH GUARD unit that is within 6\" of this model, if that DEATH GUARD unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 5\".",
                 "typeId": "298e-f7c1-1edd-76f1"
               }
             ]
@@ -20624,7 +20657,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "In your opponent's Shooting phase, when a friendly ^^**Death Guard**^^ unit within 6\" of this model is selected as the target of an attack, this model can use this ability. If it does, after the attacking unit has finished making its attacks, that ^^**Death Guard**^^ unit can shoot as if it were your Shooting phase, but when resolving those attacks, worsen the BS characteristic of that attack by 1 and it can only target that enemy unit (and only if it is an eligible target).",
+                "$text": "In your opponent's Shooting phase, when a friendly DEATH GUARD unit within 6\" of this model is selected as the target of an attack, this model can use this ability. If it does, after the attacking unit has finished making its attacks, that DEATH GUARD unit can shoot as if it were your Shooting phase, but when resolving those attacks, worsen the BS characteristic of that attack by 1 and it can only target that enemy unit (and only if it is an eligible target).",
                 "typeId": "298e-f7c1-1edd-76f1"
               }
             ]
@@ -21122,7 +21155,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "6a79-f94e-50bc-d5b9", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Fortification", "id": "c8cc-26de-9020-d1c6", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"}
+          {"name": "Fortification", "id": "c8cc-26de-9020-d1c6", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-55c7-e5b8-9737-f58e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifiers": [
           {

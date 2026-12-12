@@ -5402,7 +5402,8 @@
           },
           {"name": "Deep Strike", "id": "b085-35f7-ae92-fdf6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Wrath of the Cursed Founding", "id": "46e1-d7c5-82c6-916f", "hidden": false, "targetId": "e1bb-5771-db23-4ef6", "type": "profile"},
-          {"name": "Combat Doctrines", "id": "0347-6bdd-b597-a1d1", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"}
+          {"name": "Combat Doctrines", "id": "0347-6bdd-b597-a1d1", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
+          {"name": "IMPERIUM", "id": "sm-kw-1259-ffa3-74f4-7320-imperium", "hidden": false, "targetId": "kw-imperium", "type": "category"}
         ],
         "modifierGroups": [
           {

@@ -2480,6 +2480,20 @@
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-49fd-a80d-8cc0-c76b-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -5314,7 +5328,9 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-e667-b37c-61c-4893-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
+          {"name": "NOBLE", "id": "fp-kw-e667-b37c-61c-4893-noble", "hidden": false, "targetId": "kw-noble", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6095,6 +6111,34 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-dbe5-257e-e2bd-1b40-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
+          },
+          {
+            "name": "Resurrection Orb",
+            "id": "fp-ab-dbe5-257e-e2bd-1b40-resurrection-orb",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
+                "typeId": "desc"
               }
             ]
           }
@@ -7496,7 +7540,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "- This unit has Stealth. \n- Melee attacks that target this unit have -1 to hit rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [{"name": "Description", "$text": "This unit has Stealth. Melee attacks that target this unit have -1 to hit rolls.", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
             "name": "Chronometron",
@@ -11874,7 +11918,8 @@
             "targetId": "ada6-bac1-ffe0-d6f7",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "8\""}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-14fa-6813-e51b-7942-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -13309,7 +13354,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do: \n- That advance move has no maximum distance. \n- This unit can move through all types of model (including enemy models and MONSTER/VEHICLE models). \n- After moving, this unit must be more than 8\" horizontally from all enemy units.",
+                "$text": "In your Movement phase, when this unit is selected to make an advance move, you can use this ability. If you do: That advance move has no maximum distance. This unit can move through all types of model (including enemy models and MONSTER/VEHICLE models). After moving, this unit must be more than 8\" horizontally from all enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14452,7 +14497,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s turn, if this unit is unengaged, you can use this ability. If you do: \n- Place this unit in strategic reserves. \n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
+                "$text": "At the end of your opponent's turn, if this unit is unengaged, you can use this ability. If you do: Place this unit in strategic reserves. This unit must make an ingress move in your next Movement phase (including in your first turn).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16223,7 +16268,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
           },
-          {"name": "Reanimation Protocols", "id": "58aa-6464-cbb0-7ba4", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
+          {"name": "Reanimation Protocols", "id": "58aa-6464-cbb0-7ba4", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-1ff-6384-ef1a-8297-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -16617,7 +16663,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Reanimation Protocols", "id": "1d21-a1b7-c74c-807a", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
+          {"name": "Reanimation Protocols", "id": "1d21-a1b7-c74c-807a", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-e046-8220-d8a2-1d19-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -18439,7 +18486,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Reanimation Protocols", "id": "6b4e-d07e-a11-31b0", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
+          {"name": "Reanimation Protocols", "id": "6b4e-d07e-a11-31b0", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-9928-da6-4e86-ec9f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -19467,7 +19515,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Deep Strike", "id": "34d3-4625-f6c4-7c1f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "34d3-4625-f6c4-7c1f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-256d-92cd-5d14-bbab-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -19948,7 +19997,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6+3"}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-5451-67b5-a66c-71d2-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -20375,7 +20425,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Deep Strike", "id": "b537-ec26-2a74-633f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "b537-ec26-2a74-633f", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-db10-2662-da6a-516e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -21223,7 +21274,8 @@
         "infoLinks": [
           {"name": "Detachment Rules", "id": "3ce7-e5be-130b-75c7", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
           {"name": "Reanimation Protocols", "id": "9e60-fb94-cb9a-c8ca", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "Fortification", "id": "13f4-aea5-8ad-cccd", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"}
+          {"name": "Fortification", "id": "13f4-aea5-8ad-cccd", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-919f-7076-c827-b844-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "profiles": [
           {
@@ -22862,7 +22914,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6+2"}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-fa11-cd65-fcf6-427c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -24362,6 +24415,34 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-2e4-afdd-efdd-c5c8-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
+          },
+          {
+            "name": "Resurrection Orb",
+            "id": "fp-ab-2e4-afdd-efdd-c5c8-resurrection-orb",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects: When a unit resurrects, that unit's Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn.",
+                "typeId": "desc"
               }
             ]
           }

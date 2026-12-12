@@ -1544,6 +1544,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-a67c-e2aa-41d7-e91e-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "rules": [
@@ -9124,7 +9138,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit is an Observer unit, until the end of the phase, each time a ranged attack is made by a model in a Guided unit that targets their Spotted unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                "$text": "Each time this unit is an Observer unit, until the end of the phase, each time a ranged attack is made by a model in a Guided unit that targets their Spotted unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10386,7 +10400,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack that targets a Spotted unit, you can re-roll the Hit roll.",
+                "$text": "Each time a model in this unit makes an attack that targets a Spotted unit, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10811,7 +10825,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack that targets their Spotted unit, improve the Ballistic Skill characteristic of that attack by 1 and that attack has the **[IGNORES COVER]** ability.",
+                "$text": "Each time a model in this unit makes an attack that targets their Spotted unit, improve the Ballistic Skill characteristic of that attack by 1 and that attack has the [IGNORES COVER] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11597,7 +11611,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "9\""}]
           },
-          {"name": "For The Greater Good", "id": "9054-e082-642-32a2", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "9054-e082-642-32a2", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-ad2-6549-8a19-d745-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -11972,6 +11987,7 @@
                 "type": "selectionEntry"
               }
             ],
+            "infoLinks": [{"name": "FRAME", "id": "fp-kw-fe61-6f7e-e7e8-f6ce-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
             "modifierGroups": [
               {
                 "comment": "Boarding Actions modifiers",
@@ -14394,7 +14410,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, when this unit is selected to shoot in your Shooting phase, select one ranged weapon equipped by this model. Until the end of the phase, that weapon has the **[DEVASTATING WOUNDS]** ability.",
+                "$text": "Once per battle, when this unit is selected to shoot in your Shooting phase, select one ranged weapon equipped by this model. Until the end of the phase, that weapon has the [DEVASTATING WOUNDS] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14682,7 +14698,8 @@
           },
           {"name": "Damaged: 1-5 Wounds Remaining", "id": "fb57-a3b8-30e-5325", "hidden": false, "targetId": "4f24-6581-c017-3daa", "type": "profile"},
           {"name": "Targeting Array", "id": "31ac-fe19-ecae-43cf", "hidden": false, "targetId": "6c1e-179e-a2dc-85d6", "type": "profile"},
-          {"name": "For The Greater Good", "id": "cb8e-c725-eb4f-d703", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "cb8e-c725-eb4f-d703", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-ca9-49ab-17c1-8556-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -15314,7 +15331,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Targeting Array", "id": "dcc8-afa7-e37a-5146", "hidden": false, "targetId": "6c1e-179e-a2dc-85d6", "type": "profile"},
-          {"name": "For The Greater Good", "id": "6439-495c-c439-e091", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "6439-495c-c439-e091", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-bfe0-2e9f-6f57-b48f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -15839,7 +15857,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "For The Greater Good", "id": "16ce-784f-e1ca-8b9", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "16ce-784f-e1ca-8b9", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-14f3-9aa6-21af-7fe3-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -16252,7 +16271,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "bb22-8d4e-a974-4e25", "hidden": false, "targetId": "2220-2459-9f07-490e", "type": "profile"},
-          {"name": "For The Greater Good", "id": "7b70-b340-c18e-a12c", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "7b70-b340-c18e-a12c", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-cac0-2569-67c8-f492-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -16743,7 +16763,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "b096-f2e9-178f-957e", "hidden": false, "targetId": "2220-2459-9f07-490e", "type": "profile"},
-          {"name": "For The Greater Good", "id": "ecb-a10b-7fbe-8752", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "ecb-a10b-7fbe-8752", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-8d6a-3409-52db-a8c-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -17236,7 +17257,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 20}]
           },
-          {"name": "Tidewall Cover", "id": "cb70-84fb-7cef-c4be", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
+          {"name": "Tidewall Cover", "id": "cb70-84fb-7cef-c4be", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-1d72-cdbd-796f-7c0d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifiers": [
           {
@@ -17396,7 +17418,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": 11}]
           },
           {"name": "Fortification", "id": "85ce-a14d-3f70-913a", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "Tidewall Cover", "id": "9c4f-f0ea-8b64-3f3c", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
+          {"name": "Tidewall Cover", "id": "9c4f-f0ea-8b64-3f3c", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-af7f-fc61-e9c0-6a7e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifiers": [
           {
@@ -17553,7 +17576,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Fortification", "id": "3e7f-60bf-7234-da32", "hidden": false, "targetId": "fa4e-5ac8-11a6-78d2", "type": "profile"},
-          {"name": "Tidewall Cover", "id": "9fdd-4bad-bd51-7e70", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"}
+          {"name": "Tidewall Cover", "id": "9fdd-4bad-bd51-7e70", "hidden": false, "targetId": "2050-72df-fd02-7085", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-e412-ea81-6767-9974-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifiers": [
           {
@@ -28566,7 +28590,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes a ranged attack that targets a **MONSTER** or **VEHICLE** unit, you can re-roll the Wound roll and you can re-roll the Damage roll.",
+                "$text": "Each time a model in this unit makes a ranged attack that targets a MONSTER or VEHICLE unit, you can re-roll the Wound roll and you can re-roll the Damage roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30781,6 +30805,20 @@
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n- **^^Kroot Carnivores^^**\n- **^^Kroot Farstalkers^^**",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-e9bc-7a6e-322c-87fd-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
               }
             ]
           }

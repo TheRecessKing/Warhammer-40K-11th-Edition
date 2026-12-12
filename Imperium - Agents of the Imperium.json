@@ -7863,6 +7863,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-264a-fc24-3a98-31dc-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -8872,6 +8886,20 @@
               {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
               {"name": "InSv", "$text": "5+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
+            ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-3e57-b15c-5580-1de1-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
             ]
           }
         ],
@@ -15120,7 +15148,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
           },
-          {"name": "Assigned Agents", "id": "217f-9451-6d02-633c", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"}
+          {"name": "Assigned Agents", "id": "217f-9451-6d02-633c", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
+          {"name": "FRAME", "id": "fp-kw-ede2-ae50-5f5b-cced-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -15763,7 +15792,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-cbbd-8e0a-fd90-fa0d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -17225,7 +17255,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-a5c9-2cb7-d874-8169-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -28066,7 +28097,10 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Leader", "id": "d899-ff9d-6071-010e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Leader", "id": "d899-ff9d-6071-010e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "CAPTAIN", "id": "fp-kw-cfa5-df26-a886-9975-captain", "hidden": false, "targetId": "kw-captain", "type": "category"}
+        ],
         "modifierGroups": [
           {
             "comment": "Crusade modifiers",

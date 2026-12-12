@@ -4140,6 +4140,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-1a56-706b-a8f1-631a-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -4498,6 +4512,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-3625-f9f1-122b-bf9d-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -4814,6 +4842,14 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Sanctuary",
+            "id": "fp-ab-7256-bb3a-3e79-31fe-sanctuary",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [{"name": "Description", "$text": "This unit has Stealth. Melee attacks that target this unit have -1 to hit rolls.", "typeId": "desc"}]
           }
         ],
         "selectionEntries": [
@@ -4940,7 +4976,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "e845-0ece-6a81-329b", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "e845-0ece-6a81-329b", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-512d-b972-911e-4cac-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -5318,7 +5355,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "a2e9-0e7e-dfc4-4336", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "a2e9-0e7e-dfc4-4336", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-4c63-cca-8d26-6330-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -5687,7 +5725,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "192f-628b-f5ca-9796", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "192f-628b-f5ca-9796", "hidden": false, "targetId": "e6a-44ad-c190-51c5", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-ada7-eb0b-c920-d77f-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6082,7 +6121,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-841f-98b-fbf3-c8ee-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -6453,7 +6493,8 @@
             "targetId": "13b2-6518-dab3-7ea1",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 2}]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-5ffd-f698-a1bb-fba7-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {

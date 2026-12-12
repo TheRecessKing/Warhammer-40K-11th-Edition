@@ -1031,6 +1031,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "fp-ab-2e6e-95a1-60ad-7b1c-tactical-leader",
+            "hidden": false,
+            "typeId": "abilities",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "desc"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9907,7 +9921,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "FRAME", "id": "fp-kw-9655-8367-7467-9e6e-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -11309,7 +11324,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Guerrilla Adepts", "id": "e0fd-0248-be8b-c981", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
-          {"name": "Firebase Control (Aura)", "id": "5c3a-3ec5-f1c9-0621", "hidden": false, "targetId": "d890-09df-9ccc-0d3b", "type": "profile"}
+          {"name": "Firebase Control (Aura)", "id": "5c3a-3ec5-f1c9-0621", "hidden": false, "targetId": "d890-09df-9ccc-0d3b", "type": "profile"},
+          {"name": "FRAME", "id": "fp-kw-a110-e538-4e85-159b-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}
         ],
         "modifierGroups": [
           {
@@ -12220,7 +12236,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6”.'",
+                "$text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13421,7 +13437,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when you target this unit with the **Fire Overwatch/Heroic Intervention** stratagem, you can use this ability. If you do, that use of that stratagem is ‑1 CP.",
+                "$text": "Once per battle round, when you target this unit with the Fire Overwatch/Heroic Intervention stratagem, you can use this ability. If you do, that use of that stratagem is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
