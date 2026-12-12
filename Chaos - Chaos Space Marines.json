@@ -52,7 +52,16 @@
         "name": "Chaos Lord in Terminator Armour",
         "id": "1b08-321d-6975-ff12",
         "hidden": false,
-        "infoLinks": [{"name": "CHAOS LORD", "id": "kw-1b08-321d-6975-ff12-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+        "infoLinks": [
+          {"name": "CHAOS LORD", "id": "kw-1b08-321d-6975-ff12-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-1b08-321d-6975-ff12-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Sorcerer", "id": "d7fa-6a01-3641-5e7b", "hidden": false},
       {"name": "Sorcerer in Terminator Armour", "id": "2934-fd7-ba59-ba9c", "hidden": false},
@@ -324,7 +333,16 @@
         "import": true,
         "targetId": "b206-250d-84aa-fc42",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "CHAOS LORD", "id": "kw-dcce-1991-7e0f-e98c-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+        "infoLinks": [
+          {"name": "CHAOS LORD", "id": "kw-dcce-1991-7e0f-e98c-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-dcce-1991-7e0f-e98c-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {
         "name": "Sorcerer",
@@ -6132,18 +6150,6 @@
             ]
           }
         ]
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -11981,7 +11987,16 @@
             "hidden": false,
             "primary": false,
             "targetId": "1b08-321d-6975-ff12",
-            "infoLinks": [{"name": "CHAOS LORD", "id": "kw-ada2-9408-d83d-6707-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+            "infoLinks": [
+              {"name": "CHAOS LORD", "id": "kw-ada2-9408-d83d-6707-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-ada2-9408-d83d-6707-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {"name": "Chaos Lord", "id": "9aa0-c43c-9aa8-ce1a", "hidden": false, "primary": false, "targetId": "544c-7152-ce3a-a85c"},
           {"name": "Leader", "id": "bfb4-ef84-c33b-8ef3", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
@@ -12251,7 +12266,16 @@
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
             ],
-            "infoLinks": [{"name": "CHAOS LORD", "id": "kw-aef8-9ea8-a7c8-e0fb-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"}]
+            "infoLinks": [
+              {"name": "CHAOS LORD", "id": "kw-aef8-9ea8-a7c8-e0fb-chaos-lord", "hidden": false, "targetId": "kw-chaos-lord", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-aef8-9ea8-a7c8-e0fb-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {
             "name": "Leader",

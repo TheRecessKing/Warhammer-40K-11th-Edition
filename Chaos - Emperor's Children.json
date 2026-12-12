@@ -45,7 +45,16 @@
         "name": "Fulgrim",
         "id": "2cd4-dec3-a94e-bca6",
         "hidden": false,
-        "infoLinks": [{"name": "MOBILE", "id": "kw-2cd4-dec3-a94e-bca6-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+        "infoLinks": [
+          {"name": "MOBILE", "id": "kw-2cd4-dec3-a94e-bca6-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-2cd4-dec3-a94e-bca6-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Lord Exultant", "id": "6264-8211-3a47-31d6", "hidden": false},
       {"name": "Lord Kakophonist", "id": "5c22-0807-79af-03da", "hidden": false},
@@ -187,7 +196,16 @@
         "import": true,
         "targetId": "1e0a-cf2b-6602-2a34",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "MOBILE", "id": "kw-fdfc-1d52-ab77-2605-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+        "infoLinks": [
+          {"name": "MOBILE", "id": "kw-fdfc-1d52-ab77-2605-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-fdfc-1d52-ab77-2605-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Lord Exultant", "id": "c2cc-c272-6138-673b", "hidden": false, "import": true, "targetId": "7b4c-dfe0-6a0a-304a", "type": "selectionEntry"},
       {"name": "Lord Kakophonist", "id": "3144-df82-3e22-2ab1", "hidden": false, "import": true, "targetId": "ee50-955a-0a81-41f1", "type": "selectionEntry"},
@@ -369,18 +387,6 @@
         "name": "Thrill Seekers",
         "id": "1674-23e6-eacf-9624",
         "description": "If your Army Faction is **^^Emperor's Children^^**, this unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back, but when doing so:\n- It cannot target a unit it was within Engagement Range of at the start of the turn\n- It cannot target a unit that was the target of another unit's charge or attack this phase.",
-        "hidden": false
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
         "hidden": false
       }
     ],
@@ -616,7 +622,16 @@
             "hidden": false,
             "primary": false,
             "targetId": "2cd4-dec3-a94e-bca6",
-            "infoLinks": [{"name": "MOBILE", "id": "kw-f340-214b-68bc-1063-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+            "infoLinks": [
+              {"name": "MOBILE", "id": "kw-f340-214b-68bc-1063-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-f340-214b-68bc-1063-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {"name": "Primarch", "id": "62a5-5c2b-e88a-d4bb", "hidden": false, "primary": false, "targetId": "6474-0ce3-6b5a-120c"},
           {"name": "Daemon", "id": "464d-5c71-519d-319a", "hidden": false, "primary": false, "targetId": "9c0e-7e25-4580-e439"},
@@ -725,7 +740,16 @@
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "130mm", "typeId": "nr-base-size"}
             ],
-            "infoLinks": [{"name": "MOBILE", "id": "kw-d681-b2d6-9e27-e7c0-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+            "infoLinks": [
+              {"name": "MOBILE", "id": "kw-d681-b2d6-9e27-e7c0-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-d681-b2d6-9e27-e7c0-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {
             "name": "Daemonic Poisons",

@@ -925,18 +925,6 @@
         "id": "1a7a-a079-15fb-f3d9",
         "description": "Units from your army with the For the Greater Good ability lose that ability and **^^T'au Empire^^** units from your army gain this one.\n\nEach time a model in this unit makes a ranged attack, it can ignore other models in this unit for the purposes of determining visibility. In addition, this unit is eligible to perform the Set Overwatch Tactical Manoeuvre in a turn in which it Advanced or Fell Back.",
         "hidden": false
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-        "hidden": false
       }
     ],
     "sharedSelectionEntries": [

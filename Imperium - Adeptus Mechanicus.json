@@ -42,7 +42,16 @@
         "name": "Belisarius Cawl",
         "id": "9106-4e44-7994-8859",
         "hidden": false,
-        "infoLinks": [{"name": "MOBILE", "id": "kw-9106-4e44-7994-8859-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+        "infoLinks": [
+          {"name": "MOBILE", "id": "kw-9106-4e44-7994-8859-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-9106-4e44-7994-8859-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Electro-Priests", "id": "439d-b5b7-5fcc-a665", "hidden": false},
       {"name": "Corpuscarii", "id": "ef9e-98c6-5b9f-37d8", "hidden": false},
@@ -204,7 +213,16 @@
         "import": true,
         "targetId": "1f1e-2989-4762-cf88",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "MOBILE", "id": "kw-cb05-4e43-6776-3c51-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+        "infoLinks": [
+          {"name": "MOBILE", "id": "kw-cb05-4e43-6776-3c51-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-cb05-4e43-6776-3c51-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {
         "name": "Corpuscarii Electro-Priests",
@@ -599,12 +617,6 @@
         "name": "Doctrina Imperatives",
         "id": "7a21-a958-e47d-5c0d",
         "description": "At the start of the battle round, you can select one of the Doctrina Imperatives below. Until the end of the battle round, that Doctrina Imperative is active for your army, and all units from your army that have the Doctrina Imperatives ability gain the relevant abilities shown below.\n\nPROTECTOR IMPERATIVE\n■ Ranged weapons equipped by models in this unit have the [HEAVY] ability.\n■ Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n■ Each time a melee attack targets this unit, if this unit has the ^^**Battleline**^^ keyword and/or it is within 6\" of one or more friendly **^^Adeptus Mechanicus Battleline**^^ units, subtract 1 from the Hit roll.\n\nCONQUEROR IMPERATIVE\n■ Ranged weapons equipped by models in this unit have the [ASSAULT] ability.\n■ Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n■ Each time a model in this unit makes an attack, if this unit has the **^^Battleline**^^ keyword and/or it is within 6\" of one or more friendly **^^Adeptus Mechanicus Battleline**^^ units, improve the Armour Penetration characteristic of that attack by 1.",
-        "hidden": false
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
         "hidden": false
       }
     ],
@@ -1722,7 +1734,16 @@
             "hidden": false,
             "primary": false,
             "targetId": "9106-4e44-7994-8859",
-            "infoLinks": [{"name": "MOBILE", "id": "kw-518b-cef6-2da8-e455-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+            "infoLinks": [
+              {"name": "MOBILE", "id": "kw-518b-cef6-2da8-e455-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-518b-cef6-2da8-e455-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {"name": "Epic Hero", "id": "c67c-7e09-59d1-1392", "hidden": false, "primary": true, "targetId": "4f3a-f0f7-6647-348d"},
           {"name": "Monster", "id": "b6c7-a87e-ccb1-ea32", "hidden": false, "primary": false, "targetId": "9693-cf84-fe69-37a9"},
@@ -1844,7 +1865,16 @@
               {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "105x70mm", "typeId": "nr-base-size"}
             ],
-            "infoLinks": [{"name": "MOBILE", "id": "kw-1f5d-20a5-f37c-7d5a-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"}]
+            "infoLinks": [
+              {"name": "MOBILE", "id": "kw-1f5d-20a5-f37c-7d5a-mobile", "hidden": false, "targetId": "kw-mobile", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-1f5d-20a5-f37c-7d5a-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
+            ]
           },
           {
             "name": "Canticles of the Omnissiah",

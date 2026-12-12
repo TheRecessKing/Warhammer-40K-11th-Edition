@@ -5490,18 +5490,6 @@
             "conditions": [{"childId": "1d6e-2579-8e7f-1ed4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-        "hidden": false
       }
     ],
     "sharedSelectionEntries": [

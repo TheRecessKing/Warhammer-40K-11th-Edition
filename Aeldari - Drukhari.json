@@ -154,20 +154,6 @@
       {"name": "Starfangs", "id": "4cb1-ad14-dc73-de3c", "hidden": false, "import": true, "targetId": "a074-87f8-810d-492a", "type": "selectionEntry"},
       {"name": "Archtormentor [Crucible]", "id": "799a-1c90-f232-68d0", "hidden": false, "import": true, "targetId": "62f8-6a75-5ffb-e83b", "type": "selectionEntry"},
       {"name": "Flesh Crafter [Crucible]", "id": "db0d-2274-9fd1-e3aa", "hidden": false, "import": true, "targetId": "b5a1-7e2b-7a1d-bbda", "type": "selectionEntry"}
-    ],
-    "sharedRules": [
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
-        "hidden": false
-      }
     ]
   }
 }

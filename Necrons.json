@@ -179,7 +179,14 @@
         "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "infoLinks": [
           {"name": "FRAME", "id": "kw-ee53-cc83-d667-ceb8-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-          {"name": "NOBLE", "id": "kw-ee53-cc83-d667-ceb8-noble", "hidden": false, "targetId": "kw-noble", "type": "category"}
+          {"name": "NOBLE", "id": "kw-ee53-cc83-d667-ceb8-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-ee53-cc83-d667-ceb8-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ],
         "modifiers": [
           {
@@ -1301,7 +1308,14 @@
         "type": "selectionEntry",
         "infoLinks": [
           {"name": "FRAME", "id": "kw-4946-825d-357-d831-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-          {"name": "NOBLE", "id": "kw-4946-825d-357-d831-noble", "hidden": false, "targetId": "kw-noble", "type": "category"}
+          {"name": "NOBLE", "id": "kw-4946-825d-357-d831-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-4946-825d-357-d831-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
         ]
       },
       {"name": "Overlord", "id": "4c4e-f077-670e-1de9", "hidden": false, "import": true, "targetId": "dbe5-257e-e2bd-1b40", "type": "selectionEntry"},
@@ -1936,18 +1950,6 @@
         "name": "Cosmic Distortion",
         "id": "9f16-c77e-568e-a88a",
         "description": "^^**Necrons Monster^^** units from your army have the following ability: \n\nDistortion Fields (Aura): While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1. \nAt the start of each phase, for each ^^**Necrons Monster^^** unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\".\n\nRestrictions\n\nWhen mustering your army, each ^^**Necrons Monster^^** unit from your army has the relevant Necrodermal Binding ability shown on the right, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
-        "hidden": false
-      },
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "rule-tactical-leader-11e",
-        "description": "Tactical Leader (Once per battle round, per army): When you target this unit with a core stratagem, that use is -1 CP.",
         "hidden": false
       }
     ],
@@ -5409,7 +5411,14 @@
             "targetId": "ee53-cc83-d667-ceb8",
             "infoLinks": [
               {"name": "FRAME", "id": "kw-e950-a1dd-6710-af68-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-              {"name": "NOBLE", "id": "kw-e950-a1dd-6710-af68-noble", "hidden": false, "targetId": "kw-noble", "type": "category"}
+              {"name": "NOBLE", "id": "kw-e950-a1dd-6710-af68-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-e950-a1dd-6710-af68-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
             ]
           },
           {"name": "Frame", "id": "b926-022f-d209-d2d7", "hidden": false, "primary": false, "targetId": "b927-8eeb-7cc3-8dec"},
@@ -5647,7 +5656,14 @@
             ],
             "infoLinks": [
               {"name": "FRAME", "id": "kw-27c2-cff5-9ce5-176d-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
-              {"name": "NOBLE", "id": "kw-27c2-cff5-9ce5-176d-noble", "hidden": false, "targetId": "kw-noble", "type": "category"}
+              {"name": "NOBLE", "id": "kw-27c2-cff5-9ce5-176d-noble", "hidden": false, "targetId": "kw-noble", "type": "category"},
+              {
+                "name": "Strategic Commander",
+                "id": "rlink-27c2-cff5-9ce5-176d-strategic-commander",
+                "hidden": false,
+                "targetId": "rule-strategic-commander-11e",
+                "type": "rule"
+              }
             ]
           },
           {

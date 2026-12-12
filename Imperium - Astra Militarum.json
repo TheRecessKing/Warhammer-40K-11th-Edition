@@ -568,7 +568,16 @@
         "import": true,
         "targetId": "5430-18e-d7b0-1d54",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-3b7d-b60f-4c12-3ab0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}],
+        "infoLinks": [
+          {"name": "FRAME", "id": "kw-3b7d-b60f-4c12-3ab0-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-3b7d-b60f-4c12-3ab0-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -1685,7 +1694,16 @@
         "import": true,
         "targetId": "78b6-f280-bba9-0594",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "FRAME", "id": "kw-c447-a6f6-2245-f7da-frame", "hidden": false, "targetId": "kw-frame", "type": "category"}]
+        "infoLinks": [
+          {"name": "FRAME", "id": "kw-c447-a6f6-2245-f7da-frame", "hidden": false, "targetId": "kw-frame", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-c447-a6f6-2245-f7da-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Ministorum Priest", "id": "1a39-2529-3722-60d3", "hidden": false, "import": true, "targetId": "ba72-7b05-33c9-a1c0", "type": "selectionEntry"},
       {"name": "Krieg Combat Engineers", "id": "6fd0-a0ae-a673-1b14", "hidden": false, "import": true, "targetId": "3e90-9359-2aaa-205e", "type": "selectionEntry"},
@@ -1768,20 +1786,21 @@
         "import": true,
         "targetId": "3962-1fa9-7088-aedd",
         "type": "selectionEntry",
-        "infoLinks": [{"name": "COMMISSAR", "id": "kw-1f33-61d2-bb9b-86a7-commissar", "hidden": false, "targetId": "kw-commissar", "type": "category"}]
+        "infoLinks": [
+          {"name": "COMMISSAR", "id": "kw-1f33-61d2-bb9b-86a7-commissar", "hidden": false, "targetId": "kw-commissar", "type": "category"},
+          {
+            "name": "Strategic Commander",
+            "id": "rlink-1f33-61d2-bb9b-86a7-strategic-commander",
+            "hidden": false,
+            "targetId": "rule-strategic-commander-11e",
+            "type": "rule"
+          }
+        ]
       },
       {"name": "Hippogriff AFV", "id": "7a39-89ff-6e36-f03c", "hidden": false, "import": true, "targetId": "b566-8903-3a36-62f1", "type": "selectionEntry"},
       {"name": "Centaur RSV", "id": "3a44-9eb0-d51d-6b46", "hidden": false, "import": true, "targetId": "c871-4769-71ed-c4b3", "type": "selectionEntry"},
       {"name": "Cadian Recon Squad", "id": "39a7-1ea5-9552-d4ba", "hidden": false, "import": true, "targetId": "05de-5701-33a0-b23d", "type": "selectionEntry"},
       {"name": "Ciaphas Cain [Legends]", "id": "ad2e-a4f4-6664-945e", "hidden": false, "import": true, "targetId": "4aa7-5845-84ad-2d7d", "type": "selectionEntry"}
-    ],
-    "sharedRules": [
-      {
-        "name": "Strategic Commander",
-        "id": "rule-strategic-commander-11e",
-        "description": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests. At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.",
-        "hidden": false
-      }
     ]
   }
 }
