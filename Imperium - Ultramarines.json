@@ -2032,8 +2032,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "c039-506a-fb2-647b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "961f-905-cd55-90c4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c039-506a-fb2-647b-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "961f-905-cd55-90c4-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "f32c-d56c-e1e2-1658", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -2066,8 +2066,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "2844-51b5-d5c8-1666", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "5520-adc2-ab5b-17e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "2844-51b5-d5c8-1666-fix3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "5520-adc2-ab5b-17e5-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "ce3c-1299-1e68-7f47", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -2100,8 +2100,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "f789-8840-c1a9-779c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "3500-ba4a-d378-c397", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "f789-8840-c1a9-779c-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "3500-ba4a-d378-c397-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "b222-e663-2bcf-318e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}

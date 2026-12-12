@@ -12,7 +12,14 @@
     "catalogueLinks": [
       {"name": "Library - Titans", "id": "99b7-e32-1d75-c795", "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
       {"name": "Imperium - Imperial Knights - Library", "id": "3076-508b-776-7a46", "importRootEntries": true, "targetId": "1b6d-dc06-5db9-c7d1", "type": "catalogue"},
-      {"name": "Imperium - Agents of the Imperium", "id": "9c38-61cc-ebb6-ed61", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"}
+      {"name": "Imperium - Agents of the Imperium", "id": "9c38-61cc-ebb6-ed61", "importRootEntries": true, "targetId": "b00-cd86-4b4c-97ba", "type": "catalogue"},
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-bdc0-c0d-72d7-87e2",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {

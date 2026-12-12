@@ -124,31 +124,31 @@
         "name": "Ulrik the Slayer",
         "id": "594a-6b8b-3a63-14c5",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Ragnar Blackmane",
         "id": "ff0e-8156-6e6b-8e60",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Krom Dragongaze",
         "id": "3658-9233-93cb-c8b",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Harald Deathwolf",
         "id": "2c46-1db8-f41b-29f2",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Canis Wolfborn",
         "id": "267e-fecd-6f5b-a1ea",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Wolf Guard Battle Leader in Terminator Armour",
@@ -229,7 +229,7 @@
         "name": "Lukas the Trickster",
         "id": "3e7d-6254-65cf-fe96",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Hounds of Morkai",
@@ -260,7 +260,7 @@
         "name": "Murderfang",
         "id": "593f-5be5-1f5c-fa2",
         "hidden": false,
-        "constraints": [{"id": "a3fa-f659-b61-d66b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "a3fa-f659-b61-d66b-fix7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Fenrisian Wolves",
@@ -6663,8 +6663,8 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "df4f-1ad7-87d6-627e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "4837-60db-a489-3150", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+          {"id": "df4f-1ad7-87d6-627e-fix8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "4837-60db-a489-3150-fix9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
         ],
         "infoLinks": [{"name": "Anti", "id": "fcbe-e56b-e170-b85e", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"}],
         "profiles": [
@@ -6694,8 +6694,8 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "df4f-1ad7-87d6-627e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "4837-60db-a489-3150", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+          {"id": "df4f-1ad7-87d6-627e-fix10", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "4837-60db-a489-3150-fix11", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
         ],
         "infoLinks": [
           {"name": "Hazardous", "id": "bcc5-bd39-81c1-8907", "hidden": false, "targetId": "8367-374c-f87-c627", "type": "rule"},
@@ -7059,7 +7059,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "b16-287-c3e2-b001", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "b16-287-c3e2-b001-fix12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Combi-weapon",
@@ -7122,7 +7122,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "b16-287-c3e2-b001", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "b16-287-c3e2-b001-fix13", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Plasma pistol",
@@ -7185,7 +7185,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "b16-287-c3e2-b001", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "b16-287-c3e2-b001-fix14", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Storm bolter",
@@ -7248,7 +7248,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "b16-287-c3e2-b001", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "b16-287-c3e2-b001-fix15", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {"name": "Heirloom weapon", "id": "29d3-e4fb-7123-8df6", "hidden": false, "import": true, "targetId": "d40e-e25e-d3c2-679c", "type": "selectionEntry"},
                   {
@@ -7310,7 +7310,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "b16-287-c3e2-b001", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "b16-287-c3e2-b001-fix16", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Bolt pistol",
@@ -8878,8 +8878,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "5ba-eb10-b61a-9c7e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d03a-65d-efac-3fba", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "5ba-eb10-b61a-9c7e-fix17", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d03a-65d-efac-3fba-fix18", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "5c4a-d0f6-6af2-3615", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -10211,7 +10211,7 @@
                 "sortIndex": 3,
                 "type": "model",
                 "categoryLinks": [{"name": "Mounted", "id": "e941-4f06-d287-0fdd", "hidden": false, "primary": false, "targetId": "14a0-40c9-2748-ae6e"}],
-                "constraints": [{"id": "7e7b-ed78-7dd1-6320", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "7e7b-ed78-7dd1-6320-fix19", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Wolf Guard Weapon",
@@ -10291,7 +10291,7 @@
                 "sortIndex": 1,
                 "type": "model",
                 "categoryLinks": [{"name": "Mounted", "id": "6e7b-8afd-d579-4d01", "hidden": false, "primary": false, "targetId": "14a0-40c9-2748-ae6e"}],
-                "constraints": [{"id": "7e7b-ed78-7dd1-6320", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "7e7b-ed78-7dd1-6320-fix20", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Wolf Guard Weapon",
@@ -11185,7 +11185,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa-fix21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {
                         "name": "Astartes Chainsword",
@@ -11235,7 +11235,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa-fix22", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Close combat weapon", "id": "505e-1954-260d-3b87", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                       {"name": "Flamer", "id": "144d-469c-289-851d", "hidden": false, "import": true, "targetId": "e550-b2bd-ee82-32a4", "type": "selectionEntry"}
@@ -11266,7 +11266,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa-fix23", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Close combat weapon", "id": "6e19-f5af-72fa-c0fe", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                       {"name": "Grav-gun", "id": "fc95-172f-eaf-2b9a", "hidden": false, "import": true, "targetId": "fb57-2fb2-60c1-79d0", "type": "selectionEntry"}
@@ -11297,7 +11297,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa-fix24", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Close combat weapon", "id": "9d4-9c62-84d8-f656", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                       {"name": "Plasma gun", "id": "2030-2f97-f61-64fd", "hidden": false, "import": true, "targetId": "6c84-62ea-477c-609c", "type": "selectionEntry"}
@@ -11328,7 +11328,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "5c4c-3800-3d1d-3cfa-fix25", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Close combat weapon", "id": "27b5-e654-1420-ce4c", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                       {
@@ -11896,7 +11896,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix26", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "4f67-29d3-550e-e35a", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -11971,7 +11971,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix27", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "98ca-a390-5e7-537e", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12015,8 +12015,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "c940-f666-80cb-2e97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d9d8-2aeb-94c0-4469", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c940-f666-80cb-2e97-fix28", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d8-2aeb-94c0-4469-fix29", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [
                       {"name": "Sustained Hits", "id": "e045-88ae-1f56-7405", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
@@ -12049,7 +12049,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix30", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "4ed7-7a3d-ef78-9445", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12093,8 +12093,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "c940-f666-80cb-2e97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d9d8-2aeb-94c0-4469", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c940-f666-80cb-2e97-fix31", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d8-2aeb-94c0-4469-fix32", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [
                       {"name": "Anti", "id": "1e3b-7af6-8bc7-a844", "hidden": false, "targetId": "4111-82e3-9444-e942", "type": "rule"},
@@ -12127,7 +12127,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix33", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "a0b1-7519-c3cd-d306", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12171,8 +12171,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "c940-f666-80cb-2e97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d9d8-2aeb-94c0-4469", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c940-f666-80cb-2e97-fix34", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d8-2aeb-94c0-4469-fix35", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [
                       {"name": "Blast", "id": "4f0b-a6f3-fe03-7c2f", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
@@ -12221,7 +12221,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "2e14-db95-ff37-2004", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12265,8 +12265,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "c940-f666-80cb-2e97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d9d8-2aeb-94c0-4469", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c940-f666-80cb-2e97-fix37", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d8-2aeb-94c0-4469-fix38", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [
                       {"name": "Blast", "id": "bc63-b25d-d226-2422", "hidden": false, "targetId": "6c1f-1cf7-ff25-c99e", "type": "rule"},
@@ -12316,7 +12316,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix39", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "95b3-c8d6-c9f1-d405", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12370,7 +12370,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4964-c717-d328-8504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
+                "constraints": [{"id": "4964-c717-d328-8504-fix40", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 5}],
                 "entryLinks": [
                   {"name": "Close combat weapon", "id": "fb3-5a69-947c-404f", "hidden": false, "import": true, "targetId": "c5c2-d76d-97ed-de16", "type": "selectionEntry"},
                   {
@@ -12415,8 +12415,8 @@
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "2e7a-d86c-ce38-f63a", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
                     "constraints": [
-                      {"id": "c940-f666-80cb-2e97", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "d9d8-2aeb-94c0-4469", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "c940-f666-80cb-2e97-fix41", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "d9d8-2aeb-94c0-4469-fix42", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [
                       {"name": "Ignores Cover", "id": "c510-66dc-d21b-1ebd", "hidden": false, "targetId": "4640-43e7-30b-215a", "type": "rule"},

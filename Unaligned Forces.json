@@ -1000,7 +1000,7 @@
             "name": "Weapons Array",
             "id": "b2f0-fef3-2b51-8edc",
             "hidden": false,
-            "constraints": [{"id": "ca20-66ee-5b18-35a4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "ca20-66ee-5b18-35a4-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {"name": "Comms antenna", "id": "9710-3051-3a09-af77", "hidden": false, "import": true, "targetId": "4985-9124-1e83-10f0", "type": "selectionEntry"},
               {"name": "Icarus lascannon", "id": "c049-f816-4822-920c", "hidden": false, "import": true, "targetId": "72e7-16-6f4c-ecbd", "type": "selectionEntry"},
@@ -3536,7 +3536,7 @@
             "name": "Weapons Array",
             "id": "44b8-6fae-e8ac-c347",
             "hidden": false,
-            "constraints": [{"id": "ca20-66ee-5b18-35a4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "ca20-66ee-5b18-35a4-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {"name": "Comms antenna", "id": "e8ef-45f3-f3c2-5c99", "hidden": false, "import": true, "targetId": "4985-9124-1e83-10f0", "type": "selectionEntry"},
               {"name": "Icarus lascannon", "id": "1999-209e-c01e-b74d", "hidden": false, "import": true, "targetId": "72e7-16-6f4c-ecbd", "type": "selectionEntry"},

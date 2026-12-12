@@ -590,7 +590,7 @@
           {"name": "Deathwing", "id": "377a-c9e9-a0ca-4486", "primary": false, "targetId": "e21f-8e64-c5d-7df0"},
           {"name": "Leader", "id": "7573-5b41-5de8-61c1", "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
-        "constraints": [{"id": "ff16-654c-9f5f-d392", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "constraints": [{"id": "ff16-654c-9f5f-d392-fix1", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
           {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -844,7 +844,7 @@
           {"name": "Leader", "id": "5071-1c3a-170e-9098", "primary": false, "targetId": "1556-9b56-fba6-4370"},
           {"name": "Explosives", "id": "435f-ad7b-3e57-33c4", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"}
         ],
-        "constraints": [{"id": "ff16-654c-9f5f-d392", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "constraints": [{"id": "ff16-654c-9f5f-d392-fix2", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [
           {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 120},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -4112,7 +4112,7 @@
                 "sortIndex": 3,
                 "type": "model",
                 "categoryLinks": [{"name": "Mounted", "id": "20e2-aee0-68ed-cc62", "hidden": false, "primary": false, "targetId": "14a0-40c9-2748-ae6e"}],
-                "constraints": [{"id": "d874-d20e-83a7-d9cf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "d874-d20e-83a7-d9cf-fix3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "entryLinks": [
                   {
                     "name": "Grenade Launcher",
@@ -4903,7 +4903,6 @@
         "hidden": false,
         "import": true,
         "page": 27,
-        "publicationId": "8b50-6bb0-b6bb-e187",
         "type": "unit",
         "categoryLinks": [
           {"name": "Infantry", "id": "3b46-b4cc-f4c-79e9", "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
@@ -5731,7 +5730,7 @@
             "import": true,
             "sortIndex": 2,
             "type": "upgrade",
-            "constraints": [{"id": "5205-c39e-9d54-22c7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "5205-c39e-9d54-22c7-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "profiles": [
               {
                 "name": "Watcher in the Dark",
@@ -5896,7 +5895,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "e2bf-50da-96d6-898b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}],
+                "constraints": [{"id": "e2bf-50da-96d6-898b-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}],
                 "entryLinks": [
                   {
                     "name": "Storm bolter",
@@ -5931,7 +5930,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "e2bf-50da-96d6-898b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "e2bf-50da-96d6-898b-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "infoLinks": [{"name": "Deathwing Terminator", "id": "e34d-1968-5a2c-bc01", "hidden": false, "targetId": "2081-666b-15c3-57cc", "type": "profile"}],
                 "modifiers": [
                   {

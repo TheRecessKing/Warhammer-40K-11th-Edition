@@ -12,7 +12,21 @@
     "catalogueLinks": [
       {"name": "Library - Titans", "id": "e771-d190-6840-8e9", "targetId": "7481-280e-b55e-7867", "type": "catalogue"},
       {"name": "Chaos - Daemons Library", "id": "f54f-b211-f992-f256", "importRootEntries": true, "targetId": "b45c-af22-788a-dfd6", "type": "catalogue"},
-      {"name": "Chaos - Chaos Knights Library", "id": "ba56-2301-e237-f162", "importRootEntries": true, "targetId": "8106-aad2-918a-9ac", "type": "catalogue"}
+      {"name": "Chaos - Chaos Knights Library", "id": "ba56-2301-e237-f162", "importRootEntries": true, "targetId": "8106-aad2-918a-9ac", "type": "catalogue"},
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-880c-c7e-4a43-a0c1",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
+      },
+      {
+        "name": "Library - Chaos Detachments",
+        "id": "link-lib-40k-v17-chaos-detachments-880c-c7e-4a43-a0c1",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-chaos-detachments",
+        "type": "catalogue"
+      }
     ],
     "entryLinks": [
       {

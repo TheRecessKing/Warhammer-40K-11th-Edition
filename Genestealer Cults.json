@@ -16834,8 +16834,8 @@
                     "id": "b755-8c54-5db9-14c4",
                     "hidden": false,
                     "constraints": [
-                      {"id": "7dde-9162-2bc-3e8f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "734e-c544-7487-7033", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "7dde-9162-2bc-3e8f-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "734e-c544-7487-7033-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {

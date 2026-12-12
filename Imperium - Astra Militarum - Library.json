@@ -11182,8 +11182,8 @@
             "import": true,
             "type": "model",
             "constraints": [
-              {"id": "ba06-2711-f6d2-8f98", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "cd67-d53c-9d7d-8532", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "ba06-2711-f6d2-8f98-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cd67-d53c-9d7d-8532-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
               {
@@ -11243,8 +11243,8 @@
             "import": true,
             "type": "model",
             "constraints": [
-              {"id": "ba06-2711-f6d2-8f98", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "cd67-d53c-9d7d-8532", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "ba06-2711-f6d2-8f98-fix3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cd67-d53c-9d7d-8532-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "infoLinks": [{"name": "Tanith Ghost", "id": "d4c9-6a51-e430-4afc", "hidden": false, "targetId": "f937-f1ab-f0df-a888", "type": "profile"}],
             "selectionEntries": [
@@ -11320,8 +11320,8 @@
             "import": true,
             "type": "model",
             "constraints": [
-              {"id": "ba06-2711-f6d2-8f98", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "cd67-d53c-9d7d-8532", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "ba06-2711-f6d2-8f98-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "cd67-d53c-9d7d-8532-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
               {
@@ -14140,8 +14140,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "809d-55df-9f0d-1516", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "1fb4-e99a-3c58-5cd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "809d-55df-9f0d-1516-fix7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "1fb4-e99a-3c58-5cd-fix8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [{"name": "Rapid Fire", "id": "612d-ec50-7e9c-93d4", "hidden": false, "targetId": "c5c8-8b58-b8b6-7786", "type": "rule"}],
                     "profiles": [
@@ -16708,7 +16708,7 @@
         ],
         "constraints": [
           {
-            "id": "f8b2-cb08-d8ba-d944",
+            "id": "f8b2-cb08-d8ba-d944-fix9",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -18788,7 +18788,7 @@
         ],
         "constraints": [
           {
-            "id": "acd1-da30-2656-832a",
+            "id": "acd1-da30-2656-832a-fix10",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -20835,8 +20835,8 @@
             "sortIndex": 4,
             "type": "model",
             "constraints": [
-              {"id": "a415-571a-2b39-1c9e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "b4d5-5f94-38ea-935a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "a415-571a-2b39-1c9e-fix11", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b4d5-5f94-38ea-935a-fix12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
               {
@@ -22457,7 +22457,7 @@
         ],
         "constraints": [
           {
-            "id": "f8b2-cb08-d8ba-d944",
+            "id": "f8b2-cb08-d8ba-d944-fix13",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -23134,7 +23134,7 @@
         ],
         "constraints": [
           {
-            "id": "f8b2-cb08-d8ba-d944",
+            "id": "f8b2-cb08-d8ba-d944-fix14",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -26511,8 +26511,8 @@
             "hidden": false,
             "sortIndex": 4,
             "constraints": [
-              {"id": "29ad-644e-62b2-12a6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4},
-              {"id": "4be5-dc8-4fbc-469b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}
+              {"id": "29ad-644e-62b2-12a6-fix15", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "4be5-dc8-4fbc-469b-fix16", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}
             ],
             "selectionEntries": [
               {
@@ -26993,7 +26993,7 @@
         ],
         "constraints": [
           {
-            "id": "f8b2-cb08-d8ba-d944",
+            "id": "f8b2-cb08-d8ba-d944-fix17",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -49362,8 +49362,8 @@
                 "type": "upgrade",
                 "categoryLinks": [{"name": "Melee Weapon", "id": "7b78-2269-8334-7221", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
                 "constraints": [
-                  {"id": "6476-bfe0-2a08-55af", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "2c4c-a6ff-3baa-21ab", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "6476-bfe0-2a08-55af-fix18", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2c4c-a6ff-3baa-21ab-fix19", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [{"name": "Weapon Upgrades", "id": "a8da-9a4f-66c8-d41b", "hidden": false, "import": true, "targetId": "7c41-04ac-762f-878c", "type": "selectionEntryGroup"}],
                 "profiles": [
@@ -49393,8 +49393,8 @@
                 "type": "upgrade",
                 "categoryLinks": [{"name": "Melee Weapon", "id": "8300-c5e3-19ae-0e62", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
                 "constraints": [
-                  {"id": "6476-bfe0-2a08-55af", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "2c4c-a6ff-3baa-21ab", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "6476-bfe0-2a08-55af-fix20", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2c4c-a6ff-3baa-21ab-fix21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [{"name": "Weapon Upgrades", "id": "1930-e80b-c349-9ce7", "hidden": false, "import": true, "targetId": "7c41-04ac-762f-878c", "type": "selectionEntryGroup"}],
                 "infoLinks": [{"name": "Extra Attacks", "id": "5788-8209-d04b-cc7e", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"}],
@@ -71371,7 +71371,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
-            "constraints": [{"id": "b113-604c-4bfa-1bfe", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "b113-604c-4bfa-1bfe-fix22", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {
                 "name": "Close combat weapon",
@@ -71416,7 +71416,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
-            "constraints": [{"id": "b113-604c-4bfa-1bfe", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "b113-604c-4bfa-1bfe-fix23", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {
                 "name": "Close combat weapon",
@@ -71461,7 +71461,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
-            "constraints": [{"id": "b113-604c-4bfa-1bfe", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "b113-604c-4bfa-1bfe-fix24", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {
                 "name": "Close combat weapon",

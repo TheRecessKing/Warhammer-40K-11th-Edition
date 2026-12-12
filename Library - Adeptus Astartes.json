@@ -56,7 +56,6 @@
         "id": "7c45-253c-015d-1598",
         "hidden": false,
         "page": 13,
-        "publicationId": "4115-3627-e608-39f6",
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
         "characteristics": [
@@ -116,13 +115,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "4+",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "4+", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Librarian (Psyker Level 1)",
@@ -130,13 +123,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model has the psychic abilities listed in the Psychic Abilities section (see left).",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model has the psychic abilities listed in the Psychic Abilities section (see left).", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Litany of Hate",
@@ -144,13 +131,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This unit's melee attacks have [LANCE]",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This unit's melee attacks have [LANCE]", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Psychic Hood",
@@ -158,13 +139,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This unit has Feel No Pain 4+ against psychic attacks.",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This unit has Feel No Pain 4+ against psychic attacks.", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Raise the Banner",
@@ -186,13 +161,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "is:entry parent:catalogue child:cost[value:>0]",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "is:entry parent:catalogue child:cost[value:>0]", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Strategic Acumen",
@@ -228,13 +197,7 @@
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE].",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE].", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
         "name": "Teleport Homer",
@@ -255,50 +218,17 @@
         "id": "0279-e618-e0e9-edce",
         "hidden": false,
         "page": 15,
-        "publicationId": "4115-3627-e608-39f6",
         "typeId": "c547-1836-d8a-ff4f",
         "typeName": "Unit",
         "characteristics": [
-          {
-            "name": "M",
-            "$text": "5\"",
-            "typeId": "e703-ecb6-5ce7-aec1"
-          },
-          {
-            "name": "T",
-            "$text": "6",
-            "typeId": "d29d-cf75-fc2d-34a4"
-          },
-          {
-            "name": "Sv",
-            "$text": "2+",
-            "typeId": "450-a17e-9d5e-29da"
-          },
-          {
-            "name": "W",
-            "$text": "3",
-            "typeId": "750a-a2ec-90d3-21fe"
-          },
-          {
-            "name": "LD",
-            "$text": "6+",
-            "typeId": "58d2-b879-49c7-43bc"
-          },
-          {
-            "name": "OC",
-            "$text": "1",
-            "typeId": "bef7-942a-1a23-59f8"
-          },
-          {
-            "name": "InSv",
-            "$text": "4+",
-            "typeId": "55a7-5b54-c60d-11dc"
-          },
-          {
-            "name": "Base",
-            "$text": "40mm",
-            "typeId": "nr-base-size"
-          }
+          {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+          {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+          {"name": "Sv", "$text": "2+", "typeId": "450-a17e-9d5e-29da"},
+          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+          {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
+          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
         ]
       },
       {
@@ -308,46 +238,14 @@
         "typeId": "c547-1836-d8a-ff4f",
         "typeName": "Unit",
         "characteristics": [
-          {
-            "name": "M",
-            "$text": "6\"",
-            "typeId": "e703-ecb6-5ce7-aec1"
-          },
-          {
-            "name": "T",
-            "$text": "5",
-            "typeId": "d29d-cf75-fc2d-34a4"
-          },
-          {
-            "name": "Sv",
-            "$text": "3+",
-            "typeId": "450-a17e-9d5e-29da"
-          },
-          {
-            "name": "W",
-            "$text": "2",
-            "typeId": "750a-a2ec-90d3-21fe"
-          },
-          {
-            "name": "LD",
-            "$text": "6+",
-            "typeId": "58d2-b879-49c7-43bc"
-          },
-          {
-            "name": "OC",
-            "$text": "2",
-            "typeId": "bef7-942a-1a23-59f8"
-          },
-          {
-            "name": "InSv",
-            "$text": "",
-            "typeId": "55a7-5b54-c60d-11dc"
-          },
-          {
-            "name": "Base",
-            "$text": "32mm",
-            "typeId": "nr-base-size"
-          }
+          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+          {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+          {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
         ]
       },
       {
@@ -355,50 +253,17 @@
         "id": "c336-e51b-0f41-98cb",
         "hidden": false,
         "page": 25,
-        "publicationId": "4115-3627-e608-39f6",
         "typeId": "c547-1836-d8a-ff4f",
         "typeName": "Unit",
         "characteristics": [
-          {
-            "name": "M",
-            "$text": "5\"",
-            "typeId": "e703-ecb6-5ce7-aec1"
-          },
-          {
-            "name": "T",
-            "$text": "6",
-            "typeId": "d29d-cf75-fc2d-34a4"
-          },
-          {
-            "name": "Sv",
-            "$text": "3+",
-            "typeId": "450-a17e-9d5e-29da"
-          },
-          {
-            "name": "W",
-            "$text": "3",
-            "typeId": "750a-a2ec-90d3-21fe"
-          },
-          {
-            "name": "LD",
-            "$text": "6+",
-            "typeId": "58d2-b879-49c7-43bc"
-          },
-          {
-            "name": "OC",
-            "$text": "1",
-            "typeId": "bef7-942a-1a23-59f8"
-          },
-          {
-            "name": "InSv",
-            "$text": "",
-            "typeId": "55a7-5b54-c60d-11dc"
-          },
-          {
-            "name": "Base",
-            "$text": "40mm",
-            "typeId": "nr-base-size"
-          }
+          {"name": "M", "$text": "5\"", "typeId": "e703-ecb6-5ce7-aec1"},
+          {"name": "T", "$text": "6", "typeId": "d29d-cf75-fc2d-34a4"},
+          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+          {"name": "W", "$text": "3", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+          {"name": "Base", "$text": "40mm", "typeId": "nr-base-size"}
         ]
       },
       {
@@ -406,50 +271,17 @@
         "id": "1c82-6e87-5266-8e7a",
         "hidden": false,
         "page": 27,
-        "publicationId": "4115-3627-e608-39f6",
         "typeId": "c547-1836-d8a-ff4f",
         "typeName": "Unit",
         "characteristics": [
-          {
-            "name": "M",
-            "$text": "8\"",
-            "typeId": "e703-ecb6-5ce7-aec1"
-          },
-          {
-            "name": "T",
-            "$text": "4",
-            "typeId": "d29d-cf75-fc2d-34a4"
-          },
-          {
-            "name": "Sv",
-            "$text": "3+",
-            "typeId": "450-a17e-9d5e-29da"
-          },
-          {
-            "name": "W",
-            "$text": "2",
-            "typeId": "750a-a2ec-90d3-21fe"
-          },
-          {
-            "name": "LD",
-            "$text": "6+",
-            "typeId": "58d2-b879-49c7-43bc"
-          },
-          {
-            "name": "OC",
-            "$text": "1",
-            "typeId": "bef7-942a-1a23-59f8"
-          },
-          {
-            "name": "InSv",
-            "$text": "",
-            "typeId": "55a7-5b54-c60d-11dc"
-          },
-          {
-            "name": "Base",
-            "$text": "32mm",
-            "typeId": "nr-base-size"
-          }
+          {"name": "M", "$text": "8\"", "typeId": "e703-ecb6-5ce7-aec1"},
+          {"name": "T", "$text": "4", "typeId": "d29d-cf75-fc2d-34a4"},
+          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+          {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+          {"name": "OC", "$text": "1", "typeId": "bef7-942a-1a23-59f8"},
+          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+          {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
         ]
       },
       {
@@ -457,50 +289,17 @@
         "id": "d3b8-4b8d-fd28-79b9",
         "hidden": false,
         "page": 23,
-        "publicationId": "4115-3627-e608-39f6",
         "typeId": "c547-1836-d8a-ff4f",
         "typeName": "Unit",
         "characteristics": [
-          {
-            "name": "M",
-            "$text": "6\"",
-            "typeId": "e703-ecb6-5ce7-aec1"
-          },
-          {
-            "name": "T",
-            "$text": "5",
-            "typeId": "d29d-cf75-fc2d-34a4"
-          },
-          {
-            "name": "Sv",
-            "$text": "3+",
-            "typeId": "450-a17e-9d5e-29da"
-          },
-          {
-            "name": "W",
-            "$text": "2",
-            "typeId": "750a-a2ec-90d3-21fe"
-          },
-          {
-            "name": "LD",
-            "$text": "6+",
-            "typeId": "58d2-b879-49c7-43bc"
-          },
-          {
-            "name": "OC",
-            "$text": "2",
-            "typeId": "bef7-942a-1a23-59f8"
-          },
-          {
-            "name": "InSv",
-            "$text": "",
-            "typeId": "55a7-5b54-c60d-11dc"
-          },
-          {
-            "name": "Base",
-            "$text": "32mm",
-            "typeId": "nr-base-size"
-          }
+          {"name": "M", "$text": "6\"", "typeId": "e703-ecb6-5ce7-aec1"},
+          {"name": "T", "$text": "5", "typeId": "d29d-cf75-fc2d-34a4"},
+          {"name": "Sv", "$text": "3+", "typeId": "450-a17e-9d5e-29da"},
+          {"name": "W", "$text": "2", "typeId": "750a-a2ec-90d3-21fe"},
+          {"name": "LD", "$text": "6+", "typeId": "58d2-b879-49c7-43bc"},
+          {"name": "OC", "$text": "2", "typeId": "bef7-942a-1a23-59f8"},
+          {"name": "InSv", "$text": "", "typeId": "55a7-5b54-c60d-11dc"},
+          {"name": "Base", "$text": "32mm", "typeId": "nr-base-size"}
         ]
       }
     ],
@@ -539,16 +338,7 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditions": [
-              {
-                "childId": "36d3-36bc-68dd-40ac",
-                "field": "selections",
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
-              }
-            ]
+            "conditions": [{"childId": "36d3-36bc-68dd-40ac", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
           }
         ]
       }

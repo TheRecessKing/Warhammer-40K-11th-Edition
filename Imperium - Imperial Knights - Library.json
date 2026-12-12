@@ -6594,8 +6594,8 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
-                          {"id": "e98d-4e77-4c80-1b60", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "7716-179f-af5c-bd9d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                          {"id": "e98d-4e77-4c80-1b60-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "7716-179f-af5c-bd9d-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "c956-75a1-ec3e-95cb", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -6626,8 +6626,8 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
-                          {"id": "e98d-4e77-4c80-1b60", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "7716-179f-af5c-bd9d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                          {"id": "e98d-4e77-4c80-1b60-fix3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "7716-179f-af5c-bd9d-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "3457-03c2-3bb8-89c3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -6667,8 +6667,8 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
-                          {"id": "e98d-4e77-4c80-1b60", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "7716-179f-af5c-bd9d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "e98d-4e77-4c80-1b60-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "7716-179f-af5c-bd9d-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                         ],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "63dd-500f-9dfb-5dbf", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -9659,8 +9659,8 @@
                 "type": "upgrade",
                 "categoryLinks": [{"name": "Ranged Weapon", "id": "2b5a-6518-a175-2838", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                 "constraints": [
-                  {"id": "d070-22fa-16f2-3be4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "5681-bc97-b3ae-f876", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "d070-22fa-16f2-3be4-fix7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "5681-bc97-b3ae-f876-fix8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "infoLinks": [{"name": "Devastating Wounds", "id": "df1a-76bf-1ddb-9acc", "hidden": false, "targetId": "be1e-ac8e-1e2c-3528", "type": "rule"}],
                 "profiles": [
@@ -10486,8 +10486,8 @@
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "8dc6-9d2a-0775-51ab", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
                     "constraints": [
-                      {"id": "453a-7403-92d6-e343", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
-                      {"id": "f9a0-734e-4f02-d969", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                      {"id": "453a-7403-92d6-e343-fix9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                      {"id": "f9a0-734e-4f02-d969-fix10", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
                     ],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "4495-accf-655e-2e3e", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -10522,7 +10522,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [{"id": "453a-7403-92d6-e343", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "453a-7403-92d6-e343-fix11", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "3e95-9fa5-b3f5-b6de", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -10552,7 +10552,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [{"id": "453a-7403-92d6-e343", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "453a-7403-92d6-e343-fix12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "58ef-aa86-a9f7-eee0", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -10635,8 +10635,8 @@
                         "type": "upgrade",
                         "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "3221-31e2-226c-2b23", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
                         "constraints": [
-                          {"id": "ab60-d256-4b88-4dab", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "61f7-b244-b947-d55f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                          {"id": "ab60-d256-4b88-4dab-fix13", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "61f7-b244-b947-d55f-fix14", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ],
                         "entryLinks": [
                           {"name": "Weapon Modifications", "id": "3547-b91d-bd96-5acb", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -12312,8 +12312,8 @@
         "id": "247e-c70a-2713-8c96",
         "defaultSelectionEntryId": "c5cb-313-ca18-f95e",
         "constraints": [
-          {"id": "101d-cbab-aaf6-246b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "40a9-3492-b8a5-8398", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+          {"id": "101d-cbab-aaf6-246b-fix15", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "40a9-3492-b8a5-8398-fix16", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
         ],
         "entryLinks": [
           {

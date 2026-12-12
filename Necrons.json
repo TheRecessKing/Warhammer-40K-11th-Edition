@@ -40,37 +40,37 @@
         "name": "Imotekh the Stormlord",
         "id": "b324-83ae-dd58-8f7c",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Anrakyr the Traveller",
         "id": "b8ad-2a93-ce18-9e25",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Vargard Obyron",
         "id": "3311-d741-5a07-847d",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Illuminor Szeras",
         "id": "f28-52c9-55c-7915",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix4", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Nemesor Zahndrekh",
         "id": "e59f-adae-9b57-2845",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Trazyn the Infinite",
         "id": "eb84-d629-d383-d465",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Royal Warden",
@@ -101,7 +101,7 @@
         "name": "Skorpekh Lord",
         "id": "9773-2011-fe82-ceea",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -126,7 +126,7 @@
         "name": "Lokhust Lord",
         "id": "cfb6-688d-2044-5011",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -151,7 +151,7 @@
         "name": "Lord",
         "id": "98c1-2caa-6883-c8dd",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -176,7 +176,7 @@
         "name": "Catacomb Command Barge",
         "id": "ee53-cc83-d667-ceb8",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix10", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -202,7 +202,7 @@
         "name": "Technomancer",
         "id": "9947-f17d-e63c-45b9",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix11", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -227,7 +227,7 @@
         "name": "Psychomancer",
         "id": "2f01-10af-20c2-c8db",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix12", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -252,7 +252,7 @@
         "name": "Plasmancer",
         "id": "bb03-a0dc-dc6d-241b",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix13", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -302,7 +302,7 @@
         "name": "Immortals",
         "id": "ed42-b203-25cf-a0dd",
         "hidden": false,
-        "constraints": [{"id": "5b4b-b1f9-af2b-a20", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
+        "constraints": [{"id": "5b4b-b1f9-af2b-a20-fix14", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
         "modifiers": [
           {
             "field": "5b4b-b1f9-af2b-a20",
@@ -327,7 +327,7 @@
         "name": "Reanimator",
         "id": "721c-7a0-a813-bafa",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix15", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -353,7 +353,7 @@
         "name": "Hexmark Destroyer",
         "id": "7b20-2f86-bd84-702",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix16", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -403,7 +403,7 @@
         "name": "Deathmarks",
         "id": "687d-6f40-369d-f336",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix17", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -428,7 +428,7 @@
         "name": "Flayed Ones",
         "id": "388d-6508-7135-c6a9",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix18", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -453,7 +453,7 @@
         "name": "Cryptothralls",
         "id": "fe62-becb-cbf6-8327",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix19", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -478,7 +478,7 @@
         "name": "Skorpekh Destroyers",
         "id": "97f2-7658-2cd-8f4b",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix20", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -503,25 +503,25 @@
         "name": "C'tan Shard of the Deceiver",
         "id": "db1d-15ca-2e24-298f",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix21", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "C'tan Shard of the Nightbringer",
         "id": "90cb-1f23-4f61-9c",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix22", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "C'tan Shard of the Void Dragon",
         "id": "5d26-dec8-79a9-91f",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix23", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {
         "name": "Transcendent C'tan",
         "id": "6f8b-d28b-62f8-b51f",
         "hidden": false,
-        "constraints": [{"id": "ecdd-2754-441c-8e52", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "ecdd-2754-441c-8e52-fix24", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "ecdd-2754-441c-8e52",
@@ -546,7 +546,7 @@
         "name": "Spyders",
         "id": "ba74-40ae-cbd2-649a",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix25", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -571,7 +571,7 @@
         "name": "Scarab Swarms",
         "id": "4be6-3c73-e30b-36a1",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix26", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -596,7 +596,7 @@
         "name": "Ophydian Destroyers",
         "id": "b504-b280-b7f2-37e",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix27", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -621,7 +621,7 @@
         "name": "Tomb Blades",
         "id": "4af6-f666-3fa0-e3d",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix28", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -646,7 +646,7 @@
         "name": "Triarch Praetorians",
         "id": "efd1-9381-2a42-9d2c",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix29", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -671,7 +671,7 @@
         "name": "Wraiths",
         "id": "a584-e2d5-6c07-afe",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix30", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -696,7 +696,7 @@
         "name": "Annihilation Barge",
         "id": "f733-8fad-fee2-2d31",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix31", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -721,7 +721,7 @@
         "name": "Doomsday Ark",
         "id": "7925-76e2-7700-68e4",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix32", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -746,7 +746,7 @@
         "name": "Lokhust Destroyers",
         "id": "55de-834b-6ae-ed50",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix33", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -771,7 +771,7 @@
         "name": "Lokhust Heavy Destroyers",
         "id": "587d-d85b-8af-f640",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix34", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -796,7 +796,7 @@
         "name": "Doomstalker",
         "id": "ff34-233e-9e4-344a",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix35", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -821,7 +821,7 @@
         "name": "Ghost Ark",
         "id": "6c94-8c39-5b8-f764",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix36", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 6}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -846,7 +846,7 @@
         "name": "Doom Scythe",
         "id": "85d5-b025-1dec-adf4",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix37", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -871,7 +871,7 @@
         "name": "Night Scythe",
         "id": "5bc7-9e20-85de-af17",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix38", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -896,7 +896,7 @@
         "name": "Obelisk",
         "id": "430f-7c5f-7c00-7e97",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix39", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -921,7 +921,7 @@
         "name": "Tesseract Vault",
         "id": "f6cb-6287-1d9d-ed48",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix40", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -946,7 +946,7 @@
         "name": "Monolith",
         "id": "e379-de-d272-104a",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix41", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -977,7 +977,7 @@
         "name": "Convergence of Dominion",
         "id": "d79f-457-30be-69b1",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix42", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1002,7 +1002,7 @@
         "name": "Tomb Stalker",
         "id": "2bab-a022-dfef-2d61",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix43", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1027,7 +1027,7 @@
         "name": "Tomb Sentinel",
         "id": "b1a6-e02e-a8ff-1c87",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix44", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1052,7 +1052,7 @@
         "name": "Acanthrites",
         "id": "6086-2a43-b9-ecc4",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix45", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1077,7 +1077,7 @@
         "name": "Tesseract Ark",
         "id": "6fdd-ca96-ef7-cb5f",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix46", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1102,7 +1102,7 @@
         "name": "Seraptek Heavy Construct",
         "id": "34d3-49c7-8658-2127",
         "hidden": false,
-        "constraints": [{"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "4363-bd37-61aa-e46c-fix47", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "4363-bd37-61aa-e46c",
@@ -1152,7 +1152,7 @@
         "name": "Sentry Pylon",
         "id": "8951-a7b6-7fde-10da",
         "hidden": false,
-        "constraints": [{"id": "2fc5-4efe-cb85-8d3f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "2fc5-4efe-cb85-8d3f-fix48", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "2fc5-4efe-cb85-8d3f",
@@ -1177,7 +1177,7 @@
         "name": "Night Shroud",
         "id": "3186-f3ec-ffe2-a794",
         "hidden": false,
-        "constraints": [{"id": "2fc5-4efe-cb85-8d3f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "2fc5-4efe-cb85-8d3f-fix49", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "2fc5-4efe-cb85-8d3f",
@@ -7236,7 +7236,7 @@
           {"name": "Support", "id": "37d5-57bf-9b15-fb2d", "hidden": false, "primary": false, "targetId": "7dcd-7f61-69a7-0294"}
         ],
         "constraints": [
-          {"id": "4363-bd37-61aa-e46c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "4363-bd37-61aa-e46c-fix50", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
           {"id": "ab96-b248-b187-597e", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
           {"id": "3f2f-28e5-0864-a2e4", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
           {"id": "4f6c-43e0-c8c5-a599", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0},
@@ -8339,7 +8339,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "7ea5-a13f-31a6-b292", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}],
+                "constraints": [{"id": "7ea5-a13f-31a6-b292-fix51", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}],
                 "entryLinks": [
                   {
                     "name": "Close combat weapon",
@@ -8415,7 +8415,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "7ea5-a13f-31a6-b292", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}],
+                "constraints": [{"id": "7ea5-a13f-31a6-b292-fix52", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 20}],
                 "entryLinks": [
                   {
                     "name": "Close combat weapon",
@@ -8446,8 +8446,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "292b-dc36-efa7-2228", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "ab0b-34c7-8bca-115", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "292b-dc36-efa7-2228-fix53", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "ab0b-34c7-8bca-115-fix54", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "entryLinks": [
                       {
@@ -9030,7 +9030,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4a36-6e4a-f404-6f36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "4a36-6e4a-f404-6f36-fix55", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "selectionEntries": [
                   {
                     "name": "Close combat weapon",
@@ -10231,7 +10231,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "f65d-9913-80af-c487", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "f65d-9913-80af-c487-fix56", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "profiles": [
                   {
                     "name": "Lychguard",
@@ -10269,7 +10269,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "constraints": [{"id": "de1d-308c-ee90-75fd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "constraints": [{"id": "de1d-308c-ee90-75fd-fix57", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "entryLinks": [
                           {
                             "name": "Weapon Modifications",
@@ -10342,7 +10342,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "constraints": [{"id": "de1d-308c-ee90-75fd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "constraints": [{"id": "de1d-308c-ee90-75fd-fix58", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "modifiers": [
                           {
                             "field": "error",
@@ -11028,7 +11028,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "2dd0-7f1e-cf43-99b5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "2dd0-7f1e-cf43-99b5-fix59", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "selectionEntries": [
                   {
                     "name": "Flayer claws",
@@ -11765,8 +11765,8 @@
                     "import": true,
                     "type": "model",
                     "constraints": [
-                      {"id": "6729-5a2d-b2de-6f83", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
-                      {"id": "40ac-ce47-35a7-10aa", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3}
+                      {"id": "6729-5a2d-b2de-6f83-fix60", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
+                      {"id": "40ac-ce47-35a7-10aa-fix61", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3}
                     ],
                     "selectionEntries": [
                       {
@@ -15577,7 +15577,7 @@
                         "hidden": false,
                         "import": true,
                         "type": "upgrade",
-                        "constraints": [{"id": "ce23-33d0-3f03-c231", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "constraints": [{"id": "ce23-33d0-3f03-c231-fix62", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "entryLinks": [
                           {
                             "name": "Weapon Modifications",
@@ -15954,7 +15954,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "73df-76e3-9cdd-7549", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "73df-76e3-9cdd-7549-fix63", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {"name": "Vicious claws", "id": "79d1-3684-332-d0d1", "hidden": false, "import": true, "targetId": "f702-9067-d0c3-4240", "type": "selectionEntry"},
                   {"name": "Particle caster", "id": "2f6b-3682-3cec-61d8", "hidden": false, "import": true, "targetId": "47d9-c7ea-bdff-7acc", "type": "selectionEntry"}
@@ -15966,7 +15966,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "73df-76e3-9cdd-7549", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "73df-76e3-9cdd-7549-fix64", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [{"name": "Vicious claws", "id": "e9b8-83a0-685-5fd6", "hidden": false, "import": true, "targetId": "f702-9067-d0c3-4240", "type": "selectionEntry"}]
               },
               {
@@ -15975,7 +15975,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "73df-76e3-9cdd-7549", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "73df-76e3-9cdd-7549-fix65", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [{"name": "Whip coils", "id": "c771-a0e2-ddab-b904", "hidden": false, "import": true, "targetId": "28a0-eb82-f9dc-5ac1", "type": "selectionEntry"}]
               },
               {
@@ -15984,7 +15984,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "73df-76e3-9cdd-7549", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "73df-76e3-9cdd-7549-fix66", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {"name": "Transdimensional beamer", "id": "63d4-dd78-719d-a394", "hidden": false, "import": true, "targetId": "9da4-7ea8-8392-bc3", "type": "selectionEntry"},
                   {"name": "Whip coils", "id": "c868-bc3a-244c-4e2c", "hidden": false, "import": true, "targetId": "28a0-eb82-f9dc-5ac1", "type": "selectionEntry"}
@@ -15996,7 +15996,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "73df-76e3-9cdd-7549", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "73df-76e3-9cdd-7549-fix67", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {"name": "Particle caster", "id": "2b-ef41-f239-cbf0", "hidden": false, "import": true, "targetId": "47d9-c7ea-bdff-7acc", "type": "selectionEntry"},
                   {"name": "Whip coils", "id": "2f74-a903-9eb8-17f6", "hidden": false, "import": true, "targetId": "28a0-eb82-f9dc-5ac1", "type": "selectionEntry"}
@@ -17833,7 +17833,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "7fde-ecf1-973d-5304", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "7fde-ecf1-973d-5304-fix68", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -17920,7 +17920,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "7fde-ecf1-973d-5304", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "7fde-ecf1-973d-5304-fix69", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -22725,8 +22725,8 @@
                         "type": "upgrade",
                         "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "38c3-dd80-4e3d-776b", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
                         "constraints": [
-                          {"id": "1eba-af02-2a1f-4a66", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "9b4b-e9f0-5243-af79", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "1eba-af02-2a1f-4a66-fix70", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "9b4b-e9f0-5243-af79-fix71", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                         ],
                         "entryLinks": [
                           {
@@ -22778,8 +22778,8 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
-                          {"id": "1eba-af02-2a1f-4a66", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                          {"id": "9b4b-e9f0-5243-af79", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+                          {"id": "1eba-af02-2a1f-4a66-fix72", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "9b4b-e9f0-5243-af79-fix73", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                         ],
                         "entryLinks": [
                           {
@@ -23257,8 +23257,8 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [
-                          {"id": "2082-f442-81e-bfd6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
-                          {"id": "b020-69e1-f9db-fa39", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
+                          {"id": "2082-f442-81e-bfd6-fix74", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2},
+                          {"id": "b020-69e1-f9db-fa39-fix75", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
                         ],
                         "entryLinks": [
                           {
@@ -24000,8 +24000,8 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "28ab-9cd-96a6-760", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "c328-da33-ddf5-e29f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+          {"id": "28ab-9cd-96a6-760-fix76", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "c328-da33-ddf5-e29f-fix77", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
         ],
         "profiles": [
           {

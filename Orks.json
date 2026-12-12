@@ -1548,7 +1548,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "7620-57f1-94b-e983", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "7620-57f1-94b-e983-fix1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "entryLinks": [
                   {
                     "name": "Thump Gun",
@@ -1632,7 +1632,7 @@
                 "type": "model",
                 "constraints": [
                   {"id": "34b2-d7ed-f76f-9247", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 8},
-                  {"id": "7620-57f1-94b-e983", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 18}
+                  {"id": "7620-57f1-94b-e983-fix2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 18}
                 ],
                 "entryLinks": [
                   {
@@ -5497,7 +5497,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "f738-7505-6d55-355", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "f738-7505-6d55-355-fix3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {
                         "name": "Big Shoota",
@@ -5565,7 +5565,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "model",
-                    "constraints": [{"id": "f738-7505-6d55-355", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "f738-7505-6d55-355-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {
                         "name": "Rokkit Launcha",
@@ -8234,7 +8234,7 @@
                 "type": "model",
                 "constraints": [
                   {"id": "4db5-2535-1397-3045", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6},
-                  {"id": "ac3b-1920-fb60-d9ec", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
+                  {"id": "ac3b-1920-fb60-d9ec-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2}
                 ],
                 "entryLinks": [
                   {
@@ -8327,7 +8327,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "4db5-2535-1397-3045", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "4db5-2535-1397-3045-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -8806,8 +8806,8 @@
                 "import": true,
                 "type": "model",
                 "constraints": [
-                  {"id": "9746-d15a-f9bb-22", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4},
-                  {"id": "c7a6-3390-d767-464c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}
+                  {"id": "9746-d15a-f9bb-22-fix7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4},
+                  {"id": "c7a6-3390-d767-464c-fix8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}
                 ],
                 "entryLinks": [
                   {
@@ -12203,7 +12203,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "8084-68b4-93ef-1f03", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}],
+                "constraints": [{"id": "8084-68b4-93ef-1f03-fix9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9}],
                 "entryLinks": [
                   {
                     "name": "Slugga",
@@ -12238,7 +12238,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "8084-68b4-93ef-1f03", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "8084-68b4-93ef-1f03-fix10", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "entryLinks": [
                   {
                     "name": "Kustom Shoota",
@@ -12286,7 +12286,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "8084-68b4-93ef-1f03", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "constraints": [{"id": "8084-68b4-93ef-1f03-fix11", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
                   {
                     "name": "Slugga",
@@ -12341,7 +12341,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "8084-68b4-93ef-1f03", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "constraints": [{"id": "8084-68b4-93ef-1f03-fix12", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
                   {
                     "name": "Burna",
@@ -12388,7 +12388,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "8084-68b4-93ef-1f03", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "constraints": [{"id": "8084-68b4-93ef-1f03-fix13", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
                   {
                     "name": "Rokkit Launcha",
@@ -13626,7 +13626,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "3112-7bdb-8445-68b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "3112-7bdb-8445-68b0-fix14", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Kustom Shoota",
@@ -13691,7 +13691,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "3112-7bdb-8445-68b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "3112-7bdb-8445-68b0-fix15", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Kombi-weapon",
@@ -13756,7 +13756,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "3112-7bdb-8445-68b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "3112-7bdb-8445-68b0-fix16", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Kombi-weapon",
@@ -13821,7 +13821,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "3112-7bdb-8445-68b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "3112-7bdb-8445-68b0-fix17", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "entryLinks": [
                   {
                     "name": "Kustom Shoota",
@@ -13885,7 +13885,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "3112-7bdb-8445-68b0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
+                "constraints": [{"id": "3112-7bdb-8445-68b0-fix18", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}],
                 "infoLinks": [{"name": "Meganob", "id": "599b-3675-3315-8eb0", "hidden": false, "targetId": "2e0c-1fd0-4196-708f", "type": "profile"}],
                 "modifierGroups": [
                   {
@@ -14716,7 +14716,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "411d-5d53-3ce7-6b31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "411d-5d53-3ce7-6b31-fix19", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
@@ -14805,7 +14805,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "411d-5d53-3ce7-6b31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "411d-5d53-3ce7-6b31-fix20", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
@@ -14895,7 +14895,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "411d-5d53-3ce7-6b31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "411d-5d53-3ce7-6b31-fix21", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
@@ -14988,7 +14988,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "411d-5d53-3ce7-6b31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "411d-5d53-3ce7-6b31-fix22", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "costs": [
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
@@ -16490,7 +16490,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "5654-21fe-abfe-5887", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "5654-21fe-abfe-5887-fix23", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Kustom Krumpa",
@@ -16530,7 +16530,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "5654-21fe-abfe-5887", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
+                "constraints": [{"id": "5654-21fe-abfe-5887-fix24", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 10}],
                 "entryLinks": [
                   {
                     "name": "Kustom Krumpa",
@@ -19568,8 +19568,8 @@
                 "import": true,
                 "type": "model",
                 "constraints": [
-                  {"id": "89f8-f609-3ecc-ed46", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9},
-                  {"id": "5fc7-bbe2-deac-fc6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4}
+                  {"id": "89f8-f609-3ecc-ed46-fix25", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 9},
+                  {"id": "5fc7-bbe2-deac-fc6-fix26", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 4}
                 ],
                 "entryLinks": [
                   {
@@ -23810,7 +23810,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "a591-99fb-921b-b2f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
+                "constraints": [{"id": "a591-99fb-921b-b2f8-fix27", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -23870,7 +23870,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "a591-99fb-921b-b2f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
+                "constraints": [{"id": "a591-99fb-921b-b2f8-fix28", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -23930,7 +23930,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "a591-99fb-921b-b2f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
+                "constraints": [{"id": "a591-99fb-921b-b2f8-fix29", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -23990,7 +23990,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "a591-99fb-921b-b2f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
+                "constraints": [{"id": "a591-99fb-921b-b2f8-fix30", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -24050,7 +24050,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "a591-99fb-921b-b2f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
+                "constraints": [{"id": "a591-99fb-921b-b2f8-fix31", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 8}],
                 "entryLinks": [
                   {
                     "name": "Totemic Presence upgrade",
@@ -24641,7 +24641,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [{"id": "57eb-54f3-8c8a-fee6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "57eb-54f3-8c8a-fee6-fix32", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "dae5-96c8-3a79-c75d", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -24672,7 +24672,7 @@
                     "import": true,
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Damage Dx Weapon", "id": "c718-fa5e-734c-5945", "hidden": false, "primary": false, "targetId": "4986-bf86-beb4-13ac"}],
-                    "constraints": [{"id": "57eb-54f3-8c8a-fee6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "57eb-54f3-8c8a-fee6-fix33", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "7810-8968-8075-0e92", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -24703,7 +24703,7 @@
                     "import": true,
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "ed0f-3967-e027-05a4", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
-                    "constraints": [{"id": "57eb-54f3-8c8a-fee6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "57eb-54f3-8c8a-fee6-fix34", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "44a7-dd28-dc72-3ca3", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -24750,7 +24750,7 @@
                     "import": true,
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Attacks Dx Weapon", "id": "7abc-de7b-0dc5-52a9", "hidden": false, "primary": false, "targetId": "e993-e086-6de1-12af"}],
-                    "constraints": [{"id": "57eb-54f3-8c8a-fee6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                    "constraints": [{"id": "57eb-54f3-8c8a-fee6-fix35", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "511a-55de-0dee-d0cb", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -27464,7 +27464,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "6346-4032-c6f9-abaf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "6346-4032-c6f9-abaf-fix36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "costs": [
                   {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
                   {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},

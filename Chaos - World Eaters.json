@@ -22092,7 +22092,6 @@
         "hidden": false,
         "import": true,
         "page": "7-8",
-        "publicationId": "e3ec-7a32-ae62-8727",
         "type": "model",
         "categoryLinks": [
           {"name": "Monster", "id": "33e8-d230-f29b-b8a0", "hidden": false, "primary": false, "targetId": "9693-cf84-fe69-37a9"},

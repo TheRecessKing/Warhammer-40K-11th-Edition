@@ -27,6 +27,13 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-wargear-support",
         "type": "catalogue"
+      },
+      {
+        "name": "Library - Imperium Detachments",
+        "id": "link-lib-40k-v17-imperium-detachments-46d8-abc8-ef3a-9f85",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-imperium-detachments",
+        "type": "catalogue"
       }
     ],
     "categoryEntries": [

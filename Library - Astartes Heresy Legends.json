@@ -53,7 +53,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix1",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -90,7 +90,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix2",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -127,7 +127,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix3",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -164,7 +164,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix4",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -201,7 +201,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix5",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -238,7 +238,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix6",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -275,7 +275,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix7",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -335,7 +335,7 @@
         "name": "Sicaran Arcus",
         "id": "9c51-4e01-bac0-7763",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -360,7 +360,7 @@
         "name": "Sicaran Venator",
         "id": "4f5-7a56-eb75-c9f5",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -385,7 +385,7 @@
         "name": "Sicaran Punisher",
         "id": "2850-d52-56db-75f9",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix10", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -410,7 +410,7 @@
         "name": "Sicaran Omega",
         "id": "3def-a3e5-91c0-68a9",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix11", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -437,7 +437,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix12",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -472,7 +472,7 @@
         "name": "Whirlwind Scorpius",
         "id": "d71a-cb33-26eb-9b49",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix13", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -499,7 +499,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix14",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -536,7 +536,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix15",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -573,7 +573,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix16",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -608,7 +608,7 @@
         "name": "Xiphon Interceptor",
         "id": "4ad9-c3f1-cf62-4585",
         "hidden": false,
-        "constraints": [{"id": "cc29-7dbb-997e-eaa8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
+        "constraints": [{"id": "cc29-7dbb-997e-eaa8-fix17", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "modifiers": [
           {
             "field": "cc29-7dbb-997e-eaa8",
@@ -635,7 +635,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix18",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -672,7 +672,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix19",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -709,7 +709,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix20",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -746,7 +746,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix21",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -783,7 +783,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix22",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -820,7 +820,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix23",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -857,7 +857,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix24",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -894,7 +894,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix25",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -931,7 +931,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix26",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -968,7 +968,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix27",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1005,7 +1005,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix28",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1042,7 +1042,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix29",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1079,7 +1079,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix30",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1116,7 +1116,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix31",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1153,7 +1153,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix32",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1190,7 +1190,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix33",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1227,7 +1227,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix34",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -1264,7 +1264,7 @@
         "hidden": false,
         "constraints": [
           {
-            "id": "2f15-a830-9a9e-a6c4",
+            "id": "2f15-a830-9a9e-a6c4-fix35",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -3197,7 +3197,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "7ed5-81aa-7f46-32ce",
+            "id": "7ed5-81aa-7f46-32ce-fix36",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -3208,7 +3208,7 @@
             "value": 1
           },
           {
-            "id": "b870-809-e0eb-7831",
+            "id": "b870-809-e0eb-7831-fix37",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -3774,7 +3774,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "c8f0-b8f5-1130-fbf2",
+                        "id": "c8f0-b8f5-1130-fbf2-fix38",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -3826,7 +3826,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "e422-19a5-cf40-daa5",
+                        "id": "e422-19a5-cf40-daa5-fix39",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -3878,7 +3878,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "e422-19a5-cf40-daa5",
+                        "id": "e422-19a5-cf40-daa5-fix40",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4113,7 +4113,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "ced8-8cf2-44d9-b930",
+                        "id": "ced8-8cf2-44d9-b930-fix41",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4181,7 +4181,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "ced8-8cf2-44d9-b930",
+                        "id": "ced8-8cf2-44d9-b930-fix42",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4479,7 +4479,7 @@
                     ],
                     "constraints": [
                       {
-                        "id": "333a-5bcd-2d62-3435",
+                        "id": "333a-5bcd-2d62-3435-fix43",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4531,7 +4531,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "333a-5bcd-2d62-3435",
+                        "id": "333a-5bcd-2d62-3435-fix44",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4583,7 +4583,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "333a-5bcd-2d62-3435",
+                        "id": "333a-5bcd-2d62-3435-fix45",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4715,7 +4715,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "333a-5bcd-2d62-3435",
+                        "id": "333a-5bcd-2d62-3435-fix46",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -4783,7 +4783,7 @@
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "ee50-86a-c150-4e3e",
+                            "id": "ee50-86a-c150-4e3e-fix47",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -4794,7 +4794,7 @@
                             "value": 1
                           },
                           {
-                            "id": "37a9-17af-204b-9a70",
+                            "id": "37a9-17af-204b-9a70-fix48",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -9159,7 +9159,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "7ed5-81aa-7f46-32ce",
+            "id": "7ed5-81aa-7f46-32ce-fix49",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -9170,7 +9170,7 @@
             "value": 1
           },
           {
-            "id": "b870-809-e0eb-7831",
+            "id": "b870-809-e0eb-7831-fix50",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -10489,7 +10489,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "7ed5-81aa-7f46-32ce",
+            "id": "7ed5-81aa-7f46-32ce-fix51",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -10500,7 +10500,7 @@
             "value": 1
           },
           {
-            "id": "b870-809-e0eb-7831",
+            "id": "b870-809-e0eb-7831-fix52",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -13217,8 +13217,8 @@
                 "defaultSelectionEntryId": "a42b-52d1-3756-746",
                 "hidden": false,
                 "constraints": [
-                  {"id": "3f40-3637-c398-fa93", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "287c-ecad-fbc-9695", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "3f40-3637-c398-fa93-fix53", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "287c-ecad-fbc-9695-fix54", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "selectionEntries": [
                   {
@@ -13871,7 +13871,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "constraints": [{"id": "ba4d-2189-20f3-e6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+                "constraints": [{"id": "ba4d-2189-20f3-e6-fix55", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
                 "entryLinks": [
                   {
                     "name": "Weapon Modifications",
@@ -13965,7 +13965,7 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "826e-89d0-8d3-3b97",
+                    "id": "826e-89d0-8d3-3b97-fix56",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -14019,7 +14019,7 @@
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "826e-89d0-8d3-3b97",
+                    "id": "826e-89d0-8d3-3b97-fix57",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -14352,8 +14352,8 @@
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
-                  {"id": "1327-f506-aa61-e90b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "7a0f-ba9-dafb-7403", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "1327-f506-aa61-e90b-fix58", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7a0f-ba9-dafb-7403-fix59", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
                   {

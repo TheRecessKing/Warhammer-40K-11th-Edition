@@ -34,6 +34,13 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-wargear-support",
         "type": "catalogue"
+      },
+      {
+        "name": "Library - Adeptus Astartes Detachments",
+        "id": "link-lib-40k-v17-astartes-detachments-c8da-e875-58f7-f6d6",
+        "importRootEntries": true,
+        "targetId": "lib-40k-v17-astartes-detachments",
+        "type": "catalogue"
       }
     ],
     "categoryEntries": [
@@ -7456,7 +7463,7 @@
         ],
         "constraints": [
           {
-            "id": "72f8-4773-718c-c82c",
+            "id": "72f8-4773-718c-c82c-fix1",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -7899,7 +7906,7 @@
         ],
         "constraints": [
           {
-            "id": "72f8-4773-718c-c82c",
+            "id": "72f8-4773-718c-c82c-fix2",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -8112,7 +8119,6 @@
         "collective": false,
         "hidden": false,
         "import": true,
-        "publicationId": "48fc-15aa-b307-9443",
         "type": "model",
         "categoryLinks": [
           {"name": "Faction: Heretic Astartes", "id": "f87b-4368-9578-3cc5", "hidden": false, "primary": false, "targetId": "1e42-dfae-cbdd-207d"},
@@ -8702,7 +8708,6 @@
         "collective": false,
         "hidden": false,
         "import": true,
-        "publicationId": "48fc-15aa-b307-9443",
         "type": "model",
         "categoryLinks": [
           {"name": "Faction: Heretic Astartes", "id": "c662-2884-b452-2f02", "hidden": false, "primary": false, "targetId": "1e42-dfae-cbdd-207d"},
@@ -8716,7 +8721,7 @@
         ],
         "constraints": [
           {
-            "id": "dcf-cb5-3e4-db74",
+            "id": "dcf-cb5-3e4-db74-fix3",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -11141,7 +11146,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix4",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -11880,7 +11885,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix5",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -12736,7 +12741,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix6",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -13374,7 +13379,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix7",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -13972,7 +13977,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix8",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -14884,7 +14889,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix9",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -15654,7 +15659,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix10",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -16382,7 +16387,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix11",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -17181,7 +17186,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix12",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -17779,7 +17784,7 @@
                     "categoryLinks": [{"name": "Melee Weapon", "id": "1a02-869e-0e22-cd55", "hidden": false, "primary": false, "targetId": "ccdd-3987-11ed-90cd"}],
                     "constraints": [
                       {
-                        "id": "753-bba8-4ba2-1a0e",
+                        "id": "753-bba8-4ba2-1a0e-fix13",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -17790,7 +17795,7 @@
                         "value": 1
                       },
                       {
-                        "id": "196e-a74c-a4cb-917f",
+                        "id": "196e-a74c-a4cb-917f-fix14",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -18773,7 +18778,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "5243-5d7f-b1ce-c738",
+                    "id": "5243-5d7f-b1ce-c738-fix15",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -18864,7 +18869,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "5243-5d7f-b1ce-c738",
+                    "id": "5243-5d7f-b1ce-c738-fix16",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -18955,7 +18960,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "5243-5d7f-b1ce-c738",
+                    "id": "5243-5d7f-b1ce-c738-fix17",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -19060,7 +19065,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "5243-5d7f-b1ce-c738",
+                    "id": "5243-5d7f-b1ce-c738-fix18",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -19401,7 +19406,7 @@
                         "categoryLinks": [{"name": "Ranged Weapon", "id": "5bbe-5ec2-a719-a485", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                         "constraints": [
                           {
-                            "id": "a5d8-984e-af7e-b5e6",
+                            "id": "a5d8-984e-af7e-b5e6-fix19",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -19446,7 +19451,7 @@
                         "categoryLinks": [{"name": "Ranged Weapon", "id": "423b-fcab-4a39-1298", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                         "constraints": [
                           {
-                            "id": "a5d8-984e-af7e-b5e6",
+                            "id": "a5d8-984e-af7e-b5e6-fix20",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -19492,7 +19497,7 @@
                         ],
                         "constraints": [
                           {
-                            "id": "a5d8-984e-af7e-b5e6",
+                            "id": "a5d8-984e-af7e-b5e6-fix21",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -19553,7 +19558,7 @@
                         "categoryLinks": [{"name": "Ranged Weapon", "id": "b543-787a-cccd-3044", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                         "constraints": [
                           {
-                            "id": "a5d8-984e-af7e-b5e6",
+                            "id": "a5d8-984e-af7e-b5e6-fix22",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -19662,7 +19667,7 @@
         "categoryLinks": [{"name": "Ranged Weapon", "id": "178d-93a4-f6fc-66a6", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
         "constraints": [
           {
-            "id": "f453-98ce-b288-6874",
+            "id": "f453-98ce-b288-6874-fix23",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -19853,7 +19858,7 @@
         ],
         "constraints": [
           {
-            "id": "49b6-620e-5a9-f6a9",
+            "id": "49b6-620e-5a9-f6a9-fix24",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -19888,7 +19893,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix25",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -20842,7 +20847,7 @@
             "type": "model",
             "constraints": [
               {
-                "id": "b8d2-52b6-d66f-55ca",
+                "id": "b8d2-52b6-d66f-55ca-fix26",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": false,
@@ -20853,7 +20858,7 @@
                 "value": 5
               },
               {
-                "id": "9ce3-b478-d794-faff",
+                "id": "9ce3-b478-d794-faff-fix27",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": false,
@@ -21377,7 +21382,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "7c07-2aef-7d04-f7a6",
+                    "id": "7c07-2aef-7d04-f7a6-fix28",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -21515,7 +21520,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "7c07-2aef-7d04-f7a6",
+                    "id": "7c07-2aef-7d04-f7a6-fix29",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -21874,7 +21879,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "7c07-2aef-7d04-f7a6",
+                    "id": "7c07-2aef-7d04-f7a6-fix30",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -22208,7 +22213,7 @@
         "categoryLinks": [{"name": "Ranged Weapon", "id": "5632-55e6-3d2c-bba3", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
         "constraints": [
           {
-            "id": "378b-8673-118-8dd3",
+            "id": "378b-8673-118-8dd3-fix31",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -22343,7 +22348,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "b51d-11cf-234a-514d",
+            "id": "b51d-11cf-234a-514d-fix32",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -22393,7 +22398,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "b51d-11cf-234a-514d",
+            "id": "b51d-11cf-234a-514d-fix33",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -23503,7 +23508,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix34",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -23841,7 +23846,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "1da0-52d9-14aa-ad0f",
+                    "id": "1da0-52d9-14aa-ad0f-fix35",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24114,7 +24119,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "f8c1-dae3-1d27-534e",
+                    "id": "f8c1-dae3-1d27-534e-fix36",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24194,7 +24199,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "f8c1-dae3-1d27-534e",
+                    "id": "f8c1-dae3-1d27-534e-fix37",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24285,7 +24290,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "f8c1-dae3-1d27-534e",
+                    "id": "f8c1-dae3-1d27-534e-fix38",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24376,7 +24381,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "f8c1-dae3-1d27-534e",
+                    "id": "f8c1-dae3-1d27-534e-fix39",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24456,7 +24461,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "f8c1-dae3-1d27-534e",
+                    "id": "f8c1-dae3-1d27-534e-fix40",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -24822,7 +24827,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "b51d-11cf-234a-514d",
+            "id": "b51d-11cf-234a-514d-fix41",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -24879,7 +24884,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix42",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -25284,7 +25289,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix43",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -25939,7 +25944,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "1787-d5a3-908c-cf33",
+                    "id": "1787-d5a3-908c-cf33-fix44",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -26187,7 +26192,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "ab7d-8311-2a47-f47a",
+                        "id": "ab7d-8311-2a47-f47a-fix45",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -26312,7 +26317,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "ab7d-8311-2a47-f47a",
+                        "id": "ab7d-8311-2a47-f47a-fix46",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -26437,7 +26442,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "ab7d-8311-2a47-f47a",
+                        "id": "ab7d-8311-2a47-f47a-fix47",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -26601,7 +26606,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "27e6-c3ae-6a1-4fa3",
+            "id": "27e6-c3ae-6a1-4fa3-fix48",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -26650,7 +26655,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix49",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -27761,7 +27766,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "1af7-f158-bcfa-2bb9",
+                        "id": "1af7-f158-bcfa-2bb9-fix50",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -27996,7 +28001,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "68ef-111e-4c5b-a3ce",
+            "id": "68ef-111e-4c5b-a3ce-fix51",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
@@ -28029,7 +28034,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix52",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -28574,7 +28579,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix53",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -29124,7 +29129,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "91c9-73e1-7446-6613",
+                    "id": "91c9-73e1-7446-6613-fix54",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -29213,7 +29218,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "91c9-73e1-7446-6613",
+                    "id": "91c9-73e1-7446-6613-fix55",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -29301,7 +29306,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "91c9-73e1-7446-6613",
+                    "id": "91c9-73e1-7446-6613-fix56",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -29410,7 +29415,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "91c9-73e1-7446-6613",
+                    "id": "91c9-73e1-7446-6613-fix57",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -29498,7 +29503,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "91c9-73e1-7446-6613",
+                    "id": "91c9-73e1-7446-6613-fix58",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -29598,7 +29603,7 @@
         ],
         "constraints": [
           {
-            "id": "a96f-7d09-98d-ad72",
+            "id": "a96f-7d09-98d-ad72-fix59",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -31102,7 +31107,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "7ff8-c780-7484-9144",
+                    "id": "7ff8-c780-7484-9144-fix60",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -31235,7 +31240,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "9f22-2d4d-8e89-bfe5",
+                        "id": "9f22-2d4d-8e89-bfe5-fix61",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -31304,7 +31309,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "9f22-2d4d-8e89-bfe5",
+                        "id": "9f22-2d4d-8e89-bfe5-fix62",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -31435,7 +31440,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "9f22-2d4d-8e89-bfe5",
+                        "id": "9f22-2d4d-8e89-bfe5-fix63",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -31496,7 +31501,7 @@
                         ],
                         "constraints": [
                           {
-                            "id": "c7e7-dfe2-b832-dd0",
+                            "id": "c7e7-dfe2-b832-dd0-fix64",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31507,7 +31512,7 @@
                             "value": 1
                           },
                           {
-                            "id": "1444-e36d-9515-b43d",
+                            "id": "1444-e36d-9515-b43d-fix65",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31550,7 +31555,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "9f22-2d4d-8e89-bfe5",
+                        "id": "9f22-2d4d-8e89-bfe5-fix66",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -31608,7 +31613,7 @@
                         "categoryLinks": [{"name": "Ranged Weapon", "id": "5581-8149-6a50-52fd", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                         "constraints": [
                           {
-                            "id": "c7e7-dfe2-b832-dd0",
+                            "id": "c7e7-dfe2-b832-dd0-fix67",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31619,7 +31624,7 @@
                             "value": 1
                           },
                           {
-                            "id": "1444-e36d-9515-b43d",
+                            "id": "1444-e36d-9515-b43d-fix68",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31665,7 +31670,7 @@
                     "type": "model",
                     "constraints": [
                       {
-                        "id": "9f22-2d4d-8e89-bfe5",
+                        "id": "9f22-2d4d-8e89-bfe5-fix69",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -31723,7 +31728,7 @@
                         "categoryLinks": [{"name": "Ranged Weapon", "id": "62ba-a79f-2df3-696c", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                         "constraints": [
                           {
-                            "id": "c7e7-dfe2-b832-dd0",
+                            "id": "c7e7-dfe2-b832-dd0-fix70",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31734,7 +31739,7 @@
                             "value": 1
                           },
                           {
-                            "id": "1444-e36d-9515-b43d",
+                            "id": "1444-e36d-9515-b43d-fix71",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -31853,7 +31858,7 @@
         ],
         "constraints": [
           {
-            "id": "307a-7647-5d70-527c",
+            "id": "307a-7647-5d70-527c-fix72",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -32253,7 +32258,7 @@
                     "categoryLinks": [{"name": "Ranged Weapon", "id": "7bb0-1023-d4b9-a5d8", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                     "constraints": [
                       {
-                        "id": "1444-e36d-9515-b43d",
+                        "id": "1444-e36d-9515-b43d-fix73",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32557,7 +32562,7 @@
                     "categoryLinks": [{"name": "Ranged Weapon", "id": "9ed0-631d-03b5-f656", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                     "constraints": [
                       {
-                        "id": "2cd7-11f2-8d7d-8836",
+                        "id": "2cd7-11f2-8d7d-8836-fix74",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32568,7 +32573,7 @@
                         "value": 1
                       },
                       {
-                        "id": "392a-4bb9-2824-b1a4",
+                        "id": "392a-4bb9-2824-b1a4-fix75",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32611,7 +32616,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "5963-1b33-eac4-c6c1",
+                    "id": "5963-1b33-eac4-c6c1-fix76",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -32639,7 +32644,7 @@
                     ],
                     "constraints": [
                       {
-                        "id": "9015-3582-2846-16ef",
+                        "id": "9015-3582-2846-16ef-fix77",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32650,7 +32655,7 @@
                         "value": 1
                       },
                       {
-                        "id": "22f8-a425-a984-6907",
+                        "id": "22f8-a425-a984-6907-fix78",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32711,7 +32716,7 @@
                     "categoryLinks": [{"name": "Ranged Weapon", "id": "2ee6-2de8-d5e4-4f19", "hidden": false, "primary": false, "targetId": "eeda-8544-a2f3-3fab"}],
                     "constraints": [
                       {
-                        "id": "2cd7-11f2-8d7d-8836",
+                        "id": "2cd7-11f2-8d7d-8836-fix79",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32722,7 +32727,7 @@
                         "value": 1
                       },
                       {
-                        "id": "392a-4bb9-2824-b1a4",
+                        "id": "392a-4bb9-2824-b1a4-fix80",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -32942,7 +32947,7 @@
         ],
         "constraints": [
           {
-            "id": "274a-8439-7dcc-4121",
+            "id": "274a-8439-7dcc-4121-fix81",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -40532,7 +40537,7 @@
         ],
         "constraints": [
           {
-            "id": "4c74-f13c-d125-ee54",
+            "id": "4c74-f13c-d125-ee54-fix82",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -41378,7 +41383,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "cf37-1e57-b2e1-8d33",
+                    "id": "cf37-1e57-b2e1-8d33-fix83",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -41405,7 +41410,7 @@
                     ],
                     "constraints": [
                       {
-                        "id": "d0ca-fa70-b675-5f88",
+                        "id": "d0ca-fa70-b675-5f88-fix84",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41416,7 +41421,7 @@
                         "value": 1
                       },
                       {
-                        "id": "3b6b-57f7-da0e-b661",
+                        "id": "3b6b-57f7-da0e-b661-fix85",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41460,7 +41465,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "1f83-45f0-7518-f62b",
+                        "id": "1f83-45f0-7518-f62b-fix86",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41471,7 +41476,7 @@
                         "value": 1
                       },
                       {
-                        "id": "3f6d-723d-b3ec-7eee",
+                        "id": "3f6d-723d-b3ec-7eee-fix87",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41535,7 +41540,7 @@
                     "type": "upgrade",
                     "constraints": [
                       {
-                        "id": "1f83-45f0-7518-f62b",
+                        "id": "1f83-45f0-7518-f62b-fix88",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41546,7 +41551,7 @@
                         "value": 1
                       },
                       {
-                        "id": "3f6d-723d-b3ec-7eee",
+                        "id": "3f6d-723d-b3ec-7eee-fix89",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -46759,7 +46764,7 @@
           {"name": "Leader", "id": "199a-6031-01a8-9918", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [
-          {"id": "1e72-ed41-b9bb-a9e3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "1e72-ed41-b9bb-a9e3-fix90", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
           {"id": "8457-dcd0-3c92-b54a", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
           {"id": "f9f1-a667-b502-08fe", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
           {"id": "471e-0458-bad9-3908", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
@@ -47668,7 +47673,7 @@
           {"name": "Leader", "id": "fc70-f363-7d90-878f", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [
-          {"id": "1e72-ed41-b9bb-a9e3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "1e72-ed41-b9bb-a9e3-fix91", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
           {"id": "be25-e13b-8ba7-cc9a", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
           {"id": "809f-60e3-39be-7a4d", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
           {"id": "b30a-d56d-c8a7-89a5", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
@@ -48623,7 +48628,7 @@
           {"name": "Leader", "id": "d4fb-91f4-73ee-a570", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [
-          {"id": "1e72-ed41-b9bb-a9e3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "1e72-ed41-b9bb-a9e3-fix92", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
           {"id": "7b8f-4231-4a87-108a", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
           {"id": "aa09-1cf0-0d73-fb92", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
           {"id": "edd7-4f01-084e-cb28", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
@@ -49583,7 +49588,7 @@
         ],
         "constraints": [
           {
-            "id": "e3f6-ce6c-3af-6ea2",
+            "id": "e3f6-ce6c-3af-6ea2-fix93",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -50688,8 +50693,8 @@
             "sortIndex": 3,
             "type": "model",
             "constraints": [
-              {"id": "9a4a-3912-cb44-94d3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3},
-              {"id": "c175-6848-9340-5bb5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}
+              {"id": "9a4a-3912-cb44-94d3-fix94", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 3},
+              {"id": "c175-6848-9340-5bb5-fix95", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}
             ],
             "profiles": [
               {
@@ -50719,8 +50724,8 @@
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
-                  {"id": "57d-4f15-5830-5cdb", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "235a-ea7e-8ee0-d046", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "57d-4f15-5830-5cdb-fix96", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "235a-ea7e-8ee0-d046-fix97", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
                   {"name": "Weapon Modifications", "id": "f406-9579-be25-2593", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
@@ -54625,7 +54630,7 @@
         ],
         "constraints": [
           {
-            "id": "e3f6-ce6c-3af-6ea2",
+            "id": "e3f6-ce6c-3af-6ea2-fix98",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -55880,7 +55885,7 @@
           {"name": "Leader", "id": "4b35-71e2-a4d9-6546", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [
-          {"id": "1e72-ed41-b9bb-a9e3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
+          {"id": "1e72-ed41-b9bb-a9e3-fix99", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 3},
           {"id": "2f0f-0a6e-0f1f-51d0", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 6},
           {"id": "7f3c-f709-5c3f-4a60", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "max", "value": 0},
           {"id": "73f1-9cf5-f94d-8d50", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
@@ -59337,7 +59342,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "7cee-2414-4794-1911",
+                    "id": "7cee-2414-4794-1911-fix100",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -59478,7 +59483,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "4ab8-9da0-717f-13f7",
+                    "id": "4ab8-9da0-717f-13f7-fix101",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": true,
@@ -59617,7 +59622,7 @@
                 "type": "model",
                 "constraints": [
                   {
-                    "id": "4ab8-9da0-717f-13f7",
+                    "id": "4ab8-9da0-717f-13f7-fix102",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": true,
@@ -66468,7 +66473,7 @@
         ],
         "constraints": [
           {
-            "id": "a5d8-984e-af7e-b5e6",
+            "id": "a5d8-984e-af7e-b5e6-fix103",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -68065,7 +68070,7 @@
             "type": "upgrade",
             "constraints": [
               {
-                "id": "f429-4484-d800-2114",
+                "id": "f429-4484-d800-2114-fix104",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -68225,7 +68230,7 @@
             "type": "upgrade",
             "constraints": [
               {
-                "id": "f429-4484-d800-2114",
+                "id": "f429-4484-d800-2114-fix105",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -68342,7 +68347,7 @@
             "type": "upgrade",
             "constraints": [
               {
-                "id": "f429-4484-d800-2114",
+                "id": "f429-4484-d800-2114-fix106",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -68459,7 +68464,7 @@
             "type": "upgrade",
             "constraints": [
               {
-                "id": "f429-4484-d800-2114",
+                "id": "f429-4484-d800-2114-fix107",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -71143,7 +71148,7 @@
             "type": "upgrade",
             "constraints": [
               {
-                "id": "f429-4484-d800-2114",
+                "id": "f429-4484-d800-2114-fix108",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,

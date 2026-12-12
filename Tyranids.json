@@ -3905,7 +3905,7 @@
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "10ca-c78e-479-3a2d",
+                            "id": "10ca-c78e-479-3a2d-fix1",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -3948,7 +3948,7 @@
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "10ca-c78e-479-3a2d",
+                            "id": "10ca-c78e-479-3a2d-fix2",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -3995,7 +3995,7 @@
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "10ca-c78e-479-3a2d",
+                            "id": "10ca-c78e-479-3a2d-fix3",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
@@ -15169,7 +15169,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "model",
-                "constraints": [{"id": "d456-2af3-1cc6-8ac4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
+                "constraints": [{"id": "d456-2af3-1cc6-8ac4-fix4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
                 "selectionEntries": [
                   {
                     "name": "Claws and teeth",
@@ -15179,8 +15179,8 @@
                     "import": true,
                     "type": "upgrade",
                     "constraints": [
-                      {"id": "bb46-e185-d652-b43d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "346d-9f18-922b-b666", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                      {"id": "bb46-e185-d652-b43d-fix5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "346d-9f18-922b-b666-fix6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                     ],
                     "infoLinks": [{"name": "Sustained Hits", "id": "fad2-3dce-425-bb4f", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"}],
                     "profiles": [
@@ -16315,8 +16315,8 @@
                 "import": true,
                 "type": "upgrade",
                 "constraints": [
-                  {"id": "c807-8f58-17d3-d8b5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "34da-bc6d-a04a-1f45", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                  {"id": "c807-8f58-17d3-d8b5-fix7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "34da-bc6d-a04a-1f45-fix8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
                   {"name": "Weapon Modifications", "id": "e7ce-82e2-ecb6-eaf7", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
