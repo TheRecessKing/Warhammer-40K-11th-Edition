@@ -1592,6 +1592,7 @@
           {
             "name": "Draconic Host",
             "id": "0411-253e-9c8c-7b92",
+            "comment": "Black Dragons Custom Clone",
             "hidden": false,
             "import": true,
             "type": "upgrade",
