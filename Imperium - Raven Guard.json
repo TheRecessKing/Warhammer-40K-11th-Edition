@@ -40,13 +40,7 @@
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
       },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-6e59-e1ee-47ad-6ce5",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      }
+      {"name": "Library - Adeptus Astartes Wargear", "id": "8cd0-ebd1-de14-a2de", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "entryLinks": [
       {"name": "Kayvaan Shrike", "id": "8ec7-1c8b-5540-5f14", "hidden": false, "import": true, "targetId": "339f-9776-243d-69a6", "type": "selectionEntry"},

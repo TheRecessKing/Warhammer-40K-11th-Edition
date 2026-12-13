@@ -42,13 +42,7 @@
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
       },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-abac-bcd8-2afd-0b09",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      }
+      {"name": "Library - Adeptus Astartes Wargear", "id": "5dbd-34df-ee9d-5bd8", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [
       {"name": "Chief Librarian Jonah Orion", "id": "94ad-4064-a80f-8b77", "hidden": false},
@@ -102,14 +96,7 @@
         "targetId": "3507-978c-76f1-260d",
         "type": "selectionEntry"
       },
-      {
-        "name": "Chaplain Kastiel [Legends]",
-        "id": "ef51-8c81-8a60-a930",
-        "hidden": false,
-        "import": false,
-        "targetId": "c550-de70-074f-9210",
-        "type": "selectionEntry"
-      }
+      {"name": "Chaplain Kastiel", "id": "ef51-8c81-8a60-a930", "hidden": false, "import": false, "targetId": "c550-de70-074f-9210", "type": "selectionEntry"}
     ],
     "selectionEntries": [
       {
@@ -1676,11 +1663,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Storm bolter",
+                    "name": "Absolvor bolt pistol",
                     "id": "be8b-7d44-5f58-8941",
                     "hidden": false,
                     "import": true,
-                    "targetId": "eb61-5cd0-5242-74cc",
+                    "targetId": "a490-361-c9c4-afeb",
                     "type": "selectionEntry",
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "cdf7-dcb7-6d77-4b89", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}

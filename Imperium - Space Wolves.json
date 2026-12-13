@@ -48,7 +48,8 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-wargear-support",
         "type": "catalogue"
-      }
+      },
+      {"name": "Library - Adeptus Astartes Wargear", "id": "a676-0202-2164-5199", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [
       {

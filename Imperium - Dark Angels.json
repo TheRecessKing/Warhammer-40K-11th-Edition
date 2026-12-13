@@ -47,7 +47,8 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-wargear-support",
         "type": "catalogue"
-      }
+      },
+      {"name": "Library - Adeptus Astartes Wargear", "id": "5a9a-296a-3682-7dc1", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [
       {"name": "Azrael", "id": "b567-3588-1d37-26e9", "hidden": false},
