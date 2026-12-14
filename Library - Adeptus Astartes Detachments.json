@@ -1476,6 +1476,67 @@
             ]
           },
           {
+            "name": "The Adamantium Host",
+            "id": "8067-43c1-314b-aca3",
+            "comment": "Black Dragons Custom Clone",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [
+              {"name": "Priority Assets", "id": "821a-904e-f164-a784", "primary": false, "targetId": "0936-9767-1cc7-52ae"},
+              {"name": "3DP Detachment", "id": "9f5a-990d-7a9a-2065", "hidden": false, "primary": false, "targetId": "7d80-2de5-816e-9d2b"},
+              {"name": "Purge the Foe", "id": "d48f-35ad-3fc4-bf4c", "hidden": false, "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}
+            ],
+            "constraints": [{"id": "ae49-339f-c1a2-c052", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 3},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
+              },
+              {
+                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3191-90d6-94f4-76a2",
+                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Legacy of the Wyrm",
+                "id": "a84a-94a6-1584-739c",
+                "description": "Friendly Black Dragons Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Black Dragons units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              }
+            ]
+          },
+          {
             "name": "Heavenfall Speartip",
             "id": "d151-c32b-68db-8522",
             "comment": "Blood Ravens Custom Clone",
@@ -1540,7 +1601,36 @@
             "import": true,
             "type": "upgrade",
             "categoryLinks": [{"name": "Disruption", "id": "7529-f8c2-e035-af3a", "primary": false, "targetId": "ecf8-cf72-7d5b-1b5b"}],
-            "constraints": [{"id": "941b-457b-2129-0a63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
+              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
+              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
+              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "rules": [
+              {
+                "name": "Wrath of Wyrms",
+                "id": "9aad-c079-624e-5e1b",
+                "description": "The tactical doctrine is active for Ossuary Guard units in addition to any other combat doctrine.\n\nRestrictions: Your army can include Black Dragons units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Ordo Psykana: Wrath of the Doomed",
+            "id": "efb5-c667-401c-d9c7",
+            "comment": "Blood Ravens Custom Clone",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Purge the Foe", "id": "0371-60cc-5ed7-3b35", "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}],
+            "constraints": [{"id": "91f1-9e29-c0e7-fc79", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -1558,17 +1648,17 @@
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
+                "conditions": [{"childId": "abac-bcd8-2afd-0b09", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
               },
               {
-                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
+                "comment": "Lock to Imperium - Adeptus Astartes - Blood Ravens",
                 "field": "hidden",
                 "type": "set",
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "3191-90d6-94f4-76a2",
-                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
+                    "childId": "abac-bcd8-2afd-0b09",
+                    "childName": "Imperium - Adeptus Astartes - Blood Ravens",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -1578,28 +1668,18 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "rules": [
-              {
-                "name": "Wrath of Wyrms",
-                "id": "9aad-c079-624e-5e1b",
-                "description": "The tactical doctrine is active for Ossuary Guard units in addition to any other combat doctrine.\n\nRestrictions: Your army can include Black Dragons units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
-                "hidden": false
               }
             ]
           },
           {
             "name": "Draconic Host",
             "id": "0411-253e-9c8c-7b92",
-            "comment": "Black Dragons Custom Clone",
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "constraints": [{"id": "6261-d453-29f1-b5a2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [{"id": "941b-457b-2129-0a63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}],
             "modifiers": [
-              {"field": "hidden", "type": "set", "value": true},
               {
                 "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
                 "field": "hidden",
@@ -1618,6 +1698,12 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
               }
             ],
             "rules": [
@@ -10510,6 +10596,334 @@
             ]
           },
           {
+            "name": "The Adamantium Host Enhancements",
+            "id": "6a5b-60e9-5d65-8c4d",
+            "comment": "Black Dragons Custom Clone",
+            "hidden": false,
+            "constraints": [{"id": "e0bb-d718-35c6-ad6d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "id": "f762-7db5-7638-7e6b",
+                        "childId": "8067-43c1-314b-aca3",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {"childId": "cac3-71d1-ea4b-795d", "field": "forces", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "lessThan", "value": 1}
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {"childId": "d39c-9989-db7f-d815", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "9249-acae-2882-d95", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "a0d9-c115-2a-8330", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "1a2d-2f00-c054-4dcb", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "65e4-13-4fa8-b36c", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "b88e-1b0c-b79f-5cdf", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "97aa-d0e4-71c7-96c3", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "aab1-4f05-fabe-5ba5", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "5c0e-2250-dd3a-1df9", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "84b7-7194-3b84-1b0c", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {"childId": "8ff0-ffd2-4e40-ee75", "childName": "Faction: Raptors", "field": "selections", "scope": "parent", "shared": true, "type": "instanceOf", "value": 1},
+                      {
+                        "childId": "04e6-516d-e0ad-1b57",
+                        "childName": "Faction: Tome Keepers",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9cfd-1c32-585f-7d5c",
+                        "childName": "Character",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "ancestor",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "comment": "Deathwatch Support",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d39c-9989-db7f-d815",
+                        "childName": "Faction: Deathwatch",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "ancestor",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5eb6-4ed2-6aca-c7f1",
+                        "childName": "Deathwatch Support",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3191-90d6-94f4-76a2",
+                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Draconic Sense",
+                "id": "2a40-ed90-4b74-5d49",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "0805-a353-e423-2a41",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                  {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                ],
+                "modifiers": [{"affects": "self.entries.forces.group.recursive", "field": "add-info", "join": ", ", "scope": "root-entry", "type": "add", "value": "08fb-4cb5-36fb-d638"}],
+                "profiles": [
+                  {
+                    "name": "Draconic Sense",
+                    "id": "6213-f00b-095b-0a1c",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [{"name": "Description", "$text": "Adeptus Astartes model only. This unit has Scouts 6”.", "typeId": "9b8f-694b-e5e-b573"}]
+                  }
+                ]
+              },
+              {
+                "name": "Unto Death",
+                "id": "8967-a522-3548-0d87",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "36ea-2765-fa88-b69c",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                  {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                ],
+                "profiles": [
+                  {
+                    "name": "Unto Death",
+                    "id": "82fa-7319-c316-ac17",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Adeptus Astartes model only. (Once per battle, per army) In your Command phase you can use this ability. If you do, until the end of the turn this unit can:\n\n▪ Re-roll advance rolls.\n▪ Re-roll charge rolls.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Drakefire Icon",
+                "id": "f9fc-57e7-7180-ce1c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "fc01-462b-88c4-a939",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                  {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [{"childId": "cf47-a0d7-7207-29dc", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Drakefire Icon",
+                    "id": "0cc3-0c9f-109e-9212",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {"name": "Description", "$text": "Adeptus Astartes model only. Enemy units cannot target this unit with snap shooting attacks.", "typeId": "9b8f-694b-e5e-b573"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Sacrifice of the Cursed",
+                "id": "d6f0-5204-42de-2af3",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "7619-4787-345a-09a9",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
+                  {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
+                  {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
+                  {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
+                  {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
+                  {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
+                  {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 0},
+                  {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 1},
+                  {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
+                  {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+                ],
+                "profiles": [
+                  {
+                    "name": "Sacrifice of the Cursed",
+                    "id": "4cd2-a529-2dfe-e057",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "Adeptus Astartes model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6:\n\n\n▪ On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Heavenfall Speartip Enhancements",
             "id": "d42c-8e2a-bcb6-0fc1",
             "comment": "Blood Ravens Custom Clone",
@@ -10978,7 +11392,7 @@
                       {
                         "id": "5b72-deaf-9de7-3e7a",
                         "childId": "0411-253e-9c8c-7b92",
-                        "childName": "Wrath of the Doomed",
+                        "childName": "Draconic Host",
                         "field": "selections",
                         "includeChildForces": true,
                         "includeChildSelections": true,
