@@ -4800,10 +4800,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [
-                      {"id": "c87d-fc2b-2d95-7e0c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "bbaa-1ee2-953f-8848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
+                    "constraints": [{"id": "bbaa-1ee2-953f-8848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "e5d5-968a-393c-642a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"},
                       {
