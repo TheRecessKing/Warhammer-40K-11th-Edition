@@ -32,13 +32,6 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
-      },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-36d3-36bc-68dd-40ac",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
       }
     ],
     "categoryEntries": [

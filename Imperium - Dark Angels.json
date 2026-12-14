@@ -41,13 +41,6 @@
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
       },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-470a-6daa-9014-12df",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      },
       {"name": "Library - Adeptus Astartes Wargear", "id": "5a9a-296a-3682-7dc1", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [

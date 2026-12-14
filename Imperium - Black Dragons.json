@@ -41,13 +41,6 @@
         "importRootEntries": true,
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
-      },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-3191-90d6-94f4-76a2",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
       }
     ],
     "categoryEntries": [
@@ -76,7 +69,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Darrig",
+        "name": "Darrigg",
         "id": "9367-7dc6-3498-079b",
         "comment": "Lemartes",
         "hidden": false,
@@ -164,7 +157,7 @@
           {"name": "Chaplain", "id": "9c65-bc23-69d8-da35", "hidden": false, "primary": false, "targetId": "1fb1-3603-a4bd-485"},
           {"name": "Faction: Adeptus Astartes", "id": "947c-f4d0-5716-ac50", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Faction: Black Dragons", "id": "c72e-b076-27fc-0589", "hidden": false, "primary": false, "targetId": "51b2-57ae-dc7e-9e11"},
-          {"name": "Captain Zartath", "id": "23f8-e37e-8f98-334f", "hidden": false, "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
+          {"name": "High Chaplain Massorus", "id": "23f8-e37e-8f98-334f", "hidden": false, "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
           {"name": "Leader", "id": "e17d-052c-960b-ac65", "hidden": false, "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [{"id": "090d-a4d1-d717-088b", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
@@ -413,7 +406,7 @@
           {"name": "Chaplain", "id": "6718-8b1b-ca57-09ae", "primary": false, "targetId": "1fb1-3603-a4bd-485"},
           {"name": "Faction: Adeptus Astartes", "id": "980c-9ca7-dfce-eaf3", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Faction: Black Dragons", "id": "315e-f049-8127-7826", "primary": false, "targetId": "51b2-57ae-dc7e-9e11"},
-          {"name": "Captain Zartath", "id": "33b8-c743-7500-2c04", "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
+          {"name": "High Chaplain Massorus", "id": "33b8-c743-7500-2c04", "primary": false, "targetId": "0054-3693-6f2b-fa2b"},
           {"name": "Leader", "id": "0ac8-aae3-2b91-5ef5", "primary": false, "targetId": "1556-9b56-fba6-4370"}
         ],
         "constraints": [{"id": "c579-11b1-6c80-fa99", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
@@ -1111,7 +1104,7 @@
           {"name": "Jump Pack", "id": "d8c5-b64f-60fb-e8ad", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
           {"name": "Tacticus", "id": "1f56-4084-3793-fd5d", "primary": false, "targetId": "5179-8ede-45e3-49a2"},
           {"name": "Chapter Master", "id": "b311-812b-5ddc-1a50", "primary": false, "targetId": "5bd8-882d-302b-48f3"},
-          {"name": "Chapter Master Volos", "id": "1b07-43d5-615e-b390", "primary": false, "targetId": "b3c1-9c24-52e3-d0c4"},
+          {"name": "Volos the Black Dragon", "id": "1b07-43d5-615e-b390", "primary": false, "targetId": "b3c1-9c24-52e3-d0c4"},
           {"name": "Leader", "id": "3a73-09f9-20d5-af7d", "primary": false, "targetId": "1556-9b56-fba6-4370"},
           {"name": "Explosives", "id": "b1f2-6fa0-0c5c-6c90", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"}
         ],
@@ -1773,7 +1766,7 @@
           {"name": "Imperium", "id": "e3e4-dcf5-4096-b41c", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Fly", "id": "0ca8-6b38-0c72-838a", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Chaplain", "id": "a9b4-62a7-1c73-6971", "primary": false, "targetId": "1fb1-3603-a4bd-485"},
-          {"name": "High Chaplain Darrigg", "id": "98b1-d7ec-a3ba-37be", "primary": false, "targetId": "5bda-4eb3-5cf6-ed2f"},
+          {"name": "Darrigg", "id": "98b1-d7ec-a3ba-37be", "primary": false, "targetId": "5bda-4eb3-5cf6-ed2f"},
           {"name": "Faction: Adeptus Astartes", "id": "c32b-327d-3c5c-bd11", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Faction: Black Dragons", "id": "a62f-f591-9187-a2ad", "primary": false, "targetId": "51b2-57ae-dc7e-9e11"},
           {"name": "Jump Pack", "id": "c506-aea6-cb58-ae16", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},

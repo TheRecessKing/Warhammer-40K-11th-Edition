@@ -35,14 +35,7 @@
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
       },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-e0af-67df-9d63-8fb7",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      },
-      {"name": "New Catalogue (link)", "id": "65f1-d197-2032-4d19", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
+      {"name": "Library - Adeptus Astartes Wargear", "id": "8645-d6ab-128d-b460", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [
       {"name": "Bladeguard Veteran Squad", "id": "930d-2875-125b-a65e", "hidden": false},
