@@ -4717,10 +4717,7 @@
                     "import": true,
                     "type": "upgrade",
                     "categoryLinks": [{"name": "Psychic Weapon", "id": "fcf8-432b-e31d-3a94", "hidden": false, "primary": false, "targetId": "4546-4a0c-b3be-e84c"}],
-                    "constraints": [
-                      {"id": "50c3-9886-713c-91a2", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                      {"id": "4a7a-cc2e-42e2-e64b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
+                    "constraints": [{"id": "4a7a-cc2e-42e2-e64b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "b336-db51-02bd-4f75", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -4753,6 +4750,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "constraints": [{"id": "f7e0-3b68-33d5-4141", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {"name": "Weapon Modifications", "id": "9b0f-efe9-d7dc-1078", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
                     ],
@@ -4786,6 +4784,7 @@
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
+                    "constraints": [{"id": "5595-3e83-afc4-210d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                     "entryLinks": [
                       {
                         "name": "Bolt Rifle",
