@@ -42,13 +42,7 @@
         "targetId": "lib-40k-v17-imperium-detachments",
         "type": "catalogue"
       },
-      {
-        "name": "Library - Wargear and Support",
-        "id": "link-lib-40k-v17-wargear-support-abac-bcd8-2afd-0b09",
-        "importRootEntries": true,
-        "targetId": "lib-40k-v17-wargear-support",
-        "type": "catalogue"
-      }
+      {"name": "Library - Adeptus Astartes Wargear", "id": "c71a-c798-595a-0e74", "targetId": "13c8-fcdb-ad92-0be5", "type": "catalogue"}
     ],
     "categoryEntries": [
       {"name": "Chief Librarian Jonah Orion", "id": "94ad-4064-a80f-8b77", "hidden": false},
