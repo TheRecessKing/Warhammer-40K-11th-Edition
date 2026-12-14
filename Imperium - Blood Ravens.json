@@ -48,10 +48,11 @@
       {"name": "Chief Librarian Jonah Orion", "id": "94ad-4064-a80f-8b77", "hidden": false},
       {"name": "Chapter Master Gabriel Angelos", "id": "a7a3-0399-3bcd-30d0", "hidden": false},
       {"name": "Ancients Dreadnought", "id": "f4ef-831b-8e70-9ef2", "hidden": false},
-      {"name": "Chaplain Kastiel", "id": "23be-ccae-8088-6f31", "hidden": false},
+      {"name": "Kastiel", "id": "23be-ccae-8088-6f31", "hidden": false},
       {"name": "Librarian Dreadnought", "id": "79f3-3975-9334-abac", "hidden": false},
       {"name": "Pistol replacement", "id": "0e2e-d320-d686-aa68", "hidden": true},
-      {"name": "Brutalis Librarian Dreadnought", "id": "8412-754e-0ea3-169c", "hidden": false}
+      {"name": "Brutalis Librarian Dreadnought", "id": "8412-754e-0ea3-169c", "hidden": false},
+      {"name": "Xacharus", "id": "d9f6-b1ef-a56d-3c2a", "hidden": false}
     ],
     "entryLinks": [
       {
