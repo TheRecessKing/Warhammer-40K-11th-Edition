@@ -71,7 +71,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Reclusiarch Castiel",
+        "name": "Chaplain Kastiel",
         "id": "a0ca-a1c5-17c1-ab54",
         "hidden": false,
         "import": true,
@@ -1387,7 +1387,7 @@
           {"name": "Imperium", "id": "0ec8-f5d9-b7d2-8ec9", "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Fly", "id": "b5f7-4219-f5b6-04eb", "primary": false, "targetId": "c619-2086-bbcf-69c9"},
           {"name": "Chaplain", "id": "592b-870d-30f5-8e83", "primary": false, "targetId": "1fb1-3603-a4bd-485"},
-          {"name": "Reclusiarch Castiel", "id": "9041-aa82-6b0a-bc28", "primary": false, "targetId": "23be-ccae-8088-6f31"},
+          {"name": "Chaplain Kastiel", "id": "9041-aa82-6b0a-bc28", "primary": false, "targetId": "23be-ccae-8088-6f31"},
           {"name": "Faction: Adeptus Astartes", "id": "29f8-db55-832d-958e", "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Faction: Blood Ravens", "id": "0e03-d556-7aea-d6ce", "primary": false, "targetId": "891c-b96c-54d2-b473"},
           {"name": "Jump Pack", "id": "3941-581b-6646-202e", "primary": false, "targetId": "dda2-bb0a-215e-ad9c"},
@@ -4701,14 +4701,7 @@
                   {"id": "67f5-f437-d8b6-659e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "c3b6-c21a-e913-286c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
-                "modifiers": [
-                  {
-                    "field": "c3b6-c21a-e913-286c",
-                    "type": "set",
-                    "value": 1,
-                    "conditions": [{"childId": "3221-309e-810a-39a9", "childName": "Brutalis Talons", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
-                  }
-                ],
+                "modifiers": [{"field": "c3b6-c21a-e913-286c", "type": "set", "value": 1}],
                 "selectionEntries": [
                   {
                     "name": "Darkwing Force Halberd",
