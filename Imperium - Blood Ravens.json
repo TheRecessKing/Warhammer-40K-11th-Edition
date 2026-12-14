@@ -4701,7 +4701,6 @@
                   {"id": "67f5-f437-d8b6-659e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "c3b6-c21a-e913-286c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
-                "modifiers": [{"field": "c3b6-c21a-e913-286c", "type": "set", "value": 1}],
                 "selectionEntries": [
                   {
                     "name": "Darkwing Force Halberd",
@@ -4717,6 +4716,14 @@
                     "infoLinks": [
                       {"name": "Extra Attacks", "id": "9260-0da7-967c-edf0", "hidden": false, "targetId": "115b-79dc-f723-d761", "type": "rule"},
                       {"name": "Psychic", "id": "de75-f3fd-cbd4-a007", "hidden": false, "targetId": "e9c4-2bb8-12ee-cd1b", "type": "rule"}
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "4a7a-cc2e-42e2-e64b",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "471c-0547-6174-12ba", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                      }
                     ],
                     "profiles": [
                       {
@@ -4752,6 +4759,22 @@
                       {"name": "Sustained Hits", "id": "f8ea-b96c-7559-9317", "hidden": false, "targetId": "1897-c22c-9597-12b1", "type": "rule"},
                       {"name": "Twin-linked", "id": "c6b6-147d-d3ec-cda8", "hidden": false, "targetId": "cf93-ad4d-2f08-a79d", "type": "rule"}
                     ],
+                    "modifiers": [
+                      {
+                        "field": "f7e0-3b68-33d5-4141",
+                        "type": "set",
+                        "value": 0,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {"childId": "5214-391e-24b0-8b30", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1},
+                              {"childId": "47ba-0f9e-a4ae-f457", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
+                            ]
+                          }
+                        ]
+                      }
+                    ],
                     "profiles": [
                       {
                         "name": "Brutalis Talons",
@@ -4772,16 +4795,20 @@
                     ]
                   },
                   {
-                    "name": "Brutalis Fist & Brutalis Bolt Rifle",
-                    "id": "e42b-11ad-2007-ad04",
+                    "name": "Brutalis Fist",
+                    "id": "5214-391e-24b0-8b30",
                     "hidden": false,
                     "import": true,
                     "type": "upgrade",
-                    "constraints": [{"id": "5595-3e83-afc4-210d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "constraints": [
+                      {"id": "c87d-fc2b-2d95-7e0c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+                      {"id": "bbaa-1ee2-953f-8848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
                     "entryLinks": [
+                      {"name": "Weapon Modifications", "id": "e5d5-968a-393c-642a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"},
                       {
                         "name": "Bolt Rifle",
-                        "id": "ba25-fcf1-f152-31e5",
+                        "id": "ba25-fcf1-f152-31e5-fist",
                         "hidden": false,
                         "import": true,
                         "targetId": "6155-c404-a228-cb72",
@@ -4792,37 +4819,29 @@
                         ]
                       }
                     ],
-                    "selectionEntries": [
+                    "modifiers": [
                       {
-                        "name": "Brutalis Fist",
-                        "id": "5214-391e-24b0-8b30",
+                        "field": "bbaa-1ee2-953f-8848",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [{"childId": "471c-0547-6174-12ba", "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Brutalis Fists",
+                        "id": "e94b-15b6-fa8f-8f31",
                         "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {"id": "c87d-fc2b-2d95-7e0c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "bbaa-1ee2-953f-8848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
-                        "entryLinks": [
-                          {"name": "Weapon Modifications", "id": "e5d5-968a-393c-642a", "hidden": false, "import": true, "targetId": "f9da-852a-d7f0-92e9", "type": "selectionEntryGroup"}
-                        ],
-                        "profiles": [
-                          {
-                            "name": "Brutalis Fists",
-                            "id": "e94b-15b6-fa8f-8f31",
-                            "hidden": false,
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "characteristics": [
-                              {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
-                              {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
-                              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
-                              {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
-                              {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
-                              {"name": "D", "$text": "D3+3", "typeId": "3254-9fe6-d824-513e"},
-                              {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
-                            ]
-                          }
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
+                          {"name": "A", "$text": "3", "typeId": "2337-daa1-6682-b110"},
+                          {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                          {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
+                          {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
+                          {"name": "D", "$text": "D3+3", "typeId": "3254-9fe6-d824-513e"},
+                          {"name": "Keywords", "$text": "\n", "typeId": "893f-9000-ccf7-648e"}
                         ]
                       }
                     ]
