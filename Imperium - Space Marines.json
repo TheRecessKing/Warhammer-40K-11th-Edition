@@ -70528,33 +70528,9 @@
         ],
         "modifiers": [
           {
-            "comment": "Agents visibility",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
-                  {
-                    "childId": "e08b-2448-5606-fefb",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "field": "4a3e-edb0-0172-5377",
             "type": "set",
-            "value": 2,
+            "value": 3,
             "conditions": [
               {
                 "childId": "d62d-db22-4893-4bc0",
