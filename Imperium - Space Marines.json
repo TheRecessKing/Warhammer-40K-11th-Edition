@@ -2940,16 +2940,9 @@
         "name": "Damned Legionnaires",
         "id": "de04-7058-de9d-d8b8",
         "hidden": false,
-        "import": true,
         "targetId": "bbbf-a0fb-d032-3a61",
         "type": "selectionEntry",
-        "modifierGroups": [
-          {
-            "type": "and",
-            "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}],
-            "modifiers": [{"field": "category", "type": "set-primary", "value": "742f-5727-1bc9-6da5"}, {"field": "category", "type": "add", "value": "1eb4-fcfc-7e90-1ea0"}]
-          }
-        ]
+        "modifierGroups": [{"type": "and", "modifiers": [{"field": "category", "type": "set-primary", "value": "cf47-a0d7-7207-29dc"}]}]
       }
     ],
     "infoLinks": [
@@ -70398,7 +70391,7 @@
             "hidden": false,
             "import": true,
             "sortIndex": 1,
-            "targetId": "ab49-9567-bfbd-7b0c",
+            "targetId": "9a99-f13c-a667-e698",
             "type": "selectionEntryGroup"
           }
         ],
