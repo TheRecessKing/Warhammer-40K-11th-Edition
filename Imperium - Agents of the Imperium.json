@@ -463,7 +463,6 @@
         "hidden": false,
         "constraints": [{"id": "b529-969a-a864-bf2a-fix8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
-      {"name": "Damned Legionnaires", "id": "81a3-a972-dfb1-24f9", "hidden": false},
       {"name": "REDACTED", "id": "d4e7-91a3-5b8c-2f64", "hidden": false},
       {"name": "Voidfarers", "id": "7aea-df68-2ade-9bd6", "hidden": false},
       {"name": "Ordo Malleus", "id": "5ef0-886d-e892-b934", "hidden": false},

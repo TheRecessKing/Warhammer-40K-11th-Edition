@@ -358,7 +358,8 @@
         "constraints": [
           {"id": "5ee2-2ebf-249c-7c0f", "field": "selections", "includeChildSelections": true, "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "max", "value": 1}
         ]
-      }
+      },
+      {"name": "Damned Legionnaires", "id": "81a3-a972-dfb1-24f9", "hidden": false}
     ],
     "costTypes": [
       {
