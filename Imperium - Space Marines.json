@@ -70367,14 +70367,12 @@
         "import": true,
         "type": "unit",
         "categoryLinks": [
-          {"name": "Faction: Agents of the Imperium", "id": "956b-2bbb-2c38-26cd", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},
           {"name": "Faction: Adeptus Astartes", "id": "9a34-b01a-446d-c759", "hidden": false, "primary": false, "targetId": "6e7-40c-58d9-e402"},
           {"name": "Infantry", "id": "7848-f29f-a5a2-559e", "hidden": false, "primary": true, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Explosives", "id": "e78d-f48f-f016-9877", "hidden": false, "primary": false, "targetId": "e33d-891d-33aa-e9bf"},
           {"name": "Imperium", "id": "6e9a-e548-319a-5355", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
-          {"name": "REDACTED", "id": "2aeb-d241-22a3-34a0", "hidden": false, "primary": false, "targetId": "d4e7-91a3-5b8c-2f64"},
           {"name": "Damned Legionnaires", "id": "7b7f-3ce9-40ea-113f", "hidden": false, "primary": false, "targetId": "81a3-a972-dfb1-24f9"},
-          {"name": "Retinue", "id": "a3d2-1479-7a26-7dad", "hidden": false, "primary": false, "targetId": "cc77-a53-fca8-f48e"}
+          {"name": "REDACTED", "id": "9777-5f7a-f1c4-8704", "hidden": false, "primary": false, "targetId": "d4e7-91a3-5b8c-2f64"}
         ],
         "constraints": [
           {"id": "30cc-09d5-1cc9-2731", "field": "75bb-ded1-c86d-bdf0", "includeChildSelections": false, "scope": "self", "shared": true, "type": "max", "value": 3},
