@@ -355,9 +355,7 @@
         "name": "Watch Sergeant loadout",
         "id": "ecbb-2557-ffeb-7a49",
         "hidden": true,
-        "constraints": [
-          {"id": "5ee2-2ebf-249c-7c0f", "field": "selections", "includeChildSelections": true, "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "max", "value": 1}
-        ]
+        "constraints": [{"id": "5ee2-2ebf-249c-7c0f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
       },
       {"name": "Damned Legionnaires", "id": "81a3-a972-dfb1-24f9", "hidden": false}
     ],
@@ -3998,14 +3996,14 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "1d56-1cc3-de57-10e2", "shared": true, "type": "atLeast", "value": 1},
+                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1},
                           {
                             "childId": "6f4d-ecbf-e3e2-4252",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
                             "percentValue": false,
-                            "scope": "dc86-5f80-455a-b73c",
+                            "scope": "force",
                             "shared": true,
                             "type": "greaterThan",
                             "value": 0
@@ -4023,14 +4021,14 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "1d56-1cc3-de57-10e2", "shared": true, "type": "atLeast", "value": 1},
+                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1},
                           {
                             "childId": "c980-26fb-a481-fc4e",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
                             "percentValue": false,
-                            "scope": "dc86-5f80-455a-b73c",
+                            "scope": "force",
                             "shared": true,
                             "type": "greaterThan",
                             "value": 0
@@ -4048,14 +4046,14 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "1d56-1cc3-de57-10e2", "shared": true, "type": "atLeast", "value": 1},
+                          {"childId": "dc86-5f80-455a-b73c", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1},
                           {
                             "childId": "4f19-4c2c-ec70-e4f0",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": true,
                             "percentValue": false,
-                            "scope": "dc86-5f80-455a-b73c",
+                            "scope": "force",
                             "shared": true,
                             "type": "greaterThan",
                             "value": 0
@@ -5524,7 +5522,7 @@
                     "includeChildForces": false,
                     "includeChildSelections": true,
                     "percentValue": false,
-                    "scope": "1319-45d-bb95-dfd4",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 1
@@ -5960,7 +5958,7 @@
                 "childId": "e371-90b3-5640-949",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "8da0-4570-c3c-819f",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -6288,13 +6286,13 @@
                     "field": "77bf-35d2-a671-e590",
                     "type": "decrement",
                     "value": 1,
-                    "repeats": [{"childId": "d735-eafd-a8de-fa80", "field": "selections", "repeats": 1, "roundUp": false, "scope": "8da0-4570-c3c-819f", "shared": true, "value": 1}]
+                    "repeats": [{"childId": "d735-eafd-a8de-fa80", "field": "selections", "repeats": 1, "roundUp": false, "scope": "force", "shared": true, "value": 1}]
                   },
                   {
                     "field": "f374-3874-5382-40ee",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [{"childId": "d735-eafd-a8de-fa80", "field": "selections", "scope": "8da0-4570-c3c-819f", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "d735-eafd-a8de-fa80", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ],
                 "profiles": [
@@ -6375,7 +6373,7 @@
                     "constraints": [
                       {"id": "95b2-456a-e3e1-46ba-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                       {"id": "95b2-456a-e3e1-46ba-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                      {"id": "65db-64e4-1d7c-bf83", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 2}
+                      {"id": "65db-64e4-1d7c-bf83", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2}
                     ],
                     "modifiers": [
                       {
@@ -6386,13 +6384,13 @@
                           {
                             "type": "and",
                             "conditions": [
-                              {"childId": "e371-90b3-5640-949", "field": "selections", "scope": "unit", "shared": true, "type": "lessThan", "value": 10},
+                              {"childId": "e371-90b3-5640-949", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
                               {
                                 "childId": "ef0a-b1da-8926-b298",
                                 "childName": "Grenade Launcher",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "8da0-4570-c3c-819f",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "greaterThan",
                                 "value": 1
@@ -6647,7 +6645,7 @@
                 "childId": "ef1c-98e8-be17-387c",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "b007-fc7b-8e4a-b017",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -7101,7 +7099,7 @@
                 "childId": "a762-13b8-c395-6d30",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "7324-e591-939b-b675",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -7405,7 +7403,7 @@
                         "childId": "a762-13b8-c395-6d30",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "7324-e591-939b-b675",
+                        "scope": "force",
                         "shared": true,
                         "type": "equalTo",
                         "value": 10
@@ -7658,7 +7656,7 @@
                 "childId": "c777-20f7-8666-2944",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "70dc-ed18-2788-b35a",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -7707,7 +7705,7 @@
             "import": true,
             "sortIndex": 2,
             "type": "upgrade",
-            "associations": [{"name": "Helix Gauntlet", "id": "fee1-020d-f500-b855", "childId": "28a8-f81d-eb83-55fb", "max": 1, "min": 1, "scope": "70dc-ed18-2788-b35a"}],
+            "associations": [{"name": "Helix Gauntlet", "id": "fee1-020d-f500-b855", "childId": "28a8-f81d-eb83-55fb", "max": 1, "min": 1, "scope": "force"}],
             "constraints": [{"id": "917a-f765-988c-a396", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "profiles": [
               {
@@ -8159,7 +8157,7 @@
                 "childId": "12c2-684d-a068-5108",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "527c-120e-9e4e-9bfe",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -8964,7 +8962,7 @@
                             "childId": "8bd8-a0de-a0b9-a72e",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "a3e6-65a5-763f-4ac",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -8981,7 +8979,7 @@
                             "childId": "8bd8-a0de-a0b9-a72e",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "a3e6-65a5-763f-4ac",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -9089,7 +9087,7 @@
                             "childId": "8bd8-a0de-a0b9-a72e",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "a3e6-65a5-763f-4ac",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -9106,7 +9104,7 @@
                             "childId": "8bd8-a0de-a0b9-a72e",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "a3e6-65a5-763f-4ac",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -9488,7 +9486,7 @@
                 "childId": "d0cd-b8dc-82e-5eb8",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "1117-cda-7f74-196b",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -9849,7 +9847,7 @@
                         "childId": "d0cd-b8dc-82e-5eb8",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "1117-cda-7f74-196b",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 10
@@ -10174,17 +10172,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 150,
-            "conditions": [
-              {
-                "id": "9225-8b92-4e9e-341c",
-                "childId": "18e4-14af-e7e1-19d0",
-                "field": "selections",
-                "scope": "9a96-8de3-f4aa-7497",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "9225-8b92-4e9e-341c", "childId": "18e4-14af-e7e1-19d0", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "hidden",
@@ -10371,17 +10359,7 @@
                     "field": "b869-6435-6234-6828",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "id": "597d-6ba-a7f2-59e7",
-                        "childId": "3eb9-dc34-e482-be1d",
-                        "field": "selections",
-                        "scope": "9a96-8de3-f4aa-7497",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"id": "597d-6ba-a7f2-59e7", "childId": "3eb9-dc34-e482-be1d", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ],
                 "profiles": [
@@ -10725,17 +10703,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 210,
-            "conditions": [
-              {
-                "id": "c465-ba04-3a7-cc0a",
-                "childId": "8a7f-b578-d274-9769",
-                "field": "selections",
-                "scope": "9e9c-bf4d-2d40-be82",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "c465-ba04-3a7-cc0a", "childId": "8a7f-b578-d274-9769", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "category",
@@ -10821,7 +10789,7 @@
                         "childName": "Heavy Bolt Pistol",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "9e9c-bf4d-2d40-be82",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -10831,7 +10799,7 @@
                         "childName": "Plasma pistol",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "9e9c-bf4d-2d40-be82",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -10845,7 +10813,7 @@
                     "childName": "Combat Shield",
                     "field": "selections",
                     "includeChildSelections": true,
-                    "scope": "9e9c-bf4d-2d40-be82",
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -10922,7 +10890,7 @@
                         "childName": "Combat Shield",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "9e9c-bf4d-2d40-be82",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -11060,7 +11028,7 @@
                                 "childName": "Vanguard Veteran wtih Jump Packs w/ Shield",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "8a7f-b578-d274-9769",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "lessThan",
                                 "value": 1
@@ -11158,7 +11126,7 @@
                     "field": "c129-c70a-70b9-c248",
                     "type": "increment",
                     "value": 2,
-                    "conditions": [{"childId": "model", "childName": "model", "field": "selections", "scope": "8a7f-b578-d274-9769", "shared": true, "type": "greaterThan", "value": 9}]
+                    "conditions": [{"childId": "model", "childName": "model", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 9}]
                   },
                   {
                     "field": "c129-c70a-70b9-c248",
@@ -11170,7 +11138,7 @@
                         "childName": "Combat Shield",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "9e9c-bf4d-2d40-be82",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -11430,7 +11398,7 @@
                 "childId": "model",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "f1b9-b2e8-4ccf-d6cb",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -11914,7 +11882,7 @@
                 "childId": "edfc-d6af-480a-d5fc",
                 "field": "selections",
                 "includeChildSelections": false,
-                "scope": "907f-11-c4d1-ec21",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -12218,7 +12186,7 @@
                             "field": "selections",
                             "includeChildForces": true,
                             "includeChildSelections": true,
-                            "scope": "97cd-6365-ce27-d73f",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -12267,17 +12235,7 @@
                     "field": "9a5a-c668-5052-288e",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "id": "61c7-1d9b-3537-d0b7",
-                        "childId": "edfc-d6af-480a-d5fc",
-                        "field": "selections",
-                        "scope": "907f-11-c4d1-ec21",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 10
-                      }
-                    ]
+                    "conditions": [{"id": "61c7-1d9b-3537-d0b7", "childId": "edfc-d6af-480a-d5fc", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 10}]
                   }
                 ],
                 "profiles": [
@@ -12535,17 +12493,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 165,
-            "conditions": [
-              {
-                "id": "cb80-e47c-cc3-7976",
-                "childId": "5a24-53a0-4b59-b3ef",
-                "field": "selections",
-                "scope": "a7ae-e495-683b-7c90",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "cb80-e47c-cc3-7976", "childId": "5a24-53a0-4b59-b3ef", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "0bc9-dede-119a-feee",
@@ -13067,17 +13015,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 360,
-            "conditions": [
-              {
-                "id": "94ce-62b2-5a-8904",
-                "childId": "f0a0-fda7-8b75-5ec1",
-                "field": "selections",
-                "scope": "ae9a-10e3-8091-20",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "94ce-62b2-5a-8904", "childId": "f0a0-fda7-8b75-5ec1", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "category",
@@ -13399,33 +13337,13 @@
                     "modifierGroups": [
                       {
                         "type": "and",
-                        "conditions": [
-                          {
-                            "childId": "96bf-3cb4-69ff-a8ce",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "c3d5-605c-2976-9ee1",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ],
+                        "conditions": [{"childId": "96bf-3cb4-69ff-a8ce", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}],
                         "modifiers": [
                           {
                             "field": "750a-a2ec-90d3-21fe",
                             "type": "increment",
                             "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "96bf-3cb4-69ff-a8ce",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "c3d5-605c-2976-9ee1",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
+                            "conditions": [{"childId": "96bf-3cb4-69ff-a8ce", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                           },
                           {"field": "name", "type": "set", "value": "Assault Terminator Sergeant w/ Storm Shield"}
                         ]
@@ -13769,7 +13687,7 @@
                 "childId": "7f44-894b-1c97-a2dc",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "4808-a80b-309a-7933",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -14084,17 +14002,7 @@
                     "field": "80a-e093-8bcc-dde5",
                     "type": "set",
                     "value": 2,
-                    "conditions": [
-                      {
-                        "id": "ac89-f4ac-e9c8-e3fe",
-                        "childId": "7f44-894b-1c97-a2dc",
-                        "field": "selections",
-                        "scope": "4808-a80b-309a-7933",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 10
-                      }
-                    ]
+                    "conditions": [{"id": "ac89-f4ac-e9c8-e3fe", "childId": "7f44-894b-1c97-a2dc", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 10}]
                   }
                 ],
                 "profiles": [
@@ -14359,17 +14267,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 400,
-            "conditions": [
-              {
-                "id": "78be-b7db-7280-7b0e",
-                "childId": "e165-675e-79b2-120d",
-                "field": "selections",
-                "scope": "9d3f-134e-1f5b-531a",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "78be-b7db-7280-7b0e", "childId": "e165-675e-79b2-120d", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "hidden",
@@ -14461,17 +14359,7 @@
                 "field": "25ea-368a-1102-7bc2",
                 "type": "increment",
                 "value": 1,
-                "conditions": [
-                  {
-                    "id": "f8d9-a4fb-2432-ca53",
-                    "childId": "e165-675e-79b2-120d",
-                    "field": "selections",
-                    "scope": "9d3f-134e-1f5b-531a",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 10
-                  }
-                ]
+                "conditions": [{"id": "f8d9-a4fb-2432-ca53", "childId": "e165-675e-79b2-120d", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 10}]
               }
             ],
             "profiles": [
@@ -14577,33 +14465,13 @@
                         "field": "7fc5-f44e-ed6c-d404",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "a3fc-c2f1-a6d0-6cda",
-                            "childId": "130e-9b77-584-a15b",
-                            "field": "selections",
-                            "scope": "f0c0-da4a-2975-f30",
-                            "shared": true,
-                            "type": "equalTo",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "a3fc-c2f1-a6d0-6cda", "childId": "130e-9b77-584-a15b", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 1}]
                       },
                       {
                         "field": "4e01-bec8-7306-e06d",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "a3fc-c2f1-a6d0-6cda",
-                            "childId": "130e-9b77-584-a15b",
-                            "field": "selections",
-                            "scope": "f0c0-da4a-2975-f30",
-                            "shared": true,
-                            "type": "equalTo",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "a3fc-c2f1-a6d0-6cda", "childId": "130e-9b77-584-a15b", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 1}]
                       }
                     ],
                     "selectionEntries": [
@@ -14733,33 +14601,13 @@
                         "field": "5001-248d-dcae-72b3",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "a3fc-c2f1-a6d0-6cda",
-                            "childId": "130e-9b77-584-a15b",
-                            "field": "selections",
-                            "scope": "f0c0-da4a-2975-f30",
-                            "shared": true,
-                            "type": "equalTo",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "a3fc-c2f1-a6d0-6cda", "childId": "130e-9b77-584-a15b", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 1}]
                       },
                       {
                         "field": "14b0-8677-55cc-f57e",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "a3fc-c2f1-a6d0-6cda",
-                            "childId": "130e-9b77-584-a15b",
-                            "field": "selections",
-                            "scope": "f0c0-da4a-2975-f30",
-                            "shared": true,
-                            "type": "equalTo",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "a3fc-c2f1-a6d0-6cda", "childId": "130e-9b77-584-a15b", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 1}]
                       }
                     ]
                   }
@@ -15219,17 +15067,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 300,
-            "conditions": [
-              {
-                "id": "1de3-7544-ec39-3931",
-                "childId": "3c00-bc0b-795f-2733",
-                "field": "selections",
-                "scope": "2a8a-522d-51e4-3abc",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "1de3-7544-ec39-3931", "childId": "3c00-bc0b-795f-2733", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "0f6e-d69e-0fad-8498",
@@ -15708,17 +15546,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 350,
-            "conditions": [
-              {
-                "id": "4e3a-158a-baa1-87c8",
-                "childId": "cd88-5a62-bbb7-eb2a",
-                "field": "selections",
-                "scope": "6ba0-cede-e278-f86b",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "4e3a-158a-baa1-87c8", "childId": "cd88-5a62-bbb7-eb2a", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "0452-c313-93a8-c600",
@@ -15831,17 +15659,7 @@
                     ]
                   }
                 ],
-                "conditions": [
-                  {
-                    "id": "1574-aae7-b7f9-e2ac",
-                    "childId": "cd88-5a62-bbb7-eb2a",
-                    "field": "selections",
-                    "scope": "6ba0-cede-e278-f86b",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 4
-                  }
-                ]
+                "conditions": [{"id": "1574-aae7-b7f9-e2ac", "childId": "cd88-5a62-bbb7-eb2a", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
               }
             ]
           },
@@ -18655,17 +18473,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 190,
-            "conditions": [
-              {
-                "id": "ad73-679-da71-2b43",
-                "childId": "69fc-472b-e77b-fab8",
-                "field": "selections",
-                "scope": "ca4e-47d5-a704-8e5a",
-                "shared": true,
-                "type": "atLeast",
-                "value": 6
-              }
-            ]
+            "conditions": [{"id": "ad73-679-da71-2b43", "childId": "69fc-472b-e77b-fab8", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 6}]
           },
           {
             "field": "hidden",
@@ -18842,33 +18650,13 @@
                         "field": "5cde-5f7-cc6b-ab97",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "cd05-d8f-d4ea-8313",
-                            "childId": "12dc-fcb6-2ac2-7354",
-                            "field": "selections",
-                            "scope": "9bc3-4557-ad-ec14",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "cd05-d8f-d4ea-8313", "childId": "12dc-fcb6-2ac2-7354", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "field": "9053-492f-ce2b-7885",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "cd05-d8f-d4ea-8313",
-                            "childId": "12dc-fcb6-2ac2-7354",
-                            "field": "selections",
-                            "scope": "9bc3-4557-ad-ec14",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "cd05-d8f-d4ea-8313", "childId": "12dc-fcb6-2ac2-7354", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       }
                     ]
                   },
@@ -18963,33 +18751,13 @@
                         "field": "347c-6d1f-751c-4e5c",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "cd05-d8f-d4ea-8313",
-                            "childId": "12dc-fcb6-2ac2-7354",
-                            "field": "selections",
-                            "scope": "9bc3-4557-ad-ec14",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "cd05-d8f-d4ea-8313", "childId": "12dc-fcb6-2ac2-7354", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "field": "36ca-83d3-30ab-a459",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "cd05-d8f-d4ea-8313",
-                            "childId": "12dc-fcb6-2ac2-7354",
-                            "field": "selections",
-                            "scope": "9bc3-4557-ad-ec14",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "cd05-d8f-d4ea-8313", "childId": "12dc-fcb6-2ac2-7354", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       }
                     ]
                   },
@@ -19059,17 +18827,7 @@
                     "field": "27ab-a363-8238-dd82",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "id": "3c69-fc26-b0d7-9b82",
-                        "childId": "69fc-472b-e77b-fab8",
-                        "field": "selections",
-                        "scope": "ca4e-47d5-a704-8e5a",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 10
-                      }
-                    ]
+                    "conditions": [{"id": "3c69-fc26-b0d7-9b82", "childId": "69fc-472b-e77b-fab8", "field": "selections", "scope": "force", "shared": true, "type": "equalTo", "value": 10}]
                   }
                 ],
                 "profiles": [
@@ -19410,7 +19168,7 @@
                 "childId": "220a-fd5c-42e7-2e65",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "bfe7-b726-9158-d5ad",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -19592,17 +19350,7 @@
                         "field": "5cde-5f7-cc6b-ab97",
                         "type": "set",
                         "value": 0,
-                        "conditions": [
-                          {
-                            "id": "cd05-d8f-d4ea-8313",
-                            "childId": "12dc-fcb6-2ac2-7354",
-                            "field": "selections",
-                            "scope": "c201-cf41-47d8-7fdf",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"id": "cd05-d8f-d4ea-8313", "childId": "12dc-fcb6-2ac2-7354", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "field": "9053-492f-ce2b-7885",
@@ -19614,7 +19362,7 @@
                             "childId": "12dc-fcb6-2ac2-7354",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "c201-cf41-47d8-7fdf",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -19720,7 +19468,7 @@
                             "childId": "12dc-fcb6-2ac2-7354",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "c201-cf41-47d8-7fdf",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -19737,7 +19485,7 @@
                             "childId": "12dc-fcb6-2ac2-7354",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "c201-cf41-47d8-7fdf",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -19818,7 +19566,7 @@
                         "childId": "model",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "bfe7-b726-9158-d5ad",
+                        "scope": "force",
                         "shared": true,
                         "type": "equalTo",
                         "value": 10
@@ -20209,17 +19957,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 180,
-            "conditions": [
-              {
-                "id": "eff2-ccdd-9f4d-9f41",
-                "childId": "83c3-d5a9-bc75-339f",
-                "field": "selections",
-                "scope": "b5e8-c34b-566b-8bda",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "eff2-ccdd-9f4d-9f41", "childId": "83c3-d5a9-bc75-339f", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "category",
@@ -20539,7 +20277,7 @@
                                         "childName": "Outriders",
                                         "field": "selections",
                                         "includeChildSelections": true,
-                                        "scope": "unit-self",
+                                        "scope": "force",
                                         "shared": true,
                                         "type": "lessThan",
                                         "value": 6
@@ -20549,7 +20287,7 @@
                                         "childName": "Plasma pistol",
                                         "field": "selections",
                                         "includeChildSelections": true,
-                                        "scope": "b5e8-c34b-566b-8bda",
+                                        "scope": "force",
                                         "shared": true,
                                         "type": "atLeast",
                                         "value": 2
@@ -20564,7 +20302,7 @@
                                     "field": "selections",
                                     "includeChildForces": false,
                                     "includeChildSelections": true,
-                                    "scope": "b5e8-c34b-566b-8bda",
+                                    "scope": "force",
                                     "shared": true,
                                     "type": "greaterThan",
                                     "value": 2
@@ -20637,7 +20375,7 @@
                                 "childName": "Outriders",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "unit-self",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "lessThan",
                                 "value": 6
@@ -20647,7 +20385,7 @@
                                 "childName": "Plasma pistol",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "b5e8-c34b-566b-8bda",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "atLeast",
                                 "value": 2
@@ -20670,7 +20408,7 @@
                         "childName": "model",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "83c3-d5a9-bc75-339f",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 6
@@ -21226,17 +20964,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 160,
-            "conditions": [
-              {
-                "id": "ef97-3b26-c489-76f0",
-                "childId": "89e4-6018-5660-fe73",
-                "field": "selections",
-                "scope": "e6c4-3c73-1f0e-816d",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "ef97-3b26-c489-76f0", "childId": "89e4-6018-5660-fe73", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "hidden",
@@ -22005,17 +21733,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 150,
-            "conditions": [
-              {
-                "id": "d7d0-807a-1746-6485",
-                "childId": "a316-c527-1045-d875",
-                "field": "selections",
-                "scope": "699f-a59e-baa6-ba8b",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "d7d0-807a-1746-6485", "childId": "a316-c527-1045-d875", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "hidden",
@@ -23109,17 +22827,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 260,
-            "conditions": [
-              {
-                "id": "3e03-3145-a06d-998f",
-                "childId": "e014-c962-cb07-e615",
-                "field": "selections",
-                "scope": "3e14-2a-d358-6ada",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "3e03-3145-a06d-998f", "childId": "e014-c962-cb07-e615", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "51b2-306e-1021-d207",
@@ -23287,17 +22995,7 @@
                             "field": "67bc-245c-d6bd-3e32",
                             "type": "set",
                             "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "3825-3595-abd6-31ce",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "3e14-2a-d358-6ada",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
+                            "conditions": [{"childId": "3825-3595-abd6-31ce", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                           }
                         ],
                         "profiles": [
@@ -23341,17 +23039,7 @@
                             "field": "3938-2657-5412-0750",
                             "type": "set",
                             "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "9b01-dadc-af-7271",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "3e14-2a-d358-6ada",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
+                            "conditions": [{"childId": "9b01-dadc-af-7271", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                           }
                         ],
                         "profiles": [
@@ -25657,7 +25345,7 @@
                 "childId": "622e-57d8-e77f-3e36",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "7102-b3a4-9bfc-1b84",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -26686,7 +26374,7 @@
                 "childId": "f59c-c864-bd59-1759",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "c570-c6ba-c9dc-5a44",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 4
@@ -26952,7 +26640,7 @@
                         "childId": "f59c-c864-bd59-1759",
                         "field": "selections",
                         "includeChildSelections": true,
-                        "scope": "c570-c6ba-c9dc-5a44",
+                        "scope": "force",
                         "shared": true,
                         "type": "greaterThan",
                         "value": 5
@@ -28236,7 +27924,7 @@
                                 "childId": "3790-2d2a-c0de-7e98",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "a3ea-7a0d-fef8-23bf",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "lessThan",
                                 "value": 1
@@ -28286,7 +27974,7 @@
                                 "childId": "860b-c0a3-48b8-8891",
                                 "field": "selections",
                                 "includeChildSelections": true,
-                                "scope": "a3ea-7a0d-fef8-23bf",
+                                "scope": "force",
                                 "shared": true,
                                 "type": "lessThan",
                                 "value": 1
@@ -38756,7 +38444,7 @@
                     "includeChildForces": false,
                     "includeChildSelections": true,
                     "percentValue": false,
-                    "scope": "faf9-bf62-8eb5-a3cb",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 1
@@ -38832,8 +38520,8 @@
                       {
                         "type": "or",
                         "conditions": [
-                          {"childId": "ff9b-7d31-69e6-1ef0", "field": "selections", "scope": "faf9-bf62-8eb5-a3cb", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "9024-1cd9-2377-3627", "field": "selections", "scope": "faf9-bf62-8eb5-a3cb", "shared": true, "type": "atLeast", "value": 1}
+                          {"childId": "ff9b-7d31-69e6-1ef0", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1},
+                          {"childId": "9024-1cd9-2377-3627", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}
                         ]
                       }
                     ]
@@ -38895,9 +38583,7 @@
                     "import": true,
                     "targetId": "6198-7228-4a39-7926",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {"id": "3cf3-72f7-3a2d-61a5", "field": "selections", "includeChildSelections": true, "scope": "faf9-bf62-8eb5-a3cb", "shared": true, "type": "max", "value": 1}
-                    ]
+                    "constraints": [{"id": "3cf3-72f7-3a2d-61a5", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
                   },
                   {
                     "name": "Storm bolter",
@@ -38960,7 +38646,7 @@
                     "field": "56dd-a167-867b-402a",
                     "type": "set",
                     "value": 0,
-                    "conditions": [{"childId": "fd43-829-68bc-b28f", "field": "selections", "scope": "faf9-bf62-8eb5-a3cb", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "fd43-829-68bc-b28f", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               },
@@ -39008,7 +38694,7 @@
                     "field": "3925-6bc0-be85-25fc",
                     "type": "set",
                     "value": 0,
-                    "conditions": [{"childId": "fd43-829-68bc-b28f", "field": "selections", "scope": "faf9-bf62-8eb5-a3cb", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [{"childId": "fd43-829-68bc-b28f", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ],
                 "selectionEntries": [
@@ -42942,7 +42628,7 @@
                     "includeChildForces": false,
                     "includeChildSelections": true,
                     "percentValue": false,
-                    "scope": "c026-b762-d0a6-5ef1",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 1
@@ -47520,7 +47206,7 @@
                     "includeChildForces": false,
                     "includeChildSelections": true,
                     "percentValue": false,
-                    "scope": "6c10-5b51-5bc0-8d2c",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 1
@@ -54267,7 +53953,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 275,
-            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "a40-ff3f-c1ea-fea7", "shared": true, "type": "atLeast", "value": 3}]
+            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 3}]
           },
           {
             "field": "hidden",
@@ -57729,18 +57415,18 @@
         "type": "upgrade",
         "constraints": [
           {"id": "9e72-8dd0-53ad-a61c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-          {"id": "f4e5-2756-e151-03b8", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "min", "value": 0},
-          {"id": "c7b3-7db8-b63c-6dfd", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 1}
+          {"id": "f4e5-2756-e151-03b8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0},
+          {"id": "c7b3-7db8-b63c-6dfd", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
         ],
         "modifierGroups": [
           {
             "type": "and",
             "modifiers": [
-              {"affects": "self.entries.profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "model", "type": "append", "value": "Terminator Honours"},
+              {"affects": "self.entries.profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Terminator Honours"},
               {
                 "affects": "self.entries.profiles.Unit",
                 "field": "750a-a2ec-90d3-21fe",
-                "scope": "model",
+                "scope": "force",
                 "type": "increment",
                 "value": 1,
                 "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
@@ -57749,7 +57435,7 @@
                 "affects": "self.entries.profiles.Unit",
                 "field": "annotation",
                 "join": ",",
-                "scope": "model",
+                "scope": "force",
                 "type": "append",
                 "value": "Terminator Honours",
                 "conditions": [{"childId": "9cfd-1c32-585f-7d5c", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1}]
@@ -57759,7 +57445,7 @@
                 "arg": "+0",
                 "field": "2337-daa1-6682-b110",
                 "join": "",
-                "scope": "model",
+                "scope": "force",
                 "type": "append",
                 "value": "+0"
               },
@@ -57767,20 +57453,20 @@
                 "affects": "self.entries.recursive.6337-b83b-0d1e-5770.profiles.Melee Weapons",
                 "arg": "+0",
                 "field": "2337-daa1-6682-b110",
-                "scope": "model",
+                "scope": "force",
                 "type": "replace"
               },
-              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "model", "type": "increment", "value": 1},
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "force", "type": "increment", "value": 1},
               {
                 "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                 "field": "2337-daa1-6682-b110",
                 "position": -1,
-                "scope": "model",
+                "scope": "force",
                 "type": "decrement",
                 "value": 1
               },
-              {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "model", "type": "replace"},
-              {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "model", "type": "add", "value": "6337-b83b-0d1e-5770"}
+              {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "force", "type": "replace"},
+              {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "force", "type": "add", "value": "6337-b83b-0d1e-5770"}
             ]
           }
         ],
@@ -57789,7 +57475,7 @@
             "field": "f4e5-2756-e151-03b8",
             "type": "set",
             "value": 1,
-            "conditions": [{"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [{"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "hidden",
@@ -57799,8 +57485,8 @@
               {
                 "type": "and",
                 "conditions": [
-                  {"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "model", "shared": true, "type": "lessThan", "value": 1},
-                  {"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "lessThan", "value": 1}
+                  {"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1},
+                  {"childId": "f361-6611-0f53-ab2e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                 ]
               }
             ]
@@ -58259,7 +57945,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58293,7 +57979,7 @@
                             "field": "selections",
                             "includeChildSelections": true,
                             "queryFromSelf": true,
-                            "scope": "74ba-6762-ef01-32d6",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -58304,7 +57990,7 @@
                             "field": "selections",
                             "includeChildSelections": true,
                             "queryFromSelf": true,
-                            "scope": "74ba-6762-ef01-32d6",
+                            "scope": "force",
                             "shared": true,
                             "type": "lessThan",
                             "value": 1
@@ -58348,7 +58034,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58374,7 +58060,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58403,7 +58089,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58420,7 +58106,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58455,7 +58141,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58489,7 +58175,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58512,7 +58198,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58545,7 +58231,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58570,7 +58256,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58605,7 +58291,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58647,7 +58333,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58680,7 +58366,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -58703,7 +58389,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "74ba-6762-ef01-32d6",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59272,7 +58958,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59306,7 +58992,7 @@
                             "field": "selections",
                             "includeChildSelections": true,
                             "queryFromSelf": true,
-                            "scope": "0385-0e03-0eac-d91c",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -59317,7 +59003,7 @@
                             "field": "selections",
                             "includeChildSelections": true,
                             "queryFromSelf": true,
-                            "scope": "0385-0e03-0eac-d91c",
+                            "scope": "force",
                             "shared": true,
                             "type": "lessThan",
                             "value": 1
@@ -59361,7 +59047,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59387,7 +59073,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59416,7 +59102,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59433,7 +59119,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59468,7 +59154,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59502,7 +59188,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59525,7 +59211,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59558,7 +59244,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59583,7 +59269,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59618,7 +59304,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59660,7 +59346,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59693,7 +59379,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -59716,7 +59402,7 @@
                         "field": "selections",
                         "includeChildSelections": true,
                         "queryFromSelf": true,
-                        "scope": "0385-0e03-0eac-d91c",
+                        "scope": "force",
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
@@ -61341,7 +61027,7 @@
                 "childName": "Eradicators",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "3bc7-8328-a080-3958",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 4
@@ -63274,7 +62960,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 380,
-            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "390e-706b-a059-378b", "shared": true, "type": "greaterThan", "value": 5}]
+            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "greaterThan", "value": 5}]
           },
           {
             "field": "f820-825b-5fe8-5e2c",
@@ -63508,7 +63194,7 @@
             "field": "name",
             "type": "set",
             "value": "Deathwatch Veteran w/ combat knife",
-            "conditions": [{"childId": "812d-8e13-8148-1db6", "field": "selections", "scope": "8778-e3cb-2c6f-b23d", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [{"childId": "812d-8e13-8148-1db6", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
         "selectionEntryGroups": [
@@ -63609,17 +63295,7 @@
             "field": "name",
             "type": "set",
             "value": "Deathwatch Veteran w/ power weapon and shield",
-            "conditions": [
-              {
-                "childId": "d289-4aa1-775c-f349",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "2537-956c-98c0-bffb",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
+            "conditions": [{"childId": "d289-4aa1-775c-f349", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
         "selectionEntryGroups": [
@@ -63734,7 +63410,7 @@
             "field": "name",
             "type": "set",
             "value": "Deathwatch Veteran w/ plasma incinerator",
-            "conditions": [{"childId": "386c-b933-68ce-5e31", "field": "selections", "scope": "9ae9-4f7e-a148-cbfa", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [{"childId": "386c-b933-68ce-5e31", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
         "selectionEntryGroups": [
@@ -63965,7 +63641,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 220,
-            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 5}]
+            "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "greaterThan", "value": 5}]
           },
           {
             "field": "539e-e937-0adf-84ab",
@@ -64086,8 +63762,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "8079-3417-5f9a-d8f0", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 2}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "8079-3417-5f9a-d8f0", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 2}
                         ]
                       }
                     ]
@@ -64176,8 +63852,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "4b26-70ff-0fc2-e6f0", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 1}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "4b26-70ff-0fc2-e6f0", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 1}
                         ]
                       }
                     ]
@@ -64230,8 +63906,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "7581-22bb-9ade-6b0c", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 1}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "7581-22bb-9ade-6b0c", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 1}
                         ]
                       }
                     ]
@@ -64284,8 +63960,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "3ec4-62ab-71f2-9cf3", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 2}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "3ec4-62ab-71f2-9cf3", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 2}
                         ]
                       }
                     ]
@@ -64326,8 +64002,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "1327-d6d3-7532-4d83", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 2}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "1327-d6d3-7532-4d83", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 2}
                         ]
                       }
                     ]
@@ -64367,8 +64043,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "f026-8957-5e60-f8e5", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 1}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "f026-8957-5e60-f8e5", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 1}
                         ]
                       }
                     ]
@@ -64444,8 +64120,8 @@
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "model", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "lessThan", "value": 10},
-                          {"childId": "de39-4ccb-2c26-a77c", "field": "selections", "scope": "66ab-476a-134e-ec7b", "shared": true, "type": "greaterThan", "value": 2}
+                          {"childId": "model", "field": "selections", "scope": "force", "shared": true, "type": "lessThan", "value": 10},
+                          {"childId": "de39-4ccb-2c26-a77c", "field": "selections", "scope": "force", "shared": true, "type": "greaterThan", "value": 2}
                         ]
                       }
                     ]
@@ -64993,17 +64669,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 210,
-            "conditions": [
-              {
-                "childId": "7065-df9c-4dff-aa9a",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "b169-ff89-b05e-3884",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
+            "conditions": [{"childId": "7065-df9c-4dff-aa9a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "8b79-ff4b-7f5e-d856",
@@ -65600,7 +65266,7 @@
                 "targetId": "ef0a-b1da-8926-b298",
                 "type": "selectionEntry",
                 "constraints": [
-                  {"id": "8293-0f24-5332-443f", "field": "selections", "includeChildSelections": true, "scope": "a077-e1c9-f8f0-d38", "shared": true, "type": "max", "value": 2},
+                  {"id": "8293-0f24-5332-443f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 2},
                   {"id": "5a06-a34a-5324-b64d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "entryLinks": [
@@ -66035,7 +65701,7 @@
                             "childName": "Kill Team Intercessor w/ plasma pistol and incinerator",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
@@ -66375,7 +66041,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -66486,13 +66152,13 @@
             "field": "name",
             "type": "set",
             "value": "Gravis Veteran w/ frag cannon",
-            "conditions": [{"childId": "efbd-2915-b637-83f8", "field": "selections", "scope": "550a-f5c4-d6a9-a09e", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [{"childId": "efbd-2915-b637-83f8", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "name",
             "type": "set",
             "value": "Gravis Veteran w/ hellstorm bolt rifle",
-            "conditions": [{"childId": "e2b3-c14f-5a6a-b660", "field": "selections", "scope": "550a-f5c4-d6a9-a09e", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [{"childId": "e2b3-c14f-5a6a-b660", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
         "profiles": [
@@ -66939,7 +66605,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -66957,7 +66623,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -67223,7 +66889,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -67241,7 +66907,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -67421,7 +67087,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -67439,7 +67105,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -67917,33 +67583,13 @@
                     "field": "d5c9-e2ee-a236-8504-min",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "f1f0-4d9d-cb87-72cc",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "2544-5189-7806-30f3",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "f1f0-4d9d-cb87-72cc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "field": "d5c9-e2ee-a236-8504-max",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "f1f0-4d9d-cb87-72cc",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "2544-5189-7806-30f3",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "f1f0-4d9d-cb87-72cc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ],
                 "selectionEntries": [
@@ -68267,7 +67913,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -68285,7 +67931,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -68657,7 +68303,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           },
@@ -68668,7 +68314,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -68686,7 +68332,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           },
@@ -68697,7 +68343,7 @@
                             "includeChildSelections": true,
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -69222,7 +68868,7 @@
                             "field": "selections",
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -69239,7 +68885,7 @@
                             "field": "selections",
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -69479,7 +69125,7 @@
                             "field": "selections",
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -69496,7 +69142,7 @@
                             "field": "selections",
                             "repeats": 1,
                             "roundUp": false,
-                            "scope": "unit",
+                            "scope": "force",
                             "shared": true,
                             "value": 1
                           }
@@ -71529,17 +71175,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 190,
-            "conditions": [
-              {
-                "id": "c997-19f1-338e-a1ad",
-                "childId": "72d4-ff18-9328-2bce",
-                "field": "selections",
-                "scope": "129d-2da5-66f3-f4ec",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "c997-19f1-338e-a1ad", "childId": "72d4-ff18-9328-2bce", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "ab28-3bae-992a-33ad",
@@ -71677,7 +71313,7 @@
                                     "childName": "Auto Boltstorm Gauntlets & Fragstorm Grenade Launcher",
                                     "field": "selections",
                                     "includeChildSelections": true,
-                                    "scope": "unit",
+                                    "scope": "force",
                                     "shared": true,
                                     "type": "atLeast",
                                     "value": 1
@@ -71687,7 +71323,7 @@
                                     "childName": "Flamestorm Gauntlets",
                                     "field": "selections",
                                     "includeChildSelections": true,
-                                    "scope": "unit",
+                                    "scope": "force",
                                     "shared": true,
                                     "type": "atLeast",
                                     "value": 1
@@ -71726,7 +71362,7 @@
                                     "childName": "Auto Boltstorm Gauntlets & Fragstorm Grenade Launcher",
                                     "field": "selections",
                                     "includeChildSelections": true,
-                                    "scope": "unit",
+                                    "scope": "force",
                                     "shared": true,
                                     "type": "atLeast",
                                     "value": 1
@@ -71736,7 +71372,7 @@
                                     "childName": "Flamestorm Gauntlets",
                                     "field": "selections",
                                     "includeChildSelections": true,
-                                    "scope": "unit",
+                                    "scope": "force",
                                     "shared": true,
                                     "type": "atLeast",
                                     "value": 1
@@ -71891,17 +71527,7 @@
                             "field": "2bee-3c5c-7291-6dab",
                             "type": "set",
                             "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "ed32-b8d3-55db-3fd7",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "129d-2da5-66f3-f4ec",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
+                            "conditions": [{"childId": "ed32-b8d3-55db-3fd7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                           }
                         ]
                       },
@@ -71926,17 +71552,7 @@
                             "field": "12a8-e105-85a4-57bf",
                             "type": "set",
                             "value": 1,
-                            "conditions": [
-                              {
-                                "childId": "1390-7a2d-64fc-fd2e",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "129d-2da5-66f3-f4ec",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
+                            "conditions": [{"childId": "1390-7a2d-64fc-fd2e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                           }
                         ],
                         "profiles": [
@@ -72195,17 +71811,7 @@
             "field": "51b2-306e-1021-d207",
             "type": "set",
             "value": 190,
-            "conditions": [
-              {
-                "id": "392e-6b9-8a3c-cc35",
-                "childId": "fa1c-b448-12fa-e1d6",
-                "field": "selections",
-                "scope": "7044-bf1-f949-c32d",
-                "shared": true,
-                "type": "atLeast",
-                "value": 4
-              }
-            ]
+            "conditions": [{"id": "392e-6b9-8a3c-cc35", "childId": "fa1c-b448-12fa-e1d6", "field": "selections", "scope": "force", "shared": true, "type": "atLeast", "value": 4}]
           },
           {
             "field": "category",
@@ -74042,7 +73648,7 @@
                 "childId": "39ae-d203-80cc-60d4",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "cdd9-efda-95-e7b2",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -74392,7 +73998,7 @@
                             "childName": "model",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "cdd9-efda-95-e7b2",
+                            "scope": "force",
                             "shared": true,
                             "type": "lessThan",
                             "value": 10
@@ -74402,7 +74008,7 @@
                             "childName": "Assault Intercessors with Jump Pack w/ Plasma Pistol",
                             "field": "selections",
                             "includeChildSelections": true,
-                            "scope": "cdd9-efda-95-e7b2",
+                            "scope": "force",
                             "shared": true,
                             "type": "greaterThan",
                             "value": 1
@@ -74656,7 +74262,7 @@
                 "childId": "1e84-b3ff-decc-2f0e",
                 "field": "selections",
                 "includeChildSelections": true,
-                "scope": "a10b-fbfe-b1fa-6f0c",
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 6
@@ -77588,39 +77194,19 @@
                   {
                     "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
                     "field": "94d-8a98-cf90-183e",
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "c7df-7f99-7e54-72f7",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "c7df-7f99-7e54-72f7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.group.recursive.profiles.Ranged Weapons",
                     "field": "annotation",
                     "join": ", ",
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "type": "append",
                     "value": "Marksman's Honours",
-                    "conditions": [
-                      {
-                        "childId": "c7df-7f99-7e54-72f7",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "c7df-7f99-7e54-72f7", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -79090,39 +78676,19 @@
                   {
                     "affects": "self.entries.recursive.profiles.Unit",
                     "field": "750a-a2ec-90d3-21fe",
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "type": "increment",
                     "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "18ba-b8b4-a0c5-8aaa",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "18ba-b8b4-a0c5-8aaa", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.recursive.profiles.Unit",
                     "field": "annotation",
                     "join": ", ",
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "type": "append",
                     "value": "Resilient Machine Spirit",
-                    "conditions": [
-                      {
-                        "childId": "18ba-b8b4-a0c5-8aaa",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "18ba-b8b4-a0c5-8aaa", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -79831,57 +79397,27 @@
                       {
                         "affects": "self.entries.recursive.profiles.Unit",
                         "field": "750a-a2ec-90d3-21fe",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1,
-                        "conditions": [
-                          {
-                            "childId": "b902-9427-d6e1-20f6",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "b902-9427-d6e1-20f6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "affects": "self.entries.recursive.profiles.Unit",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "append",
                         "value": "Adamantine Cuirass",
-                        "conditions": [
-                          {
-                            "childId": "b902-9427-d6e1-20f6",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "b902-9427-d6e1-20f6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "affects": "self.entries.recursive.profiles.Unit",
                         "field": "d29d-cf75-fc2d-34a4",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1,
-                        "conditions": [
-                          {
-                            "childId": "b902-9427-d6e1-20f6",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "b902-9427-d6e1-20f6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       }
                     ]
                   }
@@ -80112,7 +79648,7 @@
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": true,
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -80458,30 +79994,14 @@
                           {
                             "type": "and",
                             "conditions": [
-                              {
-                                "childId": "034f-ec3f-7f27-66fc",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "model-or-unit",
-                                "shared": true,
-                                "type": "lessThan",
-                                "value": 1
-                              },
-                              {
-                                "childId": "d5c2-e5ae-5c9a-73f2",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "model-or-unit",
-                                "shared": true,
-                                "type": "lessThan",
-                                "value": 1
-                              }
+                              {"childId": "034f-ec3f-7f27-66fc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1},
+                              {"childId": "d5c2-e5ae-5c9a-73f2", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                             ]
                           }
                         ],
                         "conditions": [
                           {"childId": "9cfd-1c32-585f-7d5c", "field": "selections", "scope": "ancestor", "shared": true, "type": "notInstanceOf", "value": 1},
-                          {"childId": "any", "field": "a623-fe74-1d33-cddf", "includeChildSelections": true, "scope": "model-or-unit", "shared": true, "type": "lessThan", "value": 51}
+                          {"childId": "any", "field": "a623-fe74-1d33-cddf", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 51}
                         ]
                       }
                     ]
@@ -82369,25 +81889,25 @@
                   {
                     "type": "and",
                     "modifiers": [
-                      {"affects": "self.entries.recursive.profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "model", "type": "increment", "value": 1},
-                      {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "model", "type": "append", "value": "Mantle of the Seneschal"},
-                      {"affects": "self.entries.recursive.profiles.Unit", "field": "d29d-cf75-fc2d-34a4", "scope": "model", "type": "increment", "value": 1},
-                      {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "model", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "force", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Mantle of the Seneschal"},
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "d29d-cf75-fc2d-34a4", "scope": "force", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "scope": "force", "type": "increment", "value": 1},
                       {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "Mantle of the Seneschal"
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "model", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "force", "type": "increment", "value": 1},
                       {
                         "affects": "self.entries.recursive.e993-e086-6de1-12af.profiles.Melee Weapons",
                         "arg": "+0",
                         "field": "2337-daa1-6682-b110",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "+0"
                       },
@@ -82395,20 +81915,20 @@
                         "affects": "self.entries.recursive.6337-b83b-0d1e-5770.profiles.Melee Weapons",
                         "arg": "+0",
                         "field": "2337-daa1-6682-b110",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "replace"
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "model", "type": "increment", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "force", "type": "increment", "value": 1},
                       {
                         "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "field": "2337-daa1-6682-b110",
                         "position": -1,
-                        "scope": "model",
+                        "scope": "force",
                         "type": "decrement",
                         "value": 1
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "model", "type": "replace"},
-                      {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "model", "type": "add", "value": "6337-b83b-0d1e-5770"}
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "force", "type": "replace"},
+                      {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "force", "type": "add", "value": "6337-b83b-0d1e-5770"}
                     ]
                   }
                 ],
@@ -84066,58 +83586,28 @@
                       {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "field": "41a0-1301-112a-e2f2",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "decrement",
                         "value": 2,
-                        "conditions": [
-                          {
-                            "childId": "8d1c-f70b-0b10-807d",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "8d1c-f70b-0b10-807d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "append",
                         "value": "Valour's Edge",
-                        "conditions": [
-                          {
-                            "childId": "8d1c-f70b-0b10-807d",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "8d1c-f70b-0b10-807d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       },
                       {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "field": "893f-9000-ccf7-648e",
                         "join": ", ",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "append",
                         "value": "Lethal Hits",
-                        "conditions": [
-                          {
-                            "childId": "8d1c-f70b-0b10-807d",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model-or-unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
+                        "conditions": [{"childId": "8d1c-f70b-0b10-807d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                       }
                     ]
                   }
@@ -84499,18 +83989,11 @@
                     "affects": "self.entries.recursive.profiles.Melee Weapons",
                     "field": "893f-9000-ccf7-648e",
                     "join": ", ",
-                    "scope": "model-or-unit",
+                    "scope": "force",
                     "type": "append",
                     "value": "Precision"
                   },
-                  {
-                    "affects": "self.entries.recursive.profiles.Melee Weapons",
-                    "field": "annotation",
-                    "join": ", ",
-                    "scope": "model-or-unit",
-                    "type": "append",
-                    "value": "Thread-cutter"
-                  }
+                  {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Thread-cutter"}
                 ]
               }
             ],
@@ -84695,7 +84178,7 @@
                     "affects": "self.entries.group.recursive.profiles.Melee Weapons",
                     "field": "ab33-d393-96ce-ccba",
                     "join": ", ",
-                    "scope": "root-entry-self",
+                    "scope": "force",
                     "type": "increment",
                     "value": 2
                   },
@@ -84703,7 +84186,7 @@
                     "affects": "self.entries.group.recursive.profiles.Melee Weapons",
                     "field": "annotation",
                     "join": ", ",
-                    "scope": "root-entry-self",
+                    "scope": "force",
                     "skipIfPresent": "Deadly Predators",
                     "type": "append",
                     "value": "Deadly Predators"
@@ -84873,8 +84356,8 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "join": ", ", "scope": "model-or-unit", "type": "increment", "value": 1},
-                  {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "model-or-unit", "type": "append", "value": "Loping Stride"}
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "e703-ecb6-5ce7-aec1", "join": ", ", "scope": "force", "type": "increment", "value": 1},
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Loping Stride"}
                 ]
               }
             ],
@@ -85364,21 +84847,14 @@
                   {
                     "type": "and",
                     "modifiers": [
-                      {
-                        "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "field": "annotation",
-                        "join": ", ",
-                        "scope": "model-or-unit",
-                        "type": "append",
-                        "value": "Wulfen Stone"
-                      },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "model-or-unit", "type": "increment", "value": 2},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Wulfen Stone"},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "force", "type": "increment", "value": 2},
                       {
                         "affects": "self.entries.recursive.e993-e086-6de1-12af.profiles.Melee Weapons",
                         "arg": "+0",
                         "field": "2337-daa1-6682-b110",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "+0"
                       },
@@ -85386,39 +84862,39 @@
                         "affects": "self.entries.recursive.6337-b83b-0d1e-5770.profiles.Melee Weapons",
                         "arg": "+0",
                         "field": "2337-daa1-6682-b110",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "replace"
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "model", "type": "increment", "value": 2},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "2337-daa1-6682-b110", "position": -1, "scope": "force", "type": "increment", "value": 2},
                       {
                         "affects": "self.entries.recursive.84c4-6d1e-e724-bd6e.profiles.Melee Weapons",
                         "field": "2337-daa1-6682-b110",
                         "position": -1,
-                        "scope": "model",
+                        "scope": "force",
                         "type": "decrement",
                         "value": 2
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "model", "type": "replace"},
-                      {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "model", "type": "add", "value": "6337-b83b-0d1e-5770"},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "2337-daa1-6682-b110", "scope": "force", "type": "replace"},
+                      {"affects": "self.entries.recursive.e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "force", "type": "add", "value": "6337-b83b-0d1e-5770"},
                       {
                         "affects": "self.entries.group.recursive.profiles.Melee Weapons",
                         "field": "893f-9000-ccf7-648e",
                         "join": ", ",
-                        "scope": "root-entry-self",
+                        "scope": "force",
                         "skipIfPresent": "Sustained Hits",
                         "type": "append",
                         "value": "Sustained Hits 1",
-                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "model", "shared": true, "type": "notInstanceOf", "value": 1}]
+                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "force", "shared": true, "type": "notInstanceOf", "value": 1}]
                       },
                       {
                         "affects": "self.entries.group.recursive.profiles.Melee Weapons",
                         "field": "893f-9000-ccf7-648e",
                         "join": ", ",
-                        "scope": "root-entry-self",
+                        "scope": "force",
                         "skipIfPresent": "Sustained Hits",
                         "type": "append",
                         "value": "Sustained Hits 2",
-                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "model", "shared": true, "type": "instanceOf", "value": 1}]
+                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
                       },
                       {
                         "affects": "self.entries.group.recursive.profiles.Melee Weapons",
@@ -85426,11 +84902,11 @@
                         "field": "893f-9000-ccf7-648e",
                         "join": ", ",
                         "position": 1,
-                        "scope": "root-entry-self",
+                        "scope": "force",
                         "skipIfPresent": "Sustained Hits",
                         "type": "replace",
                         "value": "Sustained Hits 2",
-                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "model", "shared": true, "type": "instanceOf", "value": 1}]
+                        "conditions": [{"childId": "1a25-641b-9ff9-de91", "childName": "Battle Leader", "field": "selections", "scope": "force", "shared": true, "type": "instanceOf", "value": 1}]
                       }
                     ]
                   }
@@ -85536,24 +85012,17 @@
                   {
                     "type": "and",
                     "modifiers": [
-                      {
-                        "affects": "self.entries.recursive.profiles.Melee Weapons",
-                        "field": "annotation",
-                        "join": ", ",
-                        "scope": "model-or-unit",
-                        "type": "append",
-                        "value": "Frost Weapon"
-                      },
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Frost Weapon"},
                       {
                         "affects": "self.entries.recursive.profiles.Melee Weapons",
                         "field": "893f-9000-ccf7-648e",
                         "join": ", ",
-                        "scope": "model-or-unit",
+                        "scope": "force",
                         "type": "append",
                         "value": "Lethal Hits"
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "41a0-1301-112a-e2f2", "scope": "model-or-unit", "type": "decrement", "value": 1},
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "model-or-unit", "type": "increment", "value": 1}
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "41a0-1301-112a-e2f2", "scope": "force", "type": "decrement", "value": 1},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "scope": "force", "type": "increment", "value": 1}
                     ]
                   }
                 ],
@@ -85870,8 +85339,8 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "model-or-unit", "type": "append", "value": "Pack of One"},
-                  {"affects": "self.entries.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "join": ", ", "scope": "model-or-unit", "type": "set", "value": 0}
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Pack of One"},
+                  {"affects": "self.entries.recursive.profiles.Unit", "field": "bef7-942a-1a23-59f8", "join": ", ", "scope": "force", "type": "set", "value": 0}
                 ]
               }
             ],
@@ -85952,33 +85421,13 @@
             "field": "a5b9-97a4-0286-3d20",
             "type": "increment",
             "value": 1,
-            "conditions": [
-              {
-                "childId": "8dbe-9f09-d44d-07d6",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "model-or-unit",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
+            "conditions": [{"childId": "8dbe-9f09-d44d-07d6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           },
           {
             "field": "a079-9b97-27d1-f4fa",
             "type": "increment",
             "value": 1,
-            "conditions": [
-              {
-                "childId": "8dbe-9f09-d44d-07d6",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "model-or-unit",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
+            "conditions": [{"childId": "8dbe-9f09-d44d-07d6", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
           }
         ],
         "selectionEntries": [
@@ -86383,24 +85832,8 @@
                   {
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "b1bb-01f6-799f-089a",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1576-e816-033f-828d",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      }
+                      {"childId": "b1bb-01f6-799f-089a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1},
+                      {"childId": "1576-e816-033f-828d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                     ]
                   }
                 ]
@@ -88893,22 +88326,22 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Penitent's Roar"},
-                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "upgrade", "type": "append", "value": "Precision, Ignores Cover"},
-                  {"affects": "profiles.Ranged Weapons", "field": "9ead-8a10-520-de15", "join": ", ", "scope": "upgrade", "type": "decrement", "value": 1},
+                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Penitent's Roar"},
+                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "force", "type": "append", "value": "Precision, Ignores Cover"},
+                  {"affects": "profiles.Ranged Weapons", "field": "9ead-8a10-520-de15", "join": ", ", "scope": "force", "type": "decrement", "value": 1},
                   {
                     "affects": "4986-bf86-beb4-13ac.profiles.Ranged Weapons",
                     "arg": "+0",
                     "field": "a354-c1c8-a745-f9e3",
                     "join": "",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "append",
                     "value": "+0"
                   },
-                  {"affects": "982b-de77-dd2d-d9bd.profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "upgrade", "type": "replace"},
-                  {"affects": "profiles.Ranged Weapons", "field": "a354-c1c8-a745-f9e3", "position": -1, "scope": "upgrade", "type": "increment", "value": 1},
-                  {"affects": "profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "upgrade", "type": "replace"},
-                  {"affects": "4986-bf86-beb4-13ac", "arg": "+0", "field": "category", "join": "", "scope": "upgrade", "type": "add", "value": "982b-de77-dd2d-d9bd"}
+                  {"affects": "982b-de77-dd2d-d9bd.profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "force", "type": "replace"},
+                  {"affects": "profiles.Ranged Weapons", "field": "a354-c1c8-a745-f9e3", "position": -1, "scope": "force", "type": "increment", "value": 1},
+                  {"affects": "profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "force", "type": "replace"},
+                  {"affects": "4986-bf86-beb4-13ac", "arg": "+0", "field": "category", "join": "", "scope": "force", "type": "add", "value": "982b-de77-dd2d-d9bd"}
                 ]
               }
             ],
@@ -88925,14 +88358,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "590a-87ca-0980-e988", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "590a-87ca-0980-e988", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "590a-87ca-0980-e988", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "590a-87ca-0980-e988", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "590a-87ca-0980-e988", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -88942,7 +88375,7 @@
                         "childId": "1db0-c6b5-19db-8d0c",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -88951,7 +88384,7 @@
                         "childId": "1c08-e7e4-55b9-8e30",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -88968,7 +88401,7 @@
                   {"childId": "56ba-8885-27b9-02bf", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -88985,7 +88418,7 @@
             "modifierGroups": [
               {
                 "type": "and",
-                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Fist of Balthus"}]
+                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Fist of Balthus"}]
               }
             ],
             "modifiers": [
@@ -89001,14 +88434,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "24ce-ac49-01dd-a126", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "24ce-ac49-01dd-a126", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "24ce-ac49-01dd-a126", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "24ce-ac49-01dd-a126", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "24ce-ac49-01dd-a126", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89018,7 +88451,7 @@
                         "childId": "0241-18a2-8ea4-2341",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -89035,7 +88468,7 @@
                   {"childId": "31f9-c97c-482c-e058", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89052,7 +88485,7 @@
             "modifierGroups": [
               {
                 "type": "and",
-                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Sword of the Lost Crusader"}]
+                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Sword of the Lost Crusader"}]
               }
             ],
             "modifiers": [
@@ -89068,14 +88501,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "c475-8868-7ad3-fe55", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "c475-8868-7ad3-fe55", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c475-8868-7ad3-fe55", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "c475-8868-7ad3-fe55", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "c475-8868-7ad3-fe55", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89085,7 +88518,7 @@
                         "childId": "72a2-ff76-451c-9d12",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -89102,7 +88535,7 @@
                   {"childId": "656b-cf74-e5d3-283f", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89120,30 +88553,30 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Beastpyre"},
-                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "upgrade", "type": "append", "value": "Devastating Wounds"},
+                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Beastpyre"},
+                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "force", "type": "append", "value": "Devastating Wounds"},
                   {
                     "affects": "e993-e086-6de1-12af.profiles.Ranged Weapons",
                     "arg": "+0",
                     "field": "3bb-c35f-f54-fb08",
                     "join": "",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "append",
                     "value": "+0"
                   },
-                  {"affects": "6337-b83b-0d1e-5770.profiles.Ranged Weapons", "arg": "+0", "field": "3bb-c35f-f54-fb08", "scope": "upgrade", "type": "replace"},
-                  {"affects": "profiles.Ranged Weapons", "field": "3bb-c35f-f54-fb08", "position": -1, "scope": "upgrade", "type": "increment", "value": 3},
+                  {"affects": "6337-b83b-0d1e-5770.profiles.Ranged Weapons", "arg": "+0", "field": "3bb-c35f-f54-fb08", "scope": "force", "type": "replace"},
+                  {"affects": "profiles.Ranged Weapons", "field": "3bb-c35f-f54-fb08", "position": -1, "scope": "force", "type": "increment", "value": 3},
                   {
                     "affects": "84c4-6d1e-e724-bd6e.profiles.Ranged Weapons",
                     "field": "3bb-c35f-f54-fb08",
                     "join": ", ",
                     "position": -1,
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "decrement",
                     "value": 3
                   },
-                  {"affects": "profiles.Ranged Weapons", "arg": "+0", "field": "3bb-c35f-f54-fb08", "scope": "upgrade", "type": "replace"},
-                  {"affects": "e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "upgrade", "type": "add", "value": "6337-b83b-0d1e-5770"}
+                  {"affects": "profiles.Ranged Weapons", "arg": "+0", "field": "3bb-c35f-f54-fb08", "scope": "force", "type": "replace"},
+                  {"affects": "e993-e086-6de1-12af", "arg": "+0", "field": "category", "scope": "force", "type": "add", "value": "6337-b83b-0d1e-5770"}
                 ]
               }
             ],
@@ -89160,14 +88593,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "1c25-04da-c108-842f", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "1c25-04da-c108-842f", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "1c25-04da-c108-842f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "1c25-04da-c108-842f", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "1c25-04da-c108-842f", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89177,7 +88610,7 @@
                         "childId": "064a-0470-60eb-e3ef",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -89194,7 +88627,7 @@
                   {"childId": "da2a-047e-57dc-551b", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89212,10 +88645,10 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Reliquary Weapon"},
-                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "upgrade", "type": "append", "value": "Lethal Hits"},
-                  {"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Reliquary Weapon"},
-                  {"affects": "profiles.Melee Weapons", "field": "893f-9000-ccf7-648e", "join": ", ", "scope": "upgrade", "type": "append", "value": "Lethal Hits"}
+                  {"affects": "profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Reliquary Weapon"},
+                  {"affects": "profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "scope": "force", "type": "append", "value": "Lethal Hits"},
+                  {"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Reliquary Weapon"},
+                  {"affects": "profiles.Melee Weapons", "field": "893f-9000-ccf7-648e", "join": ", ", "scope": "force", "type": "append", "value": "Lethal Hits"}
                 ]
               }
             ],
@@ -89232,14 +88665,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "5013-83e8-dbed-3512", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "5013-83e8-dbed-3512", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "5013-83e8-dbed-3512", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "5013-83e8-dbed-3512", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "5013-83e8-dbed-3512", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89257,7 +88690,7 @@
                   {"childId": "5a73-1a1b-b76a-6e9b", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89275,23 +88708,23 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Reliquary Weapon"},
-                  {"affects": "profiles.Melee Weapons", "field": "893f-9000-ccf7-648e", "join": ", ", "scope": "upgrade", "type": "append", "value": "Devastating Wounds"},
-                  {"affects": "profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "join": ", ", "scope": "upgrade", "type": "increment", "value": 1},
-                  {"affects": "profiles.Melee Weapons", "field": "41a0-1301-112a-e2f2", "join": ", ", "scope": "upgrade", "type": "decrement", "value": 1},
+                  {"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Reliquary Weapon"},
+                  {"affects": "profiles.Melee Weapons", "field": "893f-9000-ccf7-648e", "join": ", ", "scope": "force", "type": "append", "value": "Devastating Wounds"},
+                  {"affects": "profiles.Melee Weapons", "field": "ab33-d393-96ce-ccba", "join": ", ", "scope": "force", "type": "increment", "value": 1},
+                  {"affects": "profiles.Melee Weapons", "field": "41a0-1301-112a-e2f2", "join": ", ", "scope": "force", "type": "decrement", "value": 1},
                   {
                     "affects": "4986-bf86-beb4-13ac.profiles.Melee Weapons",
                     "arg": "+0",
                     "field": "3254-9fe6-d824-513e",
                     "join": "",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "append",
                     "value": "+0"
                   },
-                  {"affects": "982b-de77-dd2d-d9bd.profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "upgrade", "type": "replace"},
-                  {"affects": "profiles.Melee Weapons", "field": "3254-9fe6-d824-513e", "position": -1, "scope": "upgrade", "type": "increment", "value": 1},
-                  {"affects": "profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "upgrade", "type": "replace"},
-                  {"affects": "4986-bf86-beb4-13ac", "arg": "+0", "field": "category", "join": "", "scope": "upgrade", "type": "add", "value": "982b-de77-dd2d-d9bd"}
+                  {"affects": "982b-de77-dd2d-d9bd.profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "force", "type": "replace"},
+                  {"affects": "profiles.Melee Weapons", "field": "3254-9fe6-d824-513e", "position": -1, "scope": "force", "type": "increment", "value": 1},
+                  {"affects": "profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "force", "type": "replace"},
+                  {"affects": "4986-bf86-beb4-13ac", "arg": "+0", "field": "category", "join": "", "scope": "force", "type": "add", "value": "982b-de77-dd2d-d9bd"}
                 ]
               }
             ],
@@ -89308,14 +88741,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "04ca-ebac-1fa9-af6d", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "04ca-ebac-1fa9-af6d", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "04ca-ebac-1fa9-af6d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "04ca-ebac-1fa9-af6d", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "04ca-ebac-1fa9-af6d", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89325,7 +88758,7 @@
                         "childId": "ccdd-3987-11ed-90cd",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
@@ -89342,7 +88775,7 @@
                   {"childId": "b21f-61f2-6bdb-643b", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89359,7 +88792,7 @@
             "modifierGroups": [
               {
                 "type": "and",
-                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "upgrade", "type": "append", "value": "Vortex Bolt"}]
+                "modifiers": [{"affects": "profiles.Melee Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Vortex Bolt"}]
               }
             ],
             "modifiers": [
@@ -89375,14 +88808,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "81a2-61c4-ba5c-0efc", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "81a2-61c4-ba5c-0efc", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "81a2-61c4-ba5c-0efc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "81a2-61c4-ba5c-0efc", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "81a2-61c4-ba5c-0efc", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89392,12 +88825,12 @@
                         "childId": "eeda-8544-a2f3-3fab",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
                       },
-                      {"childId": "f9da-852a-d7f0-92e9", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "atLeast", "value": 1}
+                      {"childId": "f9da-852a-d7f0-92e9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -89410,7 +88843,7 @@
                   {"childId": "a0a8-565e-e327-02fd", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1}
                 ]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"}
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"}
             ]
           },
           {
@@ -89440,94 +88873,44 @@
                   {
                     "affects": "self.entries.profiles.Ranged Weapons",
                     "field": "2229-f494-25db-c5d3",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "fc2c-d48f-7737-e6a3",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.profiles.Ranged Weapons",
                     "field": "annotation",
                     "join": ", ",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "append",
                     "value": "Archeotech Armament",
-                    "conditions": [
-                      {
-                        "childId": "fc2c-d48f-7737-e6a3",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.profiles.Ranged Weapons",
                     "field": "a354-c1c8-a745-f9e3",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "increment",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "fc2c-d48f-7737-e6a3",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.profiles.Ranged Weapons",
                     "field": "9ead-8a10-520-de15",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "decrement",
                     "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "fc2c-d48f-7737-e6a3",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   },
                   {
                     "affects": "self.entries.profiles.Ranged Weapons",
                     "field": "7f1b-8591-2fcf-d01c",
                     "join": ", ",
-                    "scope": "upgrade",
+                    "scope": "force",
                     "type": "append",
                     "value": "Hazardous",
-                    "conditions": [
-                      {
-                        "childId": "fc2c-d48f-7737-e6a3",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "model-or-unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
+                    "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -89537,19 +88920,9 @@
                 "field": "a785-35b0-dde3-0c6b",
                 "type": "set",
                 "value": 1,
-                "conditions": [
-                  {
-                    "childId": "fc2c-d48f-7737-e6a3",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "model-or-unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "conditions": [{"childId": "fc2c-d48f-7737-e6a3", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]
               },
-              {"field": "category", "join": ", ", "scope": "upgrade", "type": "add", "value": "c13c-1717-f8a8-a8df"},
+              {"field": "category", "join": ", ", "scope": "force", "type": "add", "value": "c13c-1717-f8a8-a8df"},
               {
                 "field": "hidden",
                 "type": "set",
@@ -89562,14 +88935,14 @@
                         "type": "and",
                         "conditions": [
                           {"childId": "4485-e8e3-43a0-6c02", "field": "selections", "includeChildSelections": true, "scope": "root-entry", "shared": true, "type": "atLeast", "value": 1},
-                          {"childId": "4485-e8e3-43a0-6c02", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "4485-e8e3-43a0-6c02", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       },
                       {
                         "type": "and",
                         "conditions": [
-                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "upgrade", "shared": true, "type": "instanceOf", "value": 1},
-                          {"childId": "4485-e8e3-43a0-6c02", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "lessThan", "value": 1}
+                          {"childId": "c13c-1717-f8a8-a8df", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "instanceOf", "value": 1},
+                          {"childId": "4485-e8e3-43a0-6c02", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "lessThan", "value": 1}
                         ]
                       }
                     ],
@@ -89579,12 +88952,12 @@
                         "childId": "eeda-8544-a2f3-3fab",
                         "field": "selections",
                         "includeChildSelections": false,
-                        "scope": "upgrade",
+                        "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
                       },
-                      {"childId": "f9da-852a-d7f0-92e9", "field": "selections", "includeChildSelections": true, "scope": "upgrade", "shared": true, "type": "atLeast", "value": 1}
+                      {"childId": "f9da-852a-d7f0-92e9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -90523,14 +89896,14 @@
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "The Journal of Artax"
                       },
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
                         "field": "2229-f494-25db-c5d3",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1
                       },
@@ -90539,7 +89912,7 @@
                         "arg": "+0",
                         "field": "a354-c1c8-a745-f9e3",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "+0"
                       },
@@ -90548,30 +89921,30 @@
                         "arg": "+0",
                         "field": "a354-c1c8-a745-f9e3",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "replace"
                       },
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
                         "field": "a354-c1c8-a745-f9e3",
                         "position": -1,
-                        "scope": "model",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1
                       },
-                      {"affects": "self.entries.recursive.profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "model", "type": "replace"},
+                      {"affects": "self.entries.recursive.profiles.Ranged Weapons", "arg": "+0", "field": "a354-c1c8-a745-f9e3", "join": "", "scope": "force", "type": "replace"},
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                         "field": "annotation",
                         "join": ", ",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "The Journal of Artax"
                       },
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                         "field": "ab33-d393-96ce-ccba",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1
                       },
@@ -90580,7 +89953,7 @@
                         "arg": "+0",
                         "field": "3254-9fe6-d824-513e",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "append",
                         "value": "+0"
                       },
@@ -90589,24 +89962,24 @@
                         "arg": "+0",
                         "field": "3254-9fe6-d824-513e",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "replace"
                       },
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c.profiles.Melee Weapons",
                         "field": "3254-9fe6-d824-513e",
                         "position": -1,
-                        "scope": "model",
+                        "scope": "force",
                         "type": "increment",
                         "value": 1
                       },
-                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "model", "type": "replace"},
+                      {"affects": "self.entries.recursive.profiles.Melee Weapons", "arg": "+0", "field": "3254-9fe6-d824-513e", "join": "", "scope": "force", "type": "replace"},
                       {
                         "affects": "self.entries.recursive.4546-4a0c-b3be-e84c",
                         "arg": "+0",
                         "field": "category",
                         "join": "",
-                        "scope": "model",
+                        "scope": "force",
                         "type": "add",
                         "value": "982b-de77-dd2d-d9bd"
                       },
@@ -90828,12 +90201,12 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "model", "type": "append", "value": "Aerial Hunter"},
+                  {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "annotation", "join": ", ", "scope": "force", "type": "append", "value": "Aerial Hunter"},
                   {
                     "affects": "self.entries.recursive.profiles.Ranged Weapons",
                     "field": "7f1b-8591-2fcf-d01c",
                     "join": ", ",
-                    "scope": "model",
+                    "scope": "force",
                     "type": "append",
                     "value": "Assault"
                   },
@@ -95095,8 +94468,8 @@
                   {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
                 ],
                 "modifiers": [
-                  {"affects": "profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "model", "type": "increment", "value": 1},
-                  {"affects": "profiles.Unit", "field": "annotation", "scope": "model", "type": "set", "value": "Storm Shield"}
+                  {"affects": "profiles.Unit", "field": "750a-a2ec-90d3-21fe", "scope": "force", "type": "increment", "value": 1},
+                  {"affects": "profiles.Unit", "field": "annotation", "scope": "force", "type": "set", "value": "Storm Shield"}
                 ],
                 "profiles": [
                   {
