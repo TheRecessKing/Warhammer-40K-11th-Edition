@@ -341,41 +341,6 @@
                 "type": "set",
                 "value": true,
                 "conditions": [{"childId": "4ef9-15ce-e3e6-36de", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Hide Blood Angels option from Blood Ravens and Black Dragons",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "abac-bcd8-2afd-0b09",
-                        "childName": "Imperium - Adeptus Astartes - Blood Ravens",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3191-90d6-94f4-76a2",
-                        "childName": "Imperium - Adeptus Astartes - Black Dragons",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "rules": [
@@ -832,41 +797,6 @@
                 "type": "set",
                 "value": true,
                 "conditions": [{"childId": "4ef9-15ce-e3e6-36de", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Hide Blood Angels option from Blood Ravens and Black Dragons",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "abac-bcd8-2afd-0b09",
-                        "childName": "Imperium - Adeptus Astartes - Blood Ravens",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3191-90d6-94f4-76a2",
-                        "childName": "Imperium - Adeptus Astartes - Black Dragons",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "rules": [
@@ -1445,25 +1375,6 @@
                 "type": "set",
                 "value": true,
                 "conditions": [{"childId": "abac-bcd8-2afd-0b09", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Lock to Imperium - Adeptus Astartes - Blood Ravens",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "abac-bcd8-2afd-0b09",
-                    "childName": "Imperium - Adeptus Astartes - Blood Ravens",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
               }
             ],
             "rules": [
@@ -1476,7 +1387,7 @@
             ]
           },
           {
-            "name": "The Adamantium Host",
+            "name": "The Draconic Host",
             "id": "8067-43c1-314b-aca3",
             "comment": "Black Dragons Custom Clone",
             "hidden": false,
@@ -1506,25 +1417,6 @@
                 "type": "set",
                 "value": true,
                 "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "3191-90d6-94f4-76a2",
-                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
               }
             ],
             "rules": [
@@ -1601,6 +1493,7 @@
             "import": true,
             "type": "upgrade",
             "categoryLinks": [{"name": "Disruption", "id": "7529-f8c2-e035-af3a", "primary": false, "targetId": "ecf8-cf72-7d5b-1b5b"}],
+            "constraints": [{"id": "059c-48ed-5d65-20a5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [
               {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
@@ -1612,6 +1505,14 @@
               {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
               {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
               {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [{"childId": "3191-90d6-94f4-76a2", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
+              }
             ],
             "rules": [
               {
@@ -1623,82 +1524,15 @@
             ]
           },
           {
-            "name": "Ordo Psykana: Wrath of the Doomed",
-            "id": "efb5-c667-401c-d9c7",
-            "comment": "Blood Ravens Custom Clone",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "categoryLinks": [{"name": "Purge the Foe", "id": "0371-60cc-5ed7-3b35", "primary": false, "targetId": "6fe0-3dbe-f7e0-10bb"}],
-            "constraints": [{"id": "91f1-9e29-c0e7-fc79", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 0},
-              {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
-              {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
-              {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
-              {"name": "Crusade: Weapon Modifications", "typeId": "716d-91b7-d55a-1022", "value": 0},
-              {"name": "Blackstone Fragments", "typeId": "ac6b-ced3-9b5e-9a6e", "value": 0},
-              {"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1},
-              {"name": "Enhancements", "typeId": "f759-1bc4-cb3a-f0d2", "value": 0},
-              {"name": "Honour Points", "typeId": "8135-9a2f-6627-09e2", "value": 0},
-              {"name": "Relic Fragments", "typeId": "0ece-6541-4662-ece2", "value": 0}
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [{"childId": "abac-bcd8-2afd-0b09", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]
-              },
-              {
-                "comment": "Lock to Imperium - Adeptus Astartes - Blood Ravens",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "abac-bcd8-2afd-0b09",
-                    "childName": "Imperium - Adeptus Astartes - Blood Ravens",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Draconic Host",
+            "name": "Blackscale Cursed",
             "id": "0411-253e-9c8c-7b92",
+            "comment": "Black Dragons Custom Clone",
             "hidden": false,
             "import": true,
             "type": "upgrade",
             "constraints": [{"id": "941b-457b-2129-0a63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "costs": [{"name": "Detachment Points", "typeId": "82ae-1066-5107-6ae0", "value": 1}],
             "modifiers": [
-              {
-                "comment": "Lock to Imperium - Adeptus Astartes - Black Dragons",
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "3191-90d6-94f4-76a2",
-                    "childName": "Imperium - Adeptus Astartes - Black Dragons",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              },
               {
                 "field": "hidden",
                 "type": "set",
@@ -10596,7 +10430,7 @@
             ]
           },
           {
-            "name": "The Adamantium Host Enhancements",
+            "name": "The Draconic Host Enhancements",
             "id": "6a5b-60e9-5d65-8c4d",
             "comment": "Black Dragons Custom Clone",
             "hidden": false,
@@ -11374,7 +11208,7 @@
             ]
           },
           {
-            "name": "Draconic Host Enhancements",
+            "name": "Blackscale Cursed Enhancements",
             "id": "b003-f209-fc3a-2b21",
             "comment": "Black Dragons Custom Clone",
             "hidden": false,
